@@ -1,8 +1,15 @@
 {
- "updated": "2026-11-29 11:57",
+ "updated": "2026-11-30 12:17",
  "days": 7,
  "feeds": 73,
  "candidates": [
+  {
+   "title": "오늘은 내가 사진사!📸 #quiz #kidsenglish #shorts #어린이 #job #장래희망",
+   "url": "https://www.youtube.com/watch?v=wDBVo6TtETw",
+   "posted": "2026-11-29 14:00",
+   "source": "BeFM Kids",
+   "feed": "yt:UCy7NG-ZYbJ35ohbPDU1VHzg"
+  },
   {
    "title": "🍔‘What am I❓’ 나는 무엇일까요?😋 #quiz #kidsenglish #shorts #어린이 #어린이퀴즈 #befm",
    "url": "https://www.youtube.com/watch?v=7EKX3SDUXHc",
@@ -39,13 +46,6 @@
    "feed": "yt:UCSQ0lVqv57JVw1lOdJ2vTVA"
   },
   {
-   "title": "오늘은 내가 제빵사!🥐 #quiz #kidsenglish #shorts #어린이 #job #장래희망",
-   "url": "https://www.youtube.com/watch?v=MsmJYNeHxlg",
-   "posted": "2026-11-27 15:00",
-   "source": "BeFM Kids",
-   "feed": "yt:UCy7NG-ZYbJ35ohbPDU1VHzg"
-  },
-  {
    "title": "💡 [AI 불씨] 12월 1주 차 AI 눈뜸 퀴즈 오픈! 정답 맞히면 기프티콘 증정 🔥",
    "url": "https://www.youtube.com/watch?v=sGvLT23WxBk",
    "posted": "2026-11-27 14:42",
@@ -65,6 +65,20 @@
    "posted": "2026-11-25 16:52",
    "source": "산림조합중앙회(NFCF)",
    "feed": "yt:UCHKBt8QifSMUkv8r0eurm1g"
+  },
+  {
+   "title": "[#댓글이벤트] POV : 편의점에서 독서 모임한 SSUL📖🍞",
+   "url": "https://www.youtube.com/watch?v=b8dh5YhbFE4",
+   "posted": "2026-11-23 18:07",
+   "source": "이마트24 | emart24",
+   "feed": "yt:UCSQ0lVqv57JVw1lOdJ2vTVA"
+  },
+  {
+   "title": "[조폐 알려조!] EP 10. #이벤트 #event #기념메달 #기념주화 ㅣ 글로벌 화폐산업 동향과 해외 기념주화 알아보기",
+   "url": "https://www.youtube.com/watch?v=TFwtSD2Uxc8",
+   "posted": "2026-11-23 16:30",
+   "source": "한국조폐공사",
+   "feed": "yt:UCdASvCTvWGHuTojxnq2nYLw"
   }
  ],
  "skipped": [
