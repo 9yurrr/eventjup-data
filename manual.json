@@ -41,27 +41,6 @@
   "url": "https://example.com"
  },
  {
-  "id": "ct-seoul-shortform-2026",
-  "axis": "contest",
-  "title": "2026 내가 소개하는 서울 숏폼 공모전",
-  "host": "서울특별시",
-  "what": "대상 300만원 (총상금 1,000만원, 11팀)",
-  "prize_value": 3000000,
-  "minutes": 120,
-  "conditions": [
-   "AI 허용",
-   "국내 거주자 누구나"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-12-14",
-  "summary": [
-   "60초 이내 숏폼, MP4 가로·세로 모두 가능",
-   "11월 27일(금) 17시 마감 — 자정 아님",
-   "구글폼으로 신청서·청렴서약서·영상 제출"
-  ],
-  "url": "https://news.seoul.go.kr/gov/archives/581847"
- },
- {
   "id": "ct-mk-ai-ad-2026",
   "axis": "contest",
   "title": "2026 제3회 매경 AI 광고 공모전",
@@ -126,68 +105,6 @@
   "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020"
  },
  {
-  "id": "ev-kosis-quiz-2026-11",
-  "axis": "event",
-  "title": "국가통계포털(KOSIS) 11월 통계찾기 퀴즈",
-  "host": "국가데이터처",
-  "what": "모바일상품권 1만원 (만점자 중 150명 추첨)",
-  "prize_value": 10000,
-  "minutes": 1,
-  "conditions": [
-   "본인인증 X",
-   "로그인 X",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "O/X·객관식 10문제, 만점자만 추첨",
-   "당첨 발표는 종료 후 한 달 이내 KOSIS 공지사항"
-  ],
-  "url": "https://kosis.kr/eventLink.jsp"
- },
- {
-  "id": "ev-index-quiz-2026-11",
-  "axis": "event",
-  "title": "지표누리 11월 지표퀴즈",
-  "host": "국가데이터처",
-  "what": "모바일상품권 1만원 (모든 문제 정답자 중 추첨)",
-  "prize_value": 10000,
-  "minutes": 1,
-  "conditions": [
-   "본인인증 X",
-   "로그인 X",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "객관식 5문제, 모든 문제 정답자 중 추첨",
-   "당첨 결과는 지표누리 공지사항에 안내"
-  ],
-  "url": "https://www.index.go.kr/unity/potal/Event.do"
- },
- {
-  "id": "ev-kr-earthquake-quiz-2611",
-  "axis": "event",
-  "title": "2026 지진안전 누리집 11월 퀴즈 EVENT",
-  "host": "행정안전부(지진안전 누리집)",
-  "what": "모바일 상품권 5,000원 30명 추첨",
-  "prize_value": 5000,
-  "minutes": 2,
-  "conditions": [
-   "로그인 X",
-   "본인인증 X",
-   "구글폼에 이름·연락처 입력"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-12-04",
-  "summary": [
-   "지진해일 행동요령이 맞으면 O, 틀리면 X를 고르는 OX 퀴즈",
-   "누리집 이벤트 게시글의 구글폼으로 정답과 참여자 정보를 제출",
-   "당첨자는 누리집 이벤트 게시판에 발표"
-  ],
-  "url": "https://xn--le5b23c9wbqa.com/communication/event.php?idx=5364&ptype=view"
- },
- {
   "id": "ev-energy-policy-quiz-macbook",
   "axis": "event",
   "title": "퀴즈 풀고 맥북 받자! 에너지정책소통센터·E2U 홍보캠페인",
@@ -248,26 +165,6 @@
   "url": "https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=21a3d7bb-b69b-4bec-a6f7-208ac12005cd"
  },
  {
-  "id": "ev-visitkorea-namwon-ox",
-  "axis": "event",
-  "title": "[구석구석X남원시] 남원 여행 버킷리스트 OX퀴즈",
-  "host": "한국관광공사·남원시",
-  "what": "남원 지리산 금부각 전통부각 세트 30명, 네이버페이 5천원 100명",
-  "minutes": 3,
-  "conditions": [
-   "로그인 필요",
-   "본인인증 X",
-   "개인정보 입력"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-07",
-  "summary": [
-   "대한민국 구석구석 로그인 후 OX 퀴즈",
-   "남원 명소 찜하고 정답 제출하면 응모"
-  ],
-  "url": "https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=380a9fd1-4dc9-4de1-891a-9f539e546375"
- },
- {
   "id": "ev-mmca-museukly-survey",
   "axis": "event",
   "title": "뮤클리 2026 설문조사",
@@ -308,26 +205,6 @@
   "url": "https://gnews.gg.go.kr/news/news_detail.do?number=202611161404061659C049"
  },
  {
-  "id": "ev-foodnuri-satisfaction",
-  "axis": "event",
-  "title": "농식품정보누리 홈페이지 이용자 만족도 설문조사",
-  "host": "농식품정보누리(농림축산식품부)",
-  "what": "경품 40명 추첨",
-  "minutes": 3,
-  "conditions": [
-   "로그인 X",
-   "네이버폼 설문",
-   "연락처 입력"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-12-01",
-  "summary": [
-   "3분 내외 만족도 설문",
-   "당첨자는 홈페이지 당첨자발표 게시판"
-  ],
-  "url": "https://www.foodnuri.go.kr/portal/bbs/B0000273/view.do?menuNo=300103&nttId=235102"
- },
- {
   "id": "ev-busan-siminopen",
   "axis": "event",
   "title": "부산 시민열린마루 참여이벤트",
@@ -345,84 +222,6 @@
    "홈페이지 개선의견 구글폼 → 20명 추첨"
   ],
   "url": "https://www.busan.go.kr/nbnews/1763293"
- },
- {
-  "id": "ev-molit-data-survey",
-  "axis": "event",
-  "title": "국토교통 데이터 통합채널 서비스 만족도 조사",
-  "host": "국토교통부",
-  "what": "설문 60명 투썸 1만4천원, 우수 분석아이디어 10명 배민 5만원",
-  "prize_value": 50000,
-  "minutes": 5,
-  "conditions": [
-   "본인인증 X",
-   "설문 응답"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-04",
-  "summary": [
-   "만족도 설문 응답자 중 60명 추첨",
-   "분석 아이디어는 심사해 10명에게 배민 5만원"
-  ],
-  "url": "https://data.molit.go.kr/guidance/bbs/notice/post/12996"
- },
- {
-  "id": "ev-kalis-value-survey",
-  "axis": "event",
-  "title": "국토안전관리원 가치체계 공유도 2차 조사",
-  "host": "국토안전관리원",
-  "what": "모바일 커피쿠폰(5천원 상당) 200명",
-  "prize_value": 5000,
-  "minutes": 5,
-  "conditions": [
-   "로그인 X",
-   "구글폼 설문"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "대국민 대상 가치체계 공유도 설문",
-   "응답자 중 200명 추첨"
-  ],
-  "url": "https://www.kalis.or.kr/www/brd/m_47/view.do?seq=1304"
- },
- {
-  "id": "ct-mpb-fiscal-edu-idea",
-  "axis": "contest",
-  "title": "대국민 재정교육 아이디어 공모전",
-  "host": "기획예산처",
-  "what": "대상 100만원, 최우수 50만원, 우수 30만원(2), 장려 3만원(10)",
-  "prize_value": 1000000,
-  "minutes": 90,
-  "conditions": [
-   "누구나",
-   "제안서 양식 제출"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "나라살림 교육 콘텐츠·프로그램·게임·교구 아이디어",
-   "12월 중 전문가 심사"
-  ],
-  "url": "https://www.mpb.go.kr/web/main/bbs/b_0001/3125"
- },
- {
-  "id": "ev-sns-kobc-yt-1127",
-  "axis": "event",
-  "title": "KOBC뉴스 댓글 한 마디 이벤트",
-  "host": "한국해양진흥공사",
-  "what": "투썸 아이스 아메리카노 R 10명",
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-12-01",
-  "summary": [
-   "선원 응원 댓글",
-   "발표는 유튜브 커뮤니티"
-  ],
-  "url": "https://www.youtube.com/watch?v=rf0BUDI3T5c"
  },
  {
   "id": "ev-sns-mohw-yt-1130",
@@ -445,25 +244,6 @@
    "구글폼까지 내야 참여 완료"
   ],
   "url": "https://www.youtube.com/watch?v=QHmH-ZesisU"
- },
- {
-  "id": "ev-sns-seoulsftc-yt-1127",
-  "axis": "event",
-  "title": "상가임대차 분쟁 사례 7탄 댓글 이벤트",
-  "host": "서울시 상가건물임대차 분쟁조정위원회",
-  "what": "1만원 상당 커피쿠폰",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "댓글 필요",
-   "네이버폼 제출 필요"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "소감 댓글을 단 뒤 캡처해 폼 제출(이름·연락처·닉네임)",
-   "당첨 인원은 게시물에 없음"
-  ],
-  "url": "https://www.youtube.com/watch?v=OMGwxN3aRKg"
  },
  {
   "id": "ev-sns-yeonje-yt-1130",
@@ -528,26 +308,6 @@
   "url": "https://blog.naver.com/cbe_news/224479020222"
  },
  {
-  "id": "ev-sns-sjcu-blog-1127",
-  "axis": "event",
-  "title": "세종사이버대 11월 빈칸 맞추기 이벤트",
-  "host": "세종사이버대학교",
-  "what": "투썸플레이스 1만원권 10명",
-  "prize_value": 10000,
-  "minutes": 3,
-  "conditions": [
-   "댓글 필요",
-   "팔로우 필요(서로이웃)"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "힌트를 읽고 빈칸 정답을 댓글로",
-   "친구 태그는 선택(확률 UP)"
-  ],
-  "url": "https://blog.naver.com/sjcu7/224467373183"
- },
- {
   "id": "ev-sns-at-kimjang-1218",
   "axis": "event",
   "title": "KAMIS 김장 한 포기 더하기 이벤트",
@@ -605,24 +365,6 @@
    "친구 소환·회원가입은 선택 사항(확률 UP)"
   ],
   "url": "https://www.instagram.com/p/Dfy1XrGD_Mf/"
- },
- {
-  "id": "ev-sns-jmhc-ig-1129",
-  "axis": "event",
-  "title": "제주시정신건강복지센터 11월 퀴즈 이벤트",
-  "host": "제주시정신건강복지센터",
-  "what": "굽네치킨+콜라 6명, 버거세트 16명, 커피 35명",
-  "minutes": 6,
-  "conditions": [
-   "좋아요 필요",
-   "네이버폼 제출 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-01",
-  "summary": [
-   "게시물을 읽고 프로필 링크의 폼에 정답·휴대폰번호 제출"
-  ],
-  "url": "https://www.instagram.com/p/DfyOVdvGWLk/"
  },
  {
   "id": "ev-sns-yongin-ig-1206",
@@ -809,25 +551,6 @@
   "url": "https://www.instagram.com/p/DfmEQ1Zgaig/"
  },
  {
-  "id": "ev-sns-polident-ig-1129",
-  "axis": "event",
-  "title": "폴리덴트 Quiz Event 5",
-  "host": "폴리덴트 코리아",
-  "what": "교정기 세정제+모래시계 10명, 세정제 40명",
-  "minutes": 2,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-03",
-  "summary": [
-   "정답 번호를 댓글로"
-  ],
-  "url": "https://www.instagram.com/p/DfikcBwEhHA/"
- },
- {
   "id": "ev-sns-grapes-ig-1130",
   "axis": "event",
   "title": "코코볼 삼행시 이벤트",
@@ -886,27 +609,6 @@
    "이모지가 뜻하는 책 제목을 댓글로"
   ],
   "url": "https://www.instagram.com/p/Dff7zkak1V4/"
- },
- {
-  "id": "ev-sns-dailyhomecare-ig-1127",
-  "axis": "event",
-  "title": "데일리홈케어 11월 팔로워 감사 이벤트",
-  "host": "데일리홈케어",
-  "what": "백화점 상품권 5만원 2명 등 총 17명",
-  "prize_value": 50000,
-  "minutes": 2,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요",
-   "친구 태그 필요"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-11-28",
-  "summary": [
-   "결로·곰팡이 생기는 세 곳(ㅂㄹㄷ/ㅇㅅ/ㅊㅌ) 정답 댓글"
-  ],
-  "url": "https://www.instagram.com/p/DfeeT7DoZJf/"
  },
  {
   "id": "ev-sns-hsecotour-ig-1130",
@@ -1327,24 +1029,6 @@
   "url": "https://rog.asus.com/event/ace-your-setup-giveaway/"
  },
  {
-  "id": "ev-mtis-satisfaction-2026",
-  "axis": "event",
-  "title": "MTIS 서비스 이용 만족도 조사 EVENT",
-  "host": "한국해양교통안전공단(MTIS)",
-  "what": "설문 완료자 중 추첨, 소정의 경품",
-  "minutes": 5,
-  "conditions": [
-   "휴대폰 입력"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "해양교통안전정보시스템 이용 만족도 설문",
-   "일반 이용자용과 선주·선사용 설문이 따로 있음",
-   "경품 품목은 공지에 없음"
-  ],
-  "url": "https://mtis.komsa.or.kr/support/notice/detailboard/?bbsSn=5220&page=1"
- },
- {
   "id": "ev-vegemil-webzine-quiz-q4",
   "axis": "event",
   "title": "정식품 웹진 낱말퀴즈 「퀴즈를 맞혀라!」",
@@ -1561,28 +1245,6 @@
   "url": "https://petnesstaean.kr/bod_view2.php?Sub_No=1&No=181"
  },
  {
-  "id": "ct-donga-ict-webtoon-2026",
-  "axis": "contest",
-  "title": "쉽고 바른 정보통신기술(ICT) 공공언어 웹툰 공모전",
-  "host": "동아대학교 국어문화원",
-  "what": "으뜸상 20만원(1명), 버금상 15만원(2명), 보람상 10만원(3명)",
-  "prize_value": 200000,
-  "minutes": 180,
-  "conditions": [
-   "누구나",
-   "AI 허용(사용 여부 기재 필수)",
-   "이메일 제출"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-04",
-  "summary": [
-   "'할루시네이션'의 대체어 '정보 왜곡 현상'을 활용한 웹툰 1장(8컷 이내, 240x150mm 이상)",
-   "신청서와 작품(jpg·ai·psd)을 이메일로 제출, 개인·팀별 한 작품",
-   "AI를 쓰고 사용 여부를 안 적으면 심사 제외"
-  ],
-  "url": "https://korea.donga.ac.kr/korea/CMS/Board/Board.do?mCode=MN032&mode=view&mgr_seq=1002&board_seq=8520208"
- },
- {
   "id": "ct-storyleague-ai-trailer-2026",
   "axis": "contest",
   "title": "2026–27 스토리리그 AI 영상 예고편 공모전",
@@ -1732,27 +1394,6 @@
   "url": "https://www.youtube.com/watch?v=iO0nwP9Vkvs"
  },
  {
-  "id": "ev-sns-worldvision-yt-1129",
-  "axis": "event",
-  "title": "인생상담소 EP.03 감상 댓글 이벤트",
-  "host": "월드비전",
-  "what": "투썸플레이스 아메리카노 기프티콘 (5명)",
-  "minutes": 5,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-04",
-  "summary": [
-   "영상 시청 후 기억에 남는 장면이나 한마디를 댓글로",
-   "채널 구독과 좋아요 필수",
-   "12/4 오후 6시 커뮤니티 공지로 발표"
-  ],
-  "url": "https://www.youtube.com/watch?v=MWzgh9zRDYU"
- },
- {
   "id": "ev-sns-dbins-yt-1130",
   "axis": "event",
   "title": "소화기 사용 안전퀴즈 이벤트",
@@ -1773,47 +1414,6 @@
    "12/15 프로미 브랜드 사이트·유튜브 커뮤니티에서 발표"
   ],
   "url": "https://www.youtube.com/watch?v=gryjEwGZTHw"
- },
- {
-  "id": "ev-sns-sjcu-yt-1129",
-  "axis": "event",
-  "title": "AI불씨 공모전 기대평 이벤트",
-  "host": "세종사이버대학교",
-  "what": "CU 모바일 금액권 1만원권 (10명)",
-  "prize_value": 10000,
-  "minutes": 2,
-  "conditions": [
-   "구독 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "A(AI 창작)·B(AI 실무활용)·C(AI 눈뜸) 중 하나를 골라 기대평 댓글",
-   "채널 구독 필수",
-   "11/30 개별 댓글 답변으로 발표"
-  ],
-  "url": "https://www.youtube.com/watch?v=v90sxp_IhuM"
- },
- {
-  "id": "ev-sns-concern-ig-1129",
-  "axis": "event",
-  "title": "컨선월드와이드 팔로우 이벤트",
-  "host": "컨선월드와이드",
-  "what": "메가커피 아메리카노 기프티콘 (20명)",
-  "minutes": 1,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-03",
-  "summary": [
-   "계정 팔로우 후 댓글로 \"팔로우 완료\" 작성",
-   "1인 1회 참여",
-   "12/3 개별 DM으로 발표"
-  ],
-  "url": "https://www.instagram.com/p/DfyqY8wgfx8/"
  },
  {
   "id": "ev-sns-ddassimi-ig-1130",
@@ -1859,29 +1459,6 @@
    "12/2 게시글로 발표, 개별 DM 발송"
   ],
   "url": "https://www.instagram.com/p/DfobE_OIZXt/"
- },
- {
-  "id": "ev-sns-buan-ig-1127",
-  "axis": "event",
-  "title": "부안여행 일본어 인스타그램 팔로우 이벤트",
-  "host": "부안군(부안여행)",
-  "what": "네이버페이 5만 원(5명)·1만 원(55명)",
-  "prize_value": 50000,
-  "minutes": 5,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요",
-   "네이버폼 제출 필요"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "부안여행 일본어 인스타그램(@buan_travel_jp) 팔로우+게시물 좋아요",
-   "팔로우 인증 화면을 네이버폼으로 제출하고 '참여완료' 댓글",
-   "11/30 당첨자 발표"
-  ],
-  "url": "https://www.instagram.com/p/DfyCqmKj2Mr/"
  },
  {
   "id": "ct-global-sony-wpa-single-image-2027",
@@ -2157,76 +1734,6 @@
   "conditions": []
  },
  {
-  "id": "ev-miryang-homepage-quiz-2026",
-  "axis": "event",
-  "title": "2026년 밀양시 대표누리집 퀴즈 이벤트",
-  "host": "밀양시",
-  "what": "얼음골사과 5kg 25명, 백미 10kg 30명, 대추 선물세트 30명, 한천 양갱 30명 추첨",
-  "minutes": 5,
-  "conditions": [
-   "배송용 인적사항 입력"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "밀양시 관련 5문항, 전국 누구나 참여",
-   "정답자 중 무작위 추첨으로 농특산물 증정",
-   "11월 30일 18시 이후 누리집에 당첨자 게시"
-  ],
-  "url": "https://www.miryang.go.kr/data/popup/20261117/popup.html"
- },
- {
-  "id": "ev-khnp-idea-contest-vote",
-  "axis": "event",
-  "title": "한국수력원자력 대국민 혁신·국정과제 아이디어 공모전 국민심사",
-  "host": "한국수력원자력",
-  "what": "모바일 상품권 1만원 50명 추첨",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "로그인 필요"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "소통24 로그인 후 우수 아이디어 30건 중 3건 투표",
-   "대한민국 국민 누구나(한수원 직원 제외)"
-  ],
-  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=833ff973173e4d10a5286f6977319e92"
- },
- {
-  "id": "ev-djtc-active-admin-vote",
-  "axis": "event",
-  "title": "대전교통공사 2026 적극행정 우수사례 온라인 국민투표",
-  "host": "대전교통공사",
-  "what": "기프티콘 20명 추첨",
-  "minutes": 3,
-  "conditions": [
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "적극행정 사례 10건 중 2건 선택",
-   "전국민 누구나 참여"
-  ],
-  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=40a90bd41dc44001a848bc771bf6503b"
- },
- {
-  "id": "ev-1388-portal-survey-2026",
-  "axis": "event",
-  "title": "2026년 청소년1388 포털 서비스 만족도 조사",
-  "host": "한국청소년상담복지개발원",
-  "what": "5천원 상당 모바일 상품권 추첨",
-  "prize_value": 5000,
-  "minutes": 5,
-  "end_at": "2026-11-27",
-  "summary": [
-   "청소년1388 포털 이용자 대상 12문항 설문",
-   "청소년1388 > 참여공간 > 이벤트 메뉴에서 참여"
-  ],
-  "url": "https://www.1388.go.kr/not/YTOSP_SC_NOT_02?id=33703&bbs=10078&flag=NOT",
-  "conditions": []
- },
- {
   "id": "ct-moel-greenpaper-question",
   "axis": "contest",
   "title": "AI시대 고용노동정책, 국민이 질문한다 — 녹서 질문 공모",
@@ -2390,25 +1897,6 @@
   "url": "https://www.youtube.com/watch?v=9OtDWwpeZ98"
  },
  {
-  "id": "ev-sns-canontv-yt-1129",
-  "axis": "event",
-  "title": "캐논 EOS R8 Mark II 영상 감상평 댓글 이벤트",
-  "host": "캐논코리아 (캐논TV)",
-  "what": "네이버 상품권 5천 원권 (50명)",
-  "prize_value": 5000,
-  "minutes": 4,
-  "conditions": [
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-02",
-  "summary": [
-   "영상을 보고 '나에게 사진이란' 어떤 의미인지 댓글로 남긴다.",
-   "당첨자는 댓글로 발표."
-  ],
-  "url": "https://www.youtube.com/watch?v=Olh1lLHipEs"
- },
- {
   "id": "ev-sns-magazineq-yt-1130",
   "axis": "event",
   "title": "취향진담 11화 '나다운 아름다움' 댓글 이벤트",
@@ -2428,49 +1916,6 @@
    "발표는 고정 댓글·커뮤니티, 당첨 후 구글폼 입력."
   ],
   "url": "https://www.youtube.com/watch?v=KUtExEaruOE"
- },
- {
-  "id": "ev-sns-seongdong-yt-1129",
-  "axis": "event",
-  "title": "성동구청 유튜브 구독 이벤트",
-  "host": "서울 성동구청",
-  "what": "커피쿠폰 5천 원 상당 (100명)",
-  "prize_value": 5000,
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "댓글 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-02",
-  "summary": [
-   "거주지·나이 상관없이 누구나 참여 가능.",
-   "채널 구독 후 오늘의 나를 표현하는 이모지를 댓글로 남긴다.",
-   "구독 인증 스크린샷을 구글폼에 제출."
-  ],
-  "url": "https://www.youtube.com/watch?v=yc6AAeso9mI"
- },
- {
-  "id": "ev-sns-acrc-yt-1129",
-  "axis": "event",
-  "title": "먹GO보GO 6화 연말정산 댓글 이벤트",
-  "host": "국민권익위원회",
-  "what": "할리스 화이트 초코 R (10명)",
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "채널 구독과 영상 좋아요를 누른다.",
-   "가장 재미있었던 장면이나 소감을 댓글로 남긴다.",
-   "발표는 유튜브 피드글."
-  ],
-  "url": "https://www.youtube.com/watch?v=p9kSzj813xM"
  },
  {
   "id": "ev-sns-guro-yt-1211",
@@ -2516,28 +1961,6 @@
   "url": "https://www.youtube.com/watch?v=562NZidWkwQ"
  },
  {
-  "id": "ev-sns-jaseng-yt-1129",
-  "axis": "event",
-  "title": "김창옥TV X 자생한방병원 강연 댓글 이벤트",
-  "host": "김창옥TV · 자생한방병원",
-  "what": "네이버페이 상품권 1만 원 (40명)",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "구독 필요",
-   "댓글 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "구독 후 강연 영상을 보고 감상평을 댓글로 남긴다.",
-   "댓글을 캡처해 구글폼에 제출.",
-   "발표는 영상 고정 댓글."
-  ],
-  "url": "https://www.youtube.com/watch?v=J5yDnPm_-oY"
- },
- {
   "id": "ev-sns-icwfamily-yt-1207",
   "axis": "event",
   "title": "여성고용 우수기업 응원 댓글 이벤트",
@@ -2556,27 +1979,6 @@
    "네이버폼까지 작성해야 응모 완료."
   ],
   "url": "https://www.youtube.com/watch?v=A3ZsbWEJMHs"
- },
- {
-  "id": "ev-sns-fipa-yt-1129",
-  "axis": "event",
-  "title": "한국어촌어항공단 홍보영상 공개 기념 퀴즈 이벤트",
-  "host": "한국어촌어항공단",
-  "what": "배스킨라빈스 파인트 (100명)",
-  "minutes": 5,
-  "conditions": [
-   "구독 필요",
-   "댓글 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-02",
-  "summary": [
-   "채널 구독 후 공식 홍보영상을 시청한다.",
-   "퀴즈 정답을 댓글로 남긴다(퀴즈는 고정 댓글 확인).",
-   "네이버폼으로 참여 인증."
-  ],
-  "url": "https://www.youtube.com/watch?v=svgVNC4sqjQ"
  },
  {
   "id": "ev-sns-kamco-yt-1203",
@@ -2666,49 +2068,6 @@
   "url": "https://www.instagram.com/p/Df1d9pcj-uY/"
  },
  {
-  "id": "ev-sns-kohi-ig-1129",
-  "axis": "event",
-  "title": "한국보건복지인재원 유튜브 시청 이벤트",
-  "host": "한국보건복지인재원",
-  "what": "메가커피 아메리카노 기프티콘 (25명)",
-  "minutes": 6,
-  "conditions": [
-   "구독 필요",
-   "댓글 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "한국보건복지인재원 유튜브 채널을 구독한다.",
-   "KOHI INSIDE 고립·은둔 청년 영상을 보고 댓글을 남긴다.",
-   "신청 링크(네이버폼)에 화면 캡처본을 제출."
-  ],
-  "url": "https://www.instagram.com/p/Df6igw1SygL/"
- },
- {
-  "id": "ev-sns-wiamachine-ig-1129",
-  "axis": "event",
-  "title": "위아공작기계 장비 기종명 맞추기 2탄",
-  "host": "위아공작기계",
-  "what": "스타벅스 기프트 카드 2만 원권 (정답자 중 10명)",
-  "prize_value": 20000,
-  "minutes": 5,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "공식 인스타그램 팔로우 후 이벤트 게시물에 좋아요를 누른다.",
-   "사진 속 장비의 기종명을 댓글로 남긴다.",
-   "힌트는 게시물 두 번째 장과 공식 블로그 제품소개에 있다."
-  ],
-  "url": "https://www.instagram.com/p/DgEDdusEl5e/"
- },
- {
   "id": "ev-sns-jbsci-ig-1206",
   "axis": "event",
   "title": "국립전북기상과학관 24절기 퀴즈 이벤트",
@@ -2749,47 +2108,6 @@
    "블로그 이웃 추가 시 당첨 확률 UP, 마감은 12/15 23:30."
   ],
   "url": "https://blog.naver.com/digital_zone/224474016040"
- },
- {
-  "id": "ev-sns-jgfez-blog-1129",
-  "axis": "event",
-  "title": "전남광주경제자유구역청 이모지 퀴즈 이벤트",
-  "host": "전남광주경제자유구역청",
-  "what": "네이버페이 2,000원권 (200명)",
-  "prize_value": 2000,
-  "minutes": 4,
-  "conditions": [
-   "팔로우 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-29",
-  "summary": [
-   "블로그 이웃추가 또는 링크드인 팔로우를 한다(둘 다 하면 확률 UP).",
-   "구글폼에 팔로우 인증샷과 이모지가 뜻하는 5글자 단어를 제출.",
-   "정답자 중 추첨, 발표는 12월 1주차 블로그."
-  ],
-  "url": "https://blog.naver.com/jgfez2021/224483117636"
- },
- {
-  "id": "ev-sns-cancerinfo-blog-1129",
-  "axis": "event",
-  "title": "암 예방 실천 OX 퀴즈 이벤트",
-  "host": "국가암지식정보센터 (국립암센터)",
-  "what": "투썸플레이스 떠먹는 스트로베리 초코 생크림+아메리카노 기프티콘 (72명)",
-  "minutes": 6,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-08",
-  "summary": [
-   "국가암지식정보센터 블로그를 이웃 추가한다.",
-   "힌트 게시글을 확인하고 이벤트 글에 암 예방 실천 다짐 댓글을 쓴다.",
-   "네이버 폼에 OX 정답과 인증 사진 2장을 제출."
-  ],
-  "url": "https://blog.naver.com/cancer_info/224487881792"
  },
  {
   "id": "ev-sns-cheongyang-blog-1205",
@@ -3144,73 +2462,6 @@
   "url": "https://www.instagram.com/p/DgECyTKEtFI/"
  },
  {
-  "id": "ev-sns-ig-worldvision-logo",
-  "axis": "event",
-  "title": "월드비전 '후원을 멈추는 후원' 로고 사진 찾기",
-  "host": "월드비전",
-  "what": "다이소 모바일 금액권 1만원 20명",
-  "prize_value": 10000,
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "summary": [
-   "@worldvisionkorea를 팔로우한다.",
-   "로고가 들어간 사진이 몇 장인지 댓글로 남긴다.",
-   "당첨자는 고정 댓글과 DM으로 안내."
-  ],
-  "url": "https://www.instagram.com/p/DgE5qwCjCvE/"
- },
- {
-  "id": "ev-sns-ig-lavazza-swipe",
-  "axis": "event",
-  "title": "라바짜 숨겨진 원두 맞히기 이벤트",
-  "host": "라바짜 코리아",
-  "what": "네이버페이 포인트 2만원권 10명",
-  "prize_value": 20000,
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-02",
-  "summary": [
-   "@lavazzakr 팔로우 후 게시물 좋아요.",
-   "피드를 넘겨 확인한 원두 이름을 댓글로 남긴다.",
-   "스토리에 공유하면 당첨 확률이 올라간다."
-  ],
-  "url": "https://www.instagram.com/p/DgFAiGrTiwj/"
- },
- {
-  "id": "ev-sns-ig-inmm-follow",
-  "axis": "event",
-  "title": "국립인천해양박물관 인스타그램 팔로우 EVENT",
-  "host": "국립인천해양박물관",
-  "what": "배달의민족 1만원권 5명, 투썸 아메리카노 35명",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "폼 제출 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-04",
-  "summary": [
-   "@inmm_official 팔로우 후 게시물 좋아요.",
-   "프로필 링크의 네이버폼에 팔로우 인증 화면을 첨부해 제출.",
-   "당첨자 발표일까지 팔로우 유지."
-  ],
-  "url": "https://www.instagram.com/p/Df0zu9WGRqS/"
- },
- {
   "id": "ev-sns-ig-kita-export-quiz",
   "axis": "event",
   "title": "수출 1조 달러 기념 대국민 퀴즈 이벤트",
@@ -3254,50 +2505,6 @@
   "url": "https://www.instagram.com/p/Df81I-Zk6dl/"
  },
  {
-  "id": "ev-sns-ig-namdo-ox",
-  "axis": "event",
-  "title": "전남광주 OX 퀴즈 이벤트",
-  "host": "남도여행길잡이",
-  "what": "올리브영 모바일 상품권 5,000원 5명",
-  "prize_value": 5000,
-  "minutes": 2,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "남도여행길잡이 공식 계정을 팔로우한다.",
-   "댓글에 O 또는 X를 남긴다.",
-   "정답자 중 추첨, 친구 태그 시 확률 UP."
-  ],
-  "url": "https://www.instagram.com/p/DgEn9MXD2S9/"
- },
- {
-  "id": "ev-sns-ig-persil-disc",
-  "axis": "event",
-  "title": "NEW 퍼실 디스크 출시 기념 퀴즈 이벤트",
-  "host": "퍼실코리아",
-  "what": "NEW 퍼실 디스크 1개 30명",
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-02",
-  "summary": [
-   "@persil_korea 팔로우 후 게시글 좋아요.",
-   "퀴즈 정답(파워 □□□□ 효소)을 댓글로 남긴다.",
-   "비공개 계정·대댓글 참여는 인정되지 않는다."
-  ],
-  "url": "https://www.instagram.com/p/DgE-dKBtBSN/"
- },
- {
   "id": "ev-sns-ig-cjheritage-quiz",
   "axis": "event",
   "title": "청주무형유산전수교육관 도로명 주소 퀴즈",
@@ -3336,29 +2543,6 @@
    "정답을 댓글로 남긴다."
   ],
   "url": "https://www.instagram.com/p/DgENfqQvlvS/"
- },
- {
-  "id": "ev-sns-ig-nyjcouncil-slogan",
-  "axis": "event",
-  "title": "남양주시의회 의정구호 퀴즈 이벤트",
-  "host": "남양주시의회",
-  "what": "파리바게뜨 상품권 1만원권 65명",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요",
-   "폼 제출 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-04",
-  "summary": [
-   "남양주시의회 SNS를 팔로우한다.",
-   "의정구호 빈칸 정답을 댓글로 남긴다.",
-   "정답 댓글과 팔로우 인증샷을 네이버폼에 제출."
-  ],
-  "url": "https://www.instagram.com/p/DgEJlxnDz0c/"
  },
  {
   "id": "ev-sns-ig-yongintour-puzzle",
@@ -3404,28 +2588,6 @@
   "url": "https://www.instagram.com/p/Df4O7uQP90D/"
  },
  {
-  "id": "ev-sns-ig-hsmuseum-xmas",
-  "axis": "event",
-  "title": "화성시역사박물관 팔로워 4,400명 기념 크리스마스 소원 이벤트",
-  "host": "화성시 역사박물관",
-  "what": "투썸플레이스 아메리카노(HOT) R 37명",
-  "minutes": 4,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요",
-   "폼 제출 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "화성시역사박물관 인스타그램을 팔로우한다.",
-   "댓글로 크리스마스 소원을 남긴다.",
-   "네이버폼에 쿠폰 받을 정보를 남긴다."
-  ],
-  "url": "https://www.instagram.com/p/Df9f4vBl29-/"
- },
- {
   "id": "ev-sns-ig-nih-cheer",
   "axis": "event",
   "title": "국립보건연구원 연구자 응원 댓글 EVENT",
@@ -3446,26 +2608,6 @@
    "게시물 좋아요를 누르고 친구에게 알린다."
   ],
   "url": "https://www.instagram.com/p/DgFA6pak2YT/"
- },
- {
-  "id": "ev-sns-ig-kordi-survey",
-  "axis": "event",
-  "title": "한국노인인력개발원 SNS 만족도 조사",
-  "host": "한국노인인력개발원",
-  "what": "아이스 아메리카노 기프티콘 200명",
-  "minutes": 5,
-  "conditions": [
-   "팔로우 필요",
-   "설문 제출 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "summary": [
-   "한국노인인력개발원 SNS를 팔로우(구독)한다.",
-   "설문 링크에서 의견을 작성해 제출한다.",
-   "약 5분 소요, 1인 1회."
-  ],
-  "url": "https://www.instagram.com/p/Df8o8W6B-0W/"
  },
  {
   "id": "ev-sns-ig-mmk-sns-survey",
@@ -3637,28 +2779,6 @@
   "url": "https://www.instagram.com/p/Df6ARumD7Su/"
  },
  {
-  "id": "ev-sns-ig-keyang-evoplus",
-  "axis": "event",
-  "title": "계양전기 EVO+ 티저 이벤트",
-  "host": "계양전기",
-  "what": "커피 기프티콘 100명",
-  "minutes": 6,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요",
-   "폼 제출 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "계양전기 공식 인스타그램을 팔로우하고 EVO+ 티저 영상을 본다.",
-   "정답(○종)과 EVO+에 바라는 점 한 줄을 댓글로 남긴다.",
-   "프로필 링크트리의 네이버 폼까지 제출해야 응모 완료."
-  ],
-  "url": "https://www.instagram.com/p/DgEsuy7zGqH/"
- },
- {
   "id": "ev-sns-ig-kpxofficial-firstsnow-quiz",
   "axis": "event",
   "title": "반디의 첫눈 챌린지 초성 퀴즈",
@@ -3677,50 +2797,6 @@
    "릴스 속 초성 퀴즈(ㅇㅂㄹ) 정답을 댓글로 남기기"
   ],
   "url": "https://www.instagram.com/p/DgFAlx-PWhY/"
- },
- {
-  "id": "ev-sns-ig-icheonbrandofficial-rice-balance",
-  "axis": "event",
-  "title": "내 취향 밥 밸런스게임",
-  "host": "임금님표 이천 (이천시 농축산물 브랜드)",
-  "what": "임금님표이천 쌀 4kg (10명)",
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요",
-   "태그 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-28",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "댓글에 꼬들밥·진밥 중 하나와 밥도둑 반찬 1가지 적기",
-   "친구 태그하기",
-   "계정 팔로우 후 게시물 좋아요"
-  ],
-  "url": "https://www.instagram.com/p/Df9JGirmWsw/"
- },
- {
-  "id": "ev-sns-ig-cheonancouncil-character-name",
-  "axis": "event",
-  "title": "천안시의회 캐릭터 이름 맞히기",
-  "host": "천안시의회",
-  "what": "커피쿠폰 (20명)",
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "천안시의회 인스타그램 팔로우 후 게시물 좋아요",
-   "두 캐릭터의 이름을 모두 댓글로 작성"
-  ],
-  "url": "https://www.instagram.com/p/Df8bhWgD2Tf/"
  },
  {
   "id": "ev-sns-ig-christmaskettle-follow",
@@ -3745,28 +2821,6 @@
   "url": "https://www.instagram.com/p/Df6XRnwiUb-/"
  },
  {
-  "id": "ev-sns-ig-chickenmaruofficial-thanks-letter",
-  "axis": "event",
-  "title": "고마운 사람에게 편지 댓글 이벤트",
-  "host": "치킨마루",
-  "what": "치킨마루 모바일 상품권 10,000원권 (5명)",
-  "prize_value": 10000,
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "치킨마루 공식 계정 팔로우 후 게시물 좋아요",
-   "한 해 동안 고마웠던 사람에게 편지 쓰듯 댓글 남기기"
-  ],
-  "url": "https://www.instagram.com/p/DgEF22IiEvK/"
- },
- {
   "id": "ev-sns-ig-nemcegen-sns-survey",
   "axis": "event",
   "title": "중앙응급의료센터 SNS 만족도 조사 이벤트",
@@ -3783,24 +2837,6 @@
    "설문 응답 후 응모 정보 입력해 제출"
   ],
   "url": "https://www.instagram.com/p/Df9SI9KNOUJ/"
- },
- {
-  "id": "ev-sns-ig-gangwonstate-sns-survey",
-  "axis": "event",
-  "title": "강원특별자치도 SNS 만족도 설문조사",
-  "host": "강원특별자치도",
-  "what": "BHC 뿌링클+콜라 1.25L (20명), 네이버페이 1만 포인트 (20명), 강원더몰 1만원 상품권 (30명)",
-  "minutes": 3,
-  "conditions": [
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-09",
-  "summary": [
-   "프로필·스토리 하이라이트의 네이버폼 접속",
-   "설문 답변 후 개인정보 입력·동의하고 제출"
-  ],
-  "url": "https://www.instagram.com/p/Df9LRzlh5_E/"
  },
  {
   "id": "ev-sns-ig-jinjugogo-sns-survey",
@@ -3928,45 +2964,6 @@
   "url": "https://www.instagram.com/p/Df9YllFmTTx/"
  },
  {
-  "id": "ev-sns-ig-gjapecmemorialpark-sns-survey",
-  "axis": "event",
-  "title": "경주APEC기념공원 SNS 만족도 조사",
-  "host": "경주APEC기념공원(경주엑스포대공원)",
-  "what": "네이버페이 포인트 1만 원권 (30명)",
-  "prize_value": 10000,
-  "minutes": 3,
-  "conditions": [
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "게시물에 안내된 네이버 폼에서 만족도 조사 문항에 답변"
-  ],
-  "url": "https://www.instagram.com/p/Df3QJWhIDCP/"
- },
- {
-  "id": "ev-sns-ig-baekjehistoricareas-shorts-quiz",
-  "axis": "event",
-  "title": "백제역사유적지구 유튜브 퀴즈 이벤트",
-  "host": "백제역사유적지구",
-  "what": "맘스터치 간장마늘 빅싸이순살 (30명), 메가MGC커피 아메리카노 (100명)",
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-27",
-  "announce_at": "2026-12-02",
-  "summary": [
-   "백제역사유적지구 유튜브 구독 후 캡처",
-   "천봉이가 나온 쇼츠 수를 세고 한 편에 좋아요 누른 화면 캡처",
-   "프로필 링크 네이버폼에 정답과 캡처 제출"
-  ],
-  "url": "https://www.instagram.com/p/Df3KwsAMACr/"
- },
- {
   "id": "ev-sns-ig-jeongeupnews-maple-quiz",
   "axis": "event",
   "title": "정읍시 인스타그램&유튜브 퀴즈 이벤트",
@@ -4046,49 +3043,6 @@
   "url": "https://www.instagram.com/p/Df8iFWYlBuO/"
  },
  {
-  "id": "ev-sns-ig-artmoregokams-hidden-word",
-  "axis": "event",
-  "title": "예술경영지원센터 숨은 단어 찾기 퀴즈 이벤트",
-  "host": "예술경영지원센터 (아트모아)",
-  "what": "투썸 아메리카노 R (50명)",
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "인스타그램 팔로우 후 게시물 좋아요",
-   "글자판에서 찾은 단어 2개를 댓글로 남기기",
-   "프로필 링크 네이버 폼으로 응모"
-  ],
-  "url": "https://www.instagram.com/p/Df6BukVMvmV/"
- },
- {
-  "id": "ev-busanpa-youth-poster-vote",
-  "axis": "event",
-  "title": "청소년 인권 존중 포스터 공모전 국민심사",
-  "host": "부산항만공사",
-  "what": "디지털 온누리상품권 1만원 30명 추첨",
-  "prize_value": 10000,
-  "minutes": 3,
-  "conditions": [
-   "로그인 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-04",
-  "summary": [
-   "초·중·고등부 포스터 각 1개씩 투표(국민심사 30% 반영)",
-   "11/29(일) 18:00 마감",
-   "개인정보 미입력 시 투표는 되지만 경품 제외"
-  ],
-  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=a1f6f6e57c01422197abde255797151b"
- },
- {
   "id": "ct-kto-budget-saving-idea",
   "axis": "contest",
   "title": "한국관광공사 예산 절감 아이디어 공모전",
@@ -4148,27 +3102,6 @@
    "12/7(월) 18:00 마감, 12월 중 발표"
   ],
   "url": "https://www.asan.go.kr/main/cms/?no=131&m_mode=view&pds_no=2026112311135793823&tb_nm=city_news_notice"
- },
- {
-  "id": "ev-nhis-gangmoa-survey",
-  "axis": "event",
-  "title": "건강모아 서비스 만족도 조사 이벤트",
-  "host": "국민건강보험공단",
-  "what": "GS25 모바일상품권 1만원 250명 추첨",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "로그인 X",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-07",
-  "summary": [
-   "건강모아 서비스 만족도 설문 참여",
-   "공단 누리집 배너 또는 설문 링크로 참여",
-   "발표는 공단 누리집 공지사항"
-  ],
-  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380634"
  },
  {
   "id": "ev-koreakr-newsletter-survey",
@@ -4257,26 +3190,6 @@
   "url": "https://blog.naver.com/cre_ar/224479441199"
  },
  {
-  "id": "ct-kpetro-innovation-idea",
-  "axis": "contest",
-  "title": "2026년 K-Petro 대국민 혁신 아이디어 공모전",
-  "host": "한국석유관리원",
-  "what": "최우수 30만원, 우수 20만원, 장려 10만원",
-  "prize_value": 300000,
-  "minutes": 40,
-  "conditions": [
-   "로그인 X",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "공공서비스·탄소중립·AI 데이터 분야 혁신 제안",
-   "국민 누구나, 신청서 작성 후 이메일 접수",
-   "결과는 12월 중 개별통보·홈페이지 공고"
-  ],
-  "url": "https://www.kpetro.or.kr/lay1/bbs/S1T52C254/A/1/view.do?article_seq=14904"
- },
- {
   "id": "ct-sff-character-2026",
   "axis": "contest",
   "title": "서울미래인재재단 대표 캐릭터 공모전 「서울의 미래, 새로운 얼굴」",
@@ -4339,26 +3252,6 @@
   "url": "https://blog.naver.com/gjbukgu/224488681292"
  },
  {
-  "id": "ev-sns-kmilk-blog-1129",
-  "axis": "event",
-  "title": "진짜 K-MILK 인증마크를 찾아라!",
-  "host": "우유자조금관리위원회",
-  "what": "국산 원유 치즈 세트(5명), 뚜레쥬르 케이크(5명), 네이버페이 2만원(10명) 등 70명",
-  "minutes": 5,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "회원가입 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "우유자조금 SNS 팔로우 후 이벤트 게시글 좋아요 인증샷",
-   "밀키하우스 회원가입 후 정답·인증샷 응모"
-  ],
-  "url": "https://blog.naver.com/checkoff7202/224488341455"
- },
- {
   "id": "ev-sns-dgopera-blog-1213",
   "axis": "event",
   "title": "대구오페라하우스 SNS 만족도 조사",
@@ -4377,26 +3270,6 @@
    "추첨 40명 기프티콘"
   ],
   "url": "https://blog.naver.com/dgoperahouse/224488525586"
- },
- {
-  "id": "ev-sns-djjunggu-blog-1129",
-  "axis": "event",
-  "title": "중구할매랑 이웃혀유! 블로그 이웃 이벤트",
-  "host": "대전광역시 중구청",
-  "what": "메가커피 아메리카노 (30명)",
-  "minutes": 2,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-04",
-  "summary": [
-   "대전 중구 블로그 이웃추가",
-   "이벤트 게시물 공감 누르기",
-   "다른 게시글 댓글 많을수록 당첨 확률 UP"
-  ],
-  "url": "https://blog.naver.com/djjunggu8/224488712240"
  },
  {
   "id": "ev-sns-dongjak-blog-1207",
@@ -4503,26 +3376,6 @@
   "url": "https://blog.naver.com/kfdazzang/224488523659"
  },
  {
-  "id": "ev-sns-kihf-blog-1129",
-  "axis": "event",
-  "title": "우리 가족에게 보내는 한마디 이벤트",
-  "host": "한국건강가정진흥원",
-  "what": "컴포즈커피 5,000원 기프티콘 (30명)",
-  "prize_value": 5000,
-  "minutes": 2,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "한국건강가정진흥원 인스타그램 팔로우",
-   "이벤트 게시물에 가족에게 전하는 한마디 댓글"
-  ],
-  "url": "https://blog.naver.com/kihfkorea/224488694419"
- },
- {
   "id": "ev-sns-kogl-blog-1130",
   "axis": "event",
   "title": "공공누리 SNS 팔로우 이벤트",
@@ -4563,26 +3416,6 @@
   "url": "https://blog.naver.com/kwwapr/224488397107"
  },
  {
-  "id": "ev-sns-mofe-blog-1129",
-  "axis": "event",
-  "title": "이게모냥 김장재료 할인 퀴즈 EVENT",
-  "host": "재정경제부",
-  "what": "커피 쿠폰 (20명)",
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "summary": [
-   "재정경제부 SNS 팔로우 후 이벤트 좋아요",
-   "김장철 농축산물 최대 40% 할인 대책 이름을 댓글로",
-   "블로그·인스타 동시 진행, 힌트는 인스타 '페이모아 경제일기장' 릴스"
-  ],
-  "url": "https://blog.naver.com/mofe_korea/224488448858"
- },
- {
   "id": "ev-sns-myartmuseum-blog-0115",
   "axis": "event",
   "title": "<헌트 슬로넴 특별전: 헌토피아> 전시 기대평 이벤트",
@@ -4602,25 +3435,6 @@
    "댓글 캡처를 네이버폼으로 제출(관람기간 2027.1.22~2.28, 서울 강서)"
   ],
   "url": "https://blog.naver.com/myartmuseumonegrove/224488985608"
- },
- {
-  "id": "ev-sns-s1-blog-1129",
-  "axis": "event",
-  "title": "에스원 창립 49주년 눈치게임 이벤트",
-  "host": "에스원",
-  "what": "커피 기프티콘 (100명)",
-  "minutes": 2,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "summary": [
-   "에스원 공식 인스타그램 팔로우",
-   "눈치게임 게시글에 1→9→7→7 댓글을 끊기지 않게 연속 작성",
-   "성공자 중 100명 추첨"
-  ],
-  "url": "https://blog.naver.com/s1corporation/224480577803"
  },
  {
   "id": "ev-sns-jejusi-blog-1206",
@@ -5043,29 +3857,6 @@
   "url": "https://pixai.art/contest/user-cinematic-moments"
  },
  {
-  "id": "ct-credit-global-ai-builders",
-  "axis": "contest",
-  "title": "글로벌 AI 빌더 챌린지 (Global AI Builder's Challenge)",
-  "host": "Refactor The World (Devpost)",
-  "what": "1~3등 팀원당 Adaption 크레딧 1,000달러(만 18세 이상) 등, 참가자 Adaption 크레딧 500달러·Momen 크레딧 100달러",
-  "minutes": 600,
-  "conditions": [
-   "크레딧 지급",
-   "회원가입 필요",
-   "AI 허용",
-   "영어",
-   "해외 참가 가능"
-  ],
-  "end_at": "2026-11-28",
-  "announce_at": "2026-12-05",
-  "summary": [
-   "사람에게 실제로 쓸모 있는 AI 프로젝트를 만들어 데모 영상·GitHub와 함께 낸다.",
-   "100점 공개 기준표로 순위를 정하며 상은 모두 크레딧·구독권 같은 비현금 상품이다.",
-   "만 13세 이상 학생만, 표준 제외국을 뺀 전 세계에서 개인 또는 6인 이하 팀으로 참가."
-  ],
-  "url": "https://global-ai-builders-challenge.devpost.com/"
- },
- {
   "id": "ct-credit-innovart-2027",
   "axis": "contest",
   "title": "이노바트 2027 예술·기술 해커톤 (InnovArt 2027)",
@@ -5129,25 +3920,6 @@
    "당첨 소식은 댓글에 답글로 알려 준다."
   ],
   "url": "https://www.youtube.com/watch?v=gPq1K4Tu-9k"
- },
- {
-  "id": "ev-korail-data-survey",
-  "axis": "event",
-  "title": "한국철도공사 대국민 공공데이터 수요조사",
-  "host": "한국철도공사",
-  "what": "응답자 중 추첨 100명에게 모바일 커피 쿠폰",
-  "minutes": 5,
-  "conditions": [
-   "로그인 X",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-11-27",
-  "summary": [
-   "코레일이 개방할 공공데이터 수요를 묻는 온라인 설문이다.",
-   "국민 누구나 네이버폼 링크로 응답할 수 있다.",
-   "참여자 가운데 100명을 추첨해 커피 쿠폰을 보낸다."
-  ],
-  "url": "https://www.data.go.kr/bbs/ntc/selectNotice.do?originId=NOTICE_0000000005154"
  },
  {
   "id": "ev-kcisa-culture-data-survey",
@@ -5382,28 +4154,6 @@
    "추첨으로 경품을 준다."
   ],
   "url": "https://www.youtube.com/watch?v=sipTnLD1wJE"
- },
- {
-  "id": "ev-sns-emart24-yt-1129",
-  "axis": "event",
-  "title": "이마트24 초판제과 책갈피 굿즈 댓글 이벤트",
-  "host": "이마트24",
-  "what": "이마트24 모바일상품권 3천 원권 (5명)",
-  "prize_value": 3000,
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-03",
-  "summary": [
-   "이마트24 공식 유튜브 영상에서 진행하는 댓글 추첨이다.",
-   "명문장 책갈피 굿즈 15종 가운데 갖고 싶은 것을 댓글로 고르면 응모된다.",
-   "이마트24 채널 구독과 해당 영상 좋아요가 함께 있어야 한다."
-  ],
-  "url": "https://www.youtube.com/watch?v=b8dh5YhbFE4"
  },
  {
   "id": "ev-sns-emart24-yt-1130",
@@ -6048,27 +4798,6 @@
   "url": "https://www.youtube.com/watch?v=zxHfkb8X_fw"
  },
  {
-  "id": "ev-sns-cj-yt-1129",
-  "axis": "event",
-  "title": "요즘그거어때? EP.3 빵지순례 구독 이벤트",
-  "host": "CJ그룹",
-  "what": "네스프레소 버츄오 팝 커피머신 (1명), 뚜레쥬르 3만원권 (3명), 배스킨라빈스 5천원권 (10명)",
-  "minutes": 5,
-  "conditions": [
-   "구독 필요",
-   "댓글 필요",
-   "국내 거주자"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-12-04",
-  "summary": [
-   "CJ그룹 공식 유튜브의 동대문 빵지순례 영상 이벤트입니다.",
-   "채널을 구독하고 3화를 본 뒤 댓글로 참여하며, 5만원 넘는 경품은 신분증 정보가 필요합니다.",
-   "당첨자는 12월 4일 참여 댓글에 대댓글로 알립니다."
-  ],
-  "url": "https://www.youtube.com/watch?v=ITfVDaf8OVQ"
- },
- {
   "id": "ev-sns-kolon-yt-1202",
   "axis": "event",
   "title": "코오롱송(유영우ver.) 감상평 댓글 이벤트",
@@ -6108,28 +4837,6 @@
    "당첨자 발표와 경품 지급은 12월 16일입니다."
   ],
   "url": "https://www.youtube.com/watch?v=yVhiXopiwLk"
- },
- {
-  "id": "ev-sns-komsco-yt-1129",
-  "axis": "event",
-  "title": "조폐 알려조! EP.10 기념메달 제안 댓글 이벤트",
-  "host": "한국조폐공사",
-  "what": "BHC 후라이드+콜라 세트 (5명)",
-  "minutes": 7,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요",
-   "참여 폼 제출 필요"
-  ],
-  "end_at": "2026-11-29",
-  "announce_at": "2026-11-30",
-  "summary": [
-   "한국조폐공사 유튜브의 해외 기념주화 영상을 보고 만들었으면 하는 기념메달을 댓글로 제안하는 이벤트입니다.",
-   "경품 발송 정보는 참여 폼에 따로 입력해야 합니다.",
-   "당첨자는 11월 30일 발표합니다."
-  ],
-  "url": "https://www.youtube.com/watch?v=TFwtSD2Uxc8"
  },
  {
   "id": "ct-global-kaggle-smart-buildings",
