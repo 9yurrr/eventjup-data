@@ -1,8 +1,57 @@
 {
- "updated": "2026-12-01 19:37",
+ "updated": "2026-12-03 02:22",
  "days": 7,
  "feeds": 73,
  "candidates": [
+  {
+   "title": "[2026년 화폐사랑 콘텐츠 공모전][대상] Money Relay",
+   "url": "https://www.youtube.com/watch?v=eg8ooFXjU9A",
+   "posted": "2026-12-02 14:50",
+   "source": "한국은행",
+   "feed": "yt:UCyK8niZNIfBTgRNkuURdoXA"
+  },
+  {
+   "title": "[2026년 화폐사랑 콘텐츠 공모전][우수상] 위인들의 재난일지",
+   "url": "https://www.youtube.com/watch?v=ozBF8WpTMIU",
+   "posted": "2026-12-02 14:50",
+   "source": "한국은행",
+   "feed": "yt:UCyK8niZNIfBTgRNkuURdoXA"
+  },
+  {
+   "title": "[2026년 화폐사랑 콘텐츠 공모전][우수상] Mission: 위조 지폐를 찾아라!",
+   "url": "https://www.youtube.com/watch?v=GboBpH8aj6Y",
+   "posted": "2026-12-02 14:50",
+   "source": "한국은행",
+   "feed": "yt:UCyK8niZNIfBTgRNkuURdoXA"
+  },
+  {
+   "title": "[2026년 화폐사랑 콘텐츠 공모전][우수상] 이것도 돈인데",
+   "url": "https://www.youtube.com/watch?v=brdsOEFz9UQ",
+   "posted": "2026-12-02 14:50",
+   "source": "한국은행",
+   "feed": "yt:UCyK8niZNIfBTgRNkuURdoXA"
+  },
+  {
+   "title": "2026 구로구 쇼츠 공모전_최우수상_구로 청년생활팩",
+   "url": "https://www.youtube.com/watch?v=UscQhKHH08U",
+   "posted": "2026-12-02 11:22",
+   "source": "구로구청 · 구로ON",
+   "feed": "yt:UCaZBVuz9Gp1l8tg-VTwRiKg"
+  },
+  {
+   "title": "🤍🩷🩵💚QWER 이마트24 일일점장 이벤트 현장 스케치💛",
+   "url": "https://www.youtube.com/watch?v=BKKOqAwVAR4",
+   "posted": "2026-12-02 09:52",
+   "source": "이마트24 | emart24",
+   "feed": "yt:UCSQ0lVqv57JVw1lOdJ2vTVA"
+  },
+  {
+   "title": "양꼬치 역사상❗ 긴장감1️⃣도 없는 퀴즈⁉️ #양꼬치 #민속순대국 #댓글이벤트",
+   "url": "https://www.youtube.com/watch?v=5-wjw48sXGU",
+   "posted": "2026-12-02 08:00",
+   "source": "양천TV",
+   "feed": "yt:UC3PmA-ZM0vjLUXcAYkWCiDw"
+  },
   {
    "title": "[이벤트] 연말 홈파티 안전 OX 퀴즈 풀고, N페이 상품권 받고!🎁",
    "url": "https://www.youtube.com/watch?v=jB4GDSd_piI",
@@ -16,20 +65,6 @@
    "posted": "2026-12-01 18:00",
    "source": "배민외식업광장",
    "feed": "yt:UCixQ1UCmPoS2IEyJ4GeHjRA"
-  },
-  {
-   "title": "🦘‘Who am I❓’ 나를 맞혀보세요! #quiz #kidsenglish #shorts #어린이 #어린이퀴즈",
-   "url": "https://www.youtube.com/watch?v=bQWnmuuornc",
-   "posted": "2026-12-01 18:00",
-   "source": "BeFM Kids",
-   "feed": "yt:UCy7NG-ZYbJ35ohbPDU1VHzg"
-  },
-  {
-   "title": "오늘은 내가 교수!📚 #quiz #kidsenglish #shorts #어린이 #job #장래희망",
-   "url": "https://www.youtube.com/watch?v=IGSbgxX9B34",
-   "posted": "2026-12-01 15:15",
-   "source": "BeFM Kids",
-   "feed": "yt:UCy7NG-ZYbJ35ohbPDU1VHzg"
   },
   {
    "title": "[EVENT] LV.3까지 풀 수 있나요? 🧩",
@@ -72,20 +107,6 @@
    "posted": "2026-11-27 17:00",
    "source": "이마트24 | emart24",
    "feed": "yt:UCSQ0lVqv57JVw1lOdJ2vTVA"
-  },
-  {
-   "title": "💡 [AI 불씨] 12월 1주 차 AI 눈뜸 퀴즈 오픈! 정답 맞히면 기프티콘 증정 🔥",
-   "url": "https://www.youtube.com/watch?v=sGvLT23WxBk",
-   "posted": "2026-11-27 14:42",
-   "source": "세종사이버대학교",
-   "feed": "yt:UCCqsGUOsc1VUANzqYFkTmZA"
-  },
-  {
-   "title": "[구독 이벤트] 산불예방도 알고~ 구독하고, 상품도 받고!",
-   "url": "https://www.youtube.com/watch?v=gasj4Dp6yP8",
-   "posted": "2026-11-25 16:52",
-   "source": "산림조합중앙회(NFCF)",
-   "feed": "yt:UCHKBt8QifSMUkv8r0eurm1g"
   }
  ],
  "skipped": [
