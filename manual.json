@@ -2383,5 +2383,49 @@
   ],
   "url": "https://ideas.lego.com/challenges/5799225d-4a0f-4587-80ac-b1e46f95564f",
   "axis": "contest"
+ },
+ {
+  "id": "ev-nodam-plus-minitest",
+  "axis": "event",
+  "title": "금연구독 PLUS 미니테스트 이벤트",
+  "host": "보건복지부",
+  "what": "LG 스탠바이미 2 1명, CGV 2인 패키지 10명, GS25 모바일 상품권 30명 추첨",
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "로그인 X",
+   "이름·휴대폰 입력",
+   "개인정보 수집 동의 필요",
+   "만 14세 미만 법정대리인 동의"
+  ],
+  "end_at": "2027-01-08",
+  "announce_at": "2027-01-29",
+  "summary": [
+   "6문항 미니테스트로 나에게 맞는 금연지원서비스를 확인하면 응모됩니다.",
+   "이름·연락처를 입력해 응모하며, 결과 카드를 인스타그램에 올리는 것은 당첨 확률을 높이는 선택 사항입니다.",
+   "5만 원 이상 경품은 제세공과금이 당첨자 부담입니다."
+  ],
+  "url": "https://nodam.kr/plus"
+ },
+ {
+  "id": "ev-mohw-lifeguard-ambassador-video",
+  "axis": "event",
+  "title": "생명대사 영상 시청 이벤트",
+  "host": "범정부 생명지킴이추진본부",
+  "what": "카카오톡 선물 5만 원권 5명, GS25 모바일 상품권 5천 원권 20명 추첨",
+  "prize_value": 50000,
+  "minutes": 10,
+  "conditions": [
+   "인스타그램 계정 필요",
+   "팔로우 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-10",
+  "announce_at": "2026-12-14",
+  "summary": [
+   "공식 인스타그램 계정을 팔로우하고 생명대사 영상 4편을 본 뒤 각 게시물에 댓글을 남깁니다.",
+   "이벤트 게시물에 참여 완료 댓글을 달면 응모가 끝납니다."
+  ],
+  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380697"
  }
 ]
