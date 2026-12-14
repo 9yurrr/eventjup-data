@@ -41,27 +41,6 @@
   "url": "https://example.com"
  },
  {
-  "id": "ct-vivid-replay-2026",
-  "axis": "contest",
-  "title": "VIVID RE:PLAY AI 영상 창작 공모전",
-  "host": "maycan",
-  "what": "1등 500만원 (총상금 2,000만원)",
-  "prize_value": 5000000,
-  "minutes": 240,
-  "conditions": [
-   "AI 필수",
-   "참가비 없음"
-  ],
-  "end_at": "2026-12-13",
-  "announce_at": "2026-12-23",
-  "summary": [
-   "지정된 6개 정식 IP를 활용한 AI 영상",
-   "30초 이상 120초 이하 (30초 미만은 시상 제외)",
-   "복수 출품 가능, 수상은 한 부문만"
-  ],
-  "url": "https://event-us.kr/maycan/event/139490"
- },
- {
   "id": "ev-energy-policy-quiz-macbook",
   "axis": "event",
   "title": "퀴즈 풀고 맥북 받자! 에너지정책소통센터·E2U 홍보캠페인",
@@ -81,47 +60,6 @@
    "자세한 자유의견도 우대 요소"
   ],
   "url": "https://e-policy.or.kr/web/lay1/bbs/S1T15C178/A/34/view.do?article_seq=6787"
- },
- {
-  "id": "ev-visitkorea-kmarket-vote",
-  "axis": "event",
-  "title": "전통시장 K-관광마켓 설문조사 이벤트",
-  "host": "한국관광공사(대한민국 구석구석)",
-  "what": "디지털 온누리상품권 5천원 20명",
-  "prize_value": 5000,
-  "minutes": 5,
-  "conditions": [
-   "본인인증 X",
-   "연락처 입력"
-  ],
-  "end_at": "2026-12-10",
-  "announce_at": "2026-12-17",
-  "summary": [
-   "K-관광마켓 11곳 중 올해 최고의 시장 1곳 고르고 이유 쓰기",
-   "만족도 조사 후 응모정보 입력하면 끝"
-  ],
-  "url": "https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=21a3d7bb-b69b-4bec-a6f7-208ac12005cd"
- },
- {
-  "id": "ev-mmca-museukly-survey",
-  "axis": "event",
-  "title": "뮤클리 2026 설문조사",
-  "host": "국립현대미술관",
-  "what": "아티제 모바일금액권 1만원 63명",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "로그인 X",
-   "본인인증 X",
-   "설문+개인정보 입력"
-  ],
-  "end_at": "2026-12-10",
-  "announce_at": "2026-12-14",
-  "summary": [
-   "국립현대미술관 뉴스레터 「뮤클리」 독자 설문",
-   "당첨자에게 개별 연락"
-  ],
-  "url": "https://mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202611120001490"
  },
  {
   "id": "ev-sns-at-kimjang-1218",
@@ -163,46 +101,6 @@
    "비공개 계정 제외"
   ],
   "url": "https://www.instagram.com/p/DfyHy3sD28Y/"
- },
- {
-  "id": "ev-sns-gangnam-ig-1210",
-  "axis": "event",
-  "title": "강남이 좋아요 EVENT",
-  "host": "서울특별시 강남구",
-  "what": "커피 기프티콘 5천원 30명",
-  "prize_value": 5000,
-  "minutes": 1,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요"
-  ],
-  "end_at": "2026-12-10",
-  "summary": [
-   "11~12월 게시물 1개 이상에 좋아요나 댓글",
-   "발표는 12/23~31 중, DM으로 주소 수집"
-  ],
-  "url": "https://www.instagram.com/p/DfqZX2wgcVH/"
- },
- {
-  "id": "ev-sns-gwangjussg-ig-1213",
-  "axis": "event",
-  "title": "광주신세계 HOLIDAY GIFT EVENT",
-  "host": "광주신세계",
-  "what": "러쉬 홀리데이 기프트 세트(3만원 상당) 10명",
-  "prize_value": 30000,
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-12-13",
-  "announce_at": "2026-12-16",
-  "summary": [
-   "감사 사연을 댓글로",
-   "공유·태그는 선택"
-  ],
-  "url": "https://www.instagram.com/p/DfYb2dlhgkK/"
  },
  {
   "id": "ct-global-codegeist-2026",
@@ -471,27 +369,6 @@
   "url": "https://www.sjcu.ac.kr/aispark/main/index.asp#quiz"
  },
  {
-  "id": "ct-chungnam-traffic-safety",
-  "axis": "contest",
-  "title": "충청남도 자치경찰위원회 교통안전 콘텐츠(포스터·숏폼) 공모전",
-  "host": "충청남도자치경찰위원회",
-  "what": "총상금 600만원, 숏폼 대상 200만원, 포스터 대상 100만원",
-  "prize_value": 2000000,
-  "minutes": 180,
-  "conditions": [
-   "AI 허용(사용 표기)",
-   "누구나(개인 또는 2인 팀)",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-11",
-  "summary": [
-   "교통안전 포스터(A2) 또는 60초 이하 세로 숏폼",
-   "분야당 2편까지",
-   "접수 11/11~12/11 18:00"
-  ],
-  "url": "https://www.chungnam.go.kr/contest/competition/codeManage/view.do?menuNo=2600003&pssrpDspyCd=10016"
- },
- {
   "id": "ct-chest-idea-2026",
   "axis": "contest",
   "title": "사랑의열매 배분사업 아이디어 공모전",
@@ -682,38 +559,6 @@
   "url": "https://www.hackster.io/giveaways/Hackster-Holidays-2026"
  },
  {
-  "id": "ev-mois-innovation-vote-minister",
-  "axis": "event",
-  "title": "장관급 중앙행정기관 2026 정부혁신 우수사례 국민투표",
-  "host": "행정안전부",
-  "what": "갤럭시 버즈4 1명, 배달의민족 교환권 40명, 다이소 교환권 400명 추첨",
-  "minutes": 5,
-  "end_at": "2026-12-13",
-  "summary": [
-   "장관급 25개 기관 혁신사례 중 우수사례 3건에 투표",
-   "국민 누구나 참여, 소통24(모두의 광장)에서 진행",
-   "갤럭시 버즈4는 1위 사례 투표자 중 추첨"
-  ],
-  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=b27603eb3aaa45b286d4a71b0d02875d",
-  "conditions": []
- },
- {
-  "id": "ev-mois-innovation-vote-vice",
-  "axis": "event",
-  "title": "차관급 중앙행정기관 2026 정부혁신 우수사례 국민투표",
-  "host": "행정안전부",
-  "what": "갤럭시 버즈4 1명, 배달의민족 교환권 40명, 다이소 교환권 400명 추첨",
-  "minutes": 5,
-  "end_at": "2026-12-13",
-  "summary": [
-   "차관급 23개 기관 혁신사례 중 우수사례 3건에 투표",
-   "국민 누구나 참여, 소통24(모두의 광장)에서 진행",
-   "장관급 투표와 별도 이벤트라 둘 다 참여 가능"
-  ],
-  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=34c91837d0b34becbc65761b8d2a0224",
-  "conditions": []
- },
- {
   "id": "ev-goodprice-satisfaction-survey",
   "axis": "event",
   "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사 이벤트",
@@ -785,49 +630,6 @@
   ],
   "url": "https://www.mudfestival.or.kr/foundation/board/read?boardManagementNo=1&boardNo=1264&searchCategory=1&page=1&searchType=&searchWord=&level=2&menuNo=6",
   "conditions": []
- },
- {
-  "id": "ev-sns-guro-yt-1211",
-  "axis": "event",
-  "title": "구로구 유튜브 구독 이벤트",
-  "host": "서울 구로구청",
-  "what": "메가커피 모바일금액권 5천 원권 (100명)",
-  "prize_value": 5000,
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-11",
-  "announce_at": "2026-12-29",
-  "summary": [
-   "구로구에 관심 있는 누구나 참여 가능.",
-   "채널 구독 화면을 캡처해 네이버폼에 첨부·제출.",
-   "발표·경품 지급 때까지 구독 유지."
-  ],
-  "url": "https://www.youtube.com/watch?v=6ovo9qAp2fk"
- },
- {
-  "id": "ev-sns-uniqlo-yt-1210",
-  "axis": "event",
-  "title": "유니클로 감사제 소문내기 구독자 이벤트",
-  "host": "유니클로 코리아",
-  "what": "유니클로 모바일 상품권 3만 원권 (100명)",
-  "prize_value": 30000,
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-12-10",
-  "announce_at": "2026-12-16",
-  "summary": [
-   "채널 구독과 영상 좋아요를 누른다.",
-   "감사제에 대한 기대감을 댓글로 남기면 참여 완료.",
-   "14세 미만 참여 불가, 발표는 고정 댓글."
-  ],
-  "url": "https://www.youtube.com/watch?v=562NZidWkwQ"
  },
  {
   "id": "ev-sns-digitalzone-blog-1215",
@@ -1071,47 +873,6 @@
   "url": "https://www.worldphoto.org/pro"
  },
  {
-  "id": "ev-sns-ig-mmk-sns-survey",
-  "axis": "event",
-  "title": "2026 하반기 국립해양박물관 SNS 만족도 설문조사 EVENT",
-  "host": "국립해양박물관",
-  "what": "커피 쿠폰",
-  "minutes": 5,
-  "conditions": [
-   "팔로우 필요",
-   "설문 제출 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-12-13",
-  "announce_at": "2026-12-15",
-  "summary": [
-   "국립해양박물관 인스타그램 팔로우 또는 블로그 이웃 추가.",
-   "링크(구글폼)에서 설문조사에 참여한다."
-  ],
-  "url": "https://www.instagram.com/p/DgESt7YHbe8/"
- },
- {
-  "id": "ev-sns-ig-mmk-exhibit-quiz",
-  "axis": "event",
-  "title": "국립해양박물관 전시 제목 맞히기 EVENT",
-  "host": "국립해양박물관",
-  "what": "투썸플레이스 스초생 5명 (인스타그램 기준)",
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요",
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-12-13",
-  "announce_at": "2026-12-15",
-  "summary": [
-   "@_mmkofficial_을 팔로우한다.",
-   "퀴즈 정답을 이벤트 게시물 댓글로 남긴다.",
-   "블로그·페이스북·유튜브에서도 채널별 경품으로 동시 진행."
-  ],
-  "url": "https://www.instagram.com/p/Df9Abu0HVHW/"
- },
- {
   "id": "ev-sns-ig-hoyalenskorea-yearend-follow",
   "axis": "event",
   "title": "한국호야렌즈 인스타그램 팔로우 연말 이벤트",
@@ -1170,69 +931,6 @@
    "총상금 200만원"
   ],
   "url": "https://www.ywcf.or.kr/notices/3542"
- },
- {
-  "id": "ct-miryang-arirang-ai-poster",
-  "axis": "contest",
-  "title": "밀양아리랑대축제 AI 포스터 공모전",
-  "host": "밀양시",
-  "what": "최우수 50만원, 우수 20만원(2명)",
-  "prize_value": 500000,
-  "minutes": 60,
-  "conditions": [
-   "로그인 X",
-   "이름·휴대폰 입력",
-   "AI 허용"
-  ],
-  "end_at": "2026-12-11",
-  "announce_at": "2026-12-18",
-  "summary": [
-   "생성형 AI로 축제 홍보 포스터 이미지 제작(4:5 세로)",
-   "누구나 개인 1인 1점, 네이버폼 접수",
-   "12/11(금) 18:00 마감"
-  ],
-  "url": "https://www.miryang.go.kr/web/bbs/selectNoticeDetail.do?mnNo=20901000000&bbsId=BBSMSTR_000000000077&nttId=200431"
- },
- {
-  "id": "ct-eumseong-blog-2026",
-  "axis": "contest",
-  "title": "2026 음성군 블로그 공모전 「음·성」",
-  "host": "충북 음성군",
-  "what": "최우수 100만원, 우수 35만원(2명), 장려 10만원(3명)",
-  "prize_value": 1000000,
-  "minutes": 240,
-  "conditions": [
-   "로그인 X",
-   "블로그 게시 필요"
-  ],
-  "end_at": "2026-12-11",
-  "announce_at": "2026-12-18",
-  "summary": [
-   "음성군 당일치기 여행 후 본인 블로그에 여행기(사진 10장 이상)",
-   "게시 후 담당자 이메일로 신청서 송부",
-   "누구나 1인 1작품"
-  ],
-  "url": "https://blog.naver.com/eumseonggun/224479038500"
- },
- {
-  "id": "ev-sns-dgopera-blog-1213",
-  "axis": "event",
-  "title": "대구오페라하우스 SNS 만족도 조사",
-  "host": "대구오페라하우스",
-  "what": "배달의민족 1만원권(10명), 투썸 카페라떼(30명)",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "로그인 X",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-13",
-  "announce_at": "2026-12-14",
-  "summary": [
-   "네이버폼 SNS 만족도 설문 제출",
-   "추첨 40명 기프티콘"
-  ],
-  "url": "https://blog.naver.com/dgoperahouse/224488525586"
  },
  {
   "id": "ev-sns-myartmuseum-blog-0115",
@@ -1351,29 +1049,6 @@
   "url": "https://genhacks-open.devpost.com/"
  },
  {
-  "id": "ct-global-safespace-hacks",
-  "axis": "contest",
-  "title": "세이프스페이스 해커톤 – 더 안전한 세상 만들기 (SafeSpace Hacks)",
-  "host": "SafeSpace / Devpost",
-  "what": "1등 39만 2천원 ($280)",
-  "prize_value": 392000,
-  "minutes": 900,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "학생 한정",
-   "성년 이상",
-   "계정 가입 필요"
-  ],
-  "end_at": "2026-12-10",
-  "summary": [
-   "사람·지역사회·시스템을 더 안전하게 만드는 프로젝트(보안·사회공헌 등) 제작",
-   "현금은 1등만, 2·3등은 명예상",
-   "마감 12/9 17:00 EST(한국 12/10 07:00)"
-  ],
-  "url": "https://safespace-hacks.devpost.com/"
- },
- {
   "id": "ct-global-hetic-ai-agents-founders",
   "axis": "contest",
   "title": "창업자를 위한 AI 에이전트 챌린지 (AI Agents for Founders Challenge — HETIC 2026)",
@@ -1460,29 +1135,6 @@
   "url": "https://chromaawards.com/faq"
  },
  {
-  "id": "ct-credit-pixai-zundamon",
-  "axis": "contest",
-  "title": "PixAI × 즌다몬 생일 공식 콘테스트 (Happy Birthday, Zundamon!)",
-  "host": "PixAI",
-  "what": "1위 PixAI 크레딧 570만 개(5명), 2위 200만 개(10명), 3위 5만 개(30명) — 총 5,000만 크레딧",
-  "minutes": 30,
-  "conditions": [
-   "크레딧 지급",
-   "회원가입 필요",
-   "AI 허용",
-   "영어",
-   "해외 참가 가능",
-   "태그 필요"
-  ],
-  "end_at": "2026-12-11",
-  "summary": [
-   "11월 21일부터 PixAI에서 만든 즌다몬 그림을 지정 태그를 달아 콘테스트에 낸다.",
-   "가장 좋아요를 많이 받은 작품 하나로 순위를 매기며 여러 장 응모할 수 있다.",
-   "PixAI 공식 주최 콘테스트로 45명에게 크레딧을 나눠 준다."
-  ],
-  "url": "https://pixai.art/contest/pixai-zundamon-collab"
- },
- {
   "id": "ct-credit-innovart-2027",
   "axis": "contest",
   "title": "이노바트 2027 예술·기술 해커톤 (InnovArt 2027)",
@@ -1525,26 +1177,6 @@
    "AI 활용·사회적 영향·구현·사용성·창의성 기준으로 심사한다."
   ],
   "url": "https://teens-in-ai.devpost.com/"
- },
- {
-  "id": "ct-global-relate-neo4j",
-  "axis": "contest",
-  "title": "Neo4j 그래프 DB 렐레이트 해커톤 (Relate by Neo4j Hackathon)",
-  "host": "Neo4j",
-  "what": "1등 맥 스튜디오 M5 Max(약 3,799달러 상당), 2등 맥 미니 M6, 3등 맥 미니 M6",
-  "prize_value": 5318600,
-  "minutes": 1200,
-  "conditions": [
-   "해외 참가 가능",
-   "영어"
-  ],
-  "end_at": "2026-12-11",
-  "summary": [
-   "Neo4j의 가벼운 그래프 데이터베이스 Relate를 써서 AI 에이전트나 앱을 새로 만들어 내는 온라인 대회입니다.",
-   "만 18세 이상이면 미국 제재국 거주자를 빼고 어느 나라에서나 참가할 수 있습니다.",
-   "공개 GitHub 저장소에 relate 토픽을 달아 Devpost로 제출하며, 마감은 미국 태평양시간 12월 11일 오후 6시입니다."
-  ],
-  "url": "https://relate.devpost.com/"
  },
  {
   "id": "ct-global-writers-of-the-future-q1",
@@ -1672,49 +1304,6 @@
   "url": "https://www.hackster.io/contests/emotion-in-motion"
  },
  {
-  "id": "ev-koddi-challenge-mv-1211",
-  "axis": "event",
-  "title": "한국장애인개발원 공식 챌린지 뮤직비디오 리포스트 이벤트",
-  "host": "한국장애인개발원",
-  "what": "추첨 100명 메가MGC커피 아이스 아메리카노",
-  "minutes": 5,
-  "conditions": [
-   "만 14세 이상",
-   "공유 필요",
-   "공개 계정 필요",
-   "개인정보 입력"
-  ],
-  "end_at": "2026-12-11",
-  "announce_at": "2026-12-16",
-  "summary": [
-   "공식 챌린지 뮤직비디오 릴스를 본인 SNS 공개 계정에 리포스트한다.",
-   "인증 사진과 참여 정보를 온라인 설문 폼에 제출하면 추첨 대상이 된다."
-  ],
-  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380668"
- },
- {
-  "id": "ev-sns-yangcheon-yt-1213",
-  "axis": "event",
-  "title": "양천TV 양.꼬.치 EP.12 목1동 퀴즈 댓글 이벤트",
-  "host": "서울 양천구청(양천TV)",
-  "what": "배달의민족 1만원권 (30명)",
-  "prize_value": 10000,
-  "minutes": 8,
-  "conditions": [
-   "구독 필요",
-   "댓글 필요",
-   "네이버폼 제출 필요"
-  ],
-  "end_at": "2026-12-13",
-  "announce_at": "2026-12-16",
-  "summary": [
-   "양천구 공식 유튜브의 목1동 소개 영상을 보고 퀴즈 답을 댓글로 다는 이벤트입니다.",
-   "구독 인증 화면과 댓글 캡처를 네이버폼에 올려야 참여가 끝납니다.",
-   "당첨자는 12월 16일 영상 고정 댓글로 발표합니다."
-  ],
-  "url": "https://www.youtube.com/watch?v=KXt7NKNyTjg"
- },
- {
   "id": "ev-sns-nfcf-yt-1215",
   "axis": "event",
   "title": "산림조합중앙회 산불예방 유튜브 구독 이벤트",
@@ -1784,80 +1373,6 @@
    "제출은 캐글 노트북(인터넷 차단, 공개 사전학습 모델 허용)"
   ],
   "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
-  "axis": "contest"
- },
- {
-  "id": "ct-global-zindi-genai-for-good-cities",
-  "title": "도시 문제 해결 생성형 AI 챌린지 1단계 (GenAI for Good Challenge: Cities Edition)",
-  "host": "IEEE Humanitarian Technologies × UNDP / Zindi",
-  "what": "최종 선정 시 시제품 지원금 1,400만원 ($10,000), 도시 시범사업 선정 시 최대 $30,000 추가",
-  "prize_value": 14000000,
-  "minutes": 1800,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "AI 허용",
-   "2인 이상 팀만 참가",
-   "계정 가입 필요",
-   "3B 이하 생성 모델 1개만 사용"
-  ],
-  "end_at": "2026-12-13",
-  "announce_at": "2027-02-28",
-  "summary": [
-   "도시 관련 질문에 답하는 소형 생성형 AI 시스템을 만들어 리더보드로 기술 평가",
-   "12/13 기준 상위 100팀이 패널 심사로 넘어가 제안서까지 평가받음",
-   "상금이 아니라 시제품 제작·도시 시범 적용 지원금 형태"
-  ],
-  "url": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
-  "axis": "contest"
- },
- {
-  "id": "ct-global-zindi-underwater-vessel-noise",
-  "title": "수중 선박 소음 분석 AI 챌린지 (Underwater Vessel Noise Challenge)",
-  "host": "주남아공 프랑스대사관 / Zindi",
-  "what": "1등 210만원 ($1,500) + ChangeNOW 서밋 2027 발표 초청, 2등 $1,000, 우수 보고서상 $1,000×2",
-  "prize_value": 2100000,
-  "minutes": 1500,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "AI 허용",
-   "팀 가능(최대 4명)",
-   "계정 가입 필요",
-   "오픈소스 도구만 사용"
-  ],
-  "end_at": "2026-12-13",
-  "summary": [
-   "수중 음향 데이터에서 선박 소음을 찾아내고 시간·위치를 맞히는 모델을 겨룸",
-   "리더보드 순위와 상관없이 연구 보고서를 내면 별도 보고서상 심사",
-   "제출 마감 12/13 11:30 UTC(한국 20:30)"
-  ],
-  "url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
-  "axis": "contest"
- },
- {
-  "id": "ct-global-zindi-hotosm-highway",
-  "title": "위성사진으로 아프리카 도로망 그리기 AI 챌린지 (HOTOSM African Highway Segmentation)",
-  "host": "Humanitarian OpenStreetMap Team / Zindi",
-  "what": "1등 168만원 ($1,200), 2등 $800, 3등 $500",
-  "prize_value": 1680000,
-  "minutes": 1500,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "AI 허용",
-   "팀 가능(최대 4명)",
-   "계정 가입 필요",
-   "공개 사전학습 모델 허용",
-   "AutoML 금지"
-  ],
-  "end_at": "2026-12-13",
-  "summary": [
-   "위성 영상에서 도로 중심선을 뽑아 실제 도로망과 얼마나 맞는지 겨룸",
-   "우승 방법은 자원봉사 지도 제작자용 AI 도구 개선에 쓰임",
-   "상위 10팀은 마감 후 48시간 안에 코드 제출"
-  ],
-  "url": "https://zindi.world/competitions/hotosm-african-highway-segmentation",
   "axis": "contest"
  },
  {
@@ -1979,48 +1494,6 @@
   "url": "https://nodam.kr/plus"
  },
  {
-  "id": "ev-mohw-lifeguard-ambassador-video",
-  "axis": "event",
-  "title": "생명대사 영상 시청 이벤트",
-  "host": "범정부 생명지킴이추진본부",
-  "what": "카카오톡 선물 5만 원권 5명, GS25 모바일 상품권 5천 원권 20명 추첨",
-  "prize_value": 50000,
-  "minutes": 10,
-  "conditions": [
-   "인스타그램 계정 필요",
-   "팔로우 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-12-10",
-  "announce_at": "2026-12-14",
-  "summary": [
-   "공식 인스타그램 계정을 팔로우하고 생명대사 영상 4편을 본 뒤 각 게시물에 댓글을 남깁니다.",
-   "이벤트 게시물에 참여 완료 댓글을 달면 응모가 끝납니다."
-  ],
-  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380697"
- },
- {
-  "id": "ev-hira-hero-test-1213",
-  "axis": "event",
-  "title": "건강보험심사평가원 숨겨진 히어로 능력 찾기 이벤트",
-  "host": "건강보험심사평가원",
-  "what": "네이버페이 포인트 5,000원 (100명 추첨)",
-  "prize_value": 5000,
-  "minutes": 5,
-  "conditions": [
-   "팔로우 필요",
-   "로그인 X"
-  ],
-  "end_at": "2026-12-13",
-  "announce_at": "2026-12-16",
-  "summary": [
-   "심평원 SNS 채널을 팔로우한다.",
-   "히어로 능력 테스트를 마치고 결과 화면을 캡처한다.",
-   "캡처 화면을 신청 폼에 제출하면 추첨 대상이 된다."
-  ],
-  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380728"
- },
- {
   "id": "ev-koddi-didimdol-vote-1220",
   "axis": "event",
   "title": "한국장애인개발원 월간 디딤돌 BEST 콘텐츠 투표 이벤트",
@@ -2038,25 +1511,6 @@
    "구글 폼에 참여 정보를 입력해 제출한다."
   ],
   "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380727"
- },
- {
-  "id": "ev-hira-nonbenefit-review-1213",
-  "axis": "event",
-  "title": "건강보험심사평가원 비급여 진료비 정보 서비스 이용후기 이벤트",
-  "host": "건강보험심사평가원",
-  "what": "소정의 경품 (50명 추첨)",
-  "minutes": 15,
-  "conditions": [
-   "SNS 후기 게시 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-13",
-  "summary": [
-   "심평원 비급여 진료비 정보 서비스를 이용해 본다.",
-   "이용 후기를 개인 블로그나 인스타그램 등에 올린다.",
-   "네이버 폼으로 응모하고, 당첨자는 문자로 안내받는다."
-  ],
-  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380726"
  },
  {
   "id": "ev-seoul-top10-news-vote-1218",
