@@ -1622,5 +1622,52 @@
    "참가하려면 계정을 만들고 규칙에 동의해야 함."
   ],
   "url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/"
+ },
+ {
+  "id": "ev-ssis-welfare-goldenbell-1222",
+  "axis": "event",
+  "title": "신청주의개선 복지 골든벨 퀴즈 이벤트",
+  "host": "한국사회보장정보원(보건복지부 국민참여이벤트 게시)",
+  "what": "투썸플레이스 아메리카노 모바일 교환권 40명 (3문항 모두 맞힌 사람 중 추첨)",
+  "prize_value": 4500,
+  "minutes": 3,
+  "conditions": [
+   "팔로우 필요",
+   "댓글 필요",
+   "인스타그램 계정 필요"
+  ],
+  "end_at": "2026-12-22",
+  "announce_at": "2026-12-28",
+  "summary": [
+   "보건복지부·한국사회보장정보원·복지로 채널 중 하나를 팔로우",
+   "게시물의 퀴즈 3문항을 확인하고 답을 댓글 한 개에 작성",
+   "당첨자는 12월 28일 스토리와 개별 DM으로 안내"
+  ],
+  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380748"
+ },
+ {
+  "id": "ct-global-pico-space-program",
+  "axis": "contest",
+  "title": "AI로 만드는 PICO 공간 컴퓨팅 앱 개발 대회 (Build with AI - PICO Space Program)",
+  "host": "PICO / Devpost",
+  "what": "총상금 7,140만원 ($51,000), 안드로이드 부문 1등 1,400만원 ($10,000)",
+  "prize_value": 14000000,
+  "minutes": 1800,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "팀 가능",
+   "만 18세 이상",
+   "계정 가입 필요",
+   "AI 허용"
+  ],
+  "end_at": "2027-02-01",
+  "announce_at": "2027-02-15",
+  "summary": [
+   "PICO 공간 컴퓨팅 플랫폼용 앱을 코틀린 또는 유니티로 만들고 에뮬레이터로 시연 영상을 내는 온라인 대회",
+   "헤드셋 없이 참가 가능, 마감 2/1 12:00 PT(한국 2/2 05:00), 제외국에 한국 명시 없음",
+   "부문별 1등 $10,000(안드로이드)·$5,000(유니티), 대학 팀 별도 상금"
+  ],
+  "url": "https://pico-space-program.devpost.com/"
  }
 ]
