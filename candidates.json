@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-13 18:32",
+ "updated": "2026-12-14 18:57",
  "days": 7,
  "feeds": 73,
  "candidates": [
+  {
+   "title": "[#이벤트] 칼질 못한다던 봉사자의 정체, 박은영 셰프가 몰래 찾아왔습니다｜몰래 온 손님｜Worldvision 월드비전",
+   "url": "https://www.youtube.com/watch?v=ffyx99fmzTI",
+   "posted": "2026-12-14 17:30",
+   "source": "월드비전 World Vision Korea",
+   "feed": "yt:UC-8ThxuEDCfT9Mw-PFiXPYA"
+  },
+  {
+   "title": "[이벤트] BeFM Kids 유튜브 채널 만족도 조사 EVENT🎁",
+   "url": "https://www.youtube.com/watch?v=a4v5ZljF2zc",
+   "posted": "2026-12-14 14:34",
+   "source": "BeFM Kids",
+   "feed": "yt:UCy7NG-ZYbJ35ohbPDU1VHzg"
+  },
   {
    "title": "#event [KOBC뉴스] 든든한 바다, 따뜻한 동행 : 한국해양진흥공사 11월 소식",
    "url": "https://www.youtube.com/watch?v=3TQ6kW8SxBk",
@@ -65,27 +79,6 @@
    "posted": "2026-12-09 13:54",
    "source": "구로구청 · 구로ON",
    "feed": "yt:UCaZBVuz9Gp1l8tg-VTwRiKg"
-  },
-  {
-   "title": "[댓글 이벤트🎁] 김아영 | 무언가를 좋아한다는 힘은 나를 응원하는 힘을 생기게 하는 것｜자립선배｜Worldvision 월드비전",
-   "url": "https://www.youtube.com/watch?v=GMF0CxzV5mc",
-   "posted": "2026-12-07 17:30",
-   "source": "월드비전 World Vision Korea",
-   "feed": "yt:UC-8ThxuEDCfT9Mw-PFiXPYA"
-  },
-  {
-   "title": "💡 [AI 불씨] 12월 2주 차 AI 눈뜸 퀴즈 오픈! 정답 맞히면 기프티콘 증정",
-   "url": "https://www.youtube.com/watch?v=dfPHRu8KtVk",
-   "posted": "2026-12-07 16:53",
-   "source": "세종사이버대학교",
-   "feed": "yt:UCCqsGUOsc1VUANzqYFkTmZA"
-  },
-  {
-   "title": "세종사이버대학교 12월 유튜브 이벤트 🏢‘산업체위탁전형’ 퀴즈 이벤트🏢",
-   "url": "https://www.youtube.com/watch?v=W6xLem1886U",
-   "posted": "2026-12-07 11:53",
-   "source": "세종사이버대학교",
-   "feed": "yt:UCCqsGUOsc1VUANzqYFkTmZA"
   }
  ],
  "skipped": [
