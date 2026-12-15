@@ -1581,5 +1581,87 @@
    "부문별 1등 $10,000(안드로이드)·$5,000(유니티), 대학 팀 별도 상금"
   ],
   "url": "https://pico-space-program.devpost.com/"
+ },
+ {
+  "id": "ev-modu-customs-eval-1221",
+  "axis": "event",
+  "title": "관세청 자체평가 과제 국민체감도 평가 참여 이벤트",
+  "host": "관세청",
+  "what": "커피 쿠폰 (추첨 50명)",
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-21",
+  "summary": [
+   "관세청 자체평가 과제 22개 중 국민에게 도움이 된다고 생각하는 5개를 고르는 투표다.",
+   "투표에 참여한 사람 중 50명을 추첨해 커피 쿠폰을 준다."
+  ],
+  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?qustnr_id=e73de7a30af4484e94ee84ad683c275f"
+ },
+ {
+  "id": "ev-modu-mpb-policy-mvp-1224",
+  "axis": "event",
+  "title": "기획예산처 '26년 정책 MVP 심사 투표 이벤트",
+  "host": "기획예산처",
+  "what": "2만원 상당 커피쿠폰 (추첨 100명)",
+  "prize_value": 20000,
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "로그인 X",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-24",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "우수하다고 생각하는 정책 3가지를 골라 투표한다.",
+   "투표를 마친 뒤 이름과 연락처를 남기면 자동으로 추첨에 들어간다.",
+   "당첨자는 12월 30~31일에 문자로 쿠폰을 받는다."
+  ],
+  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?qustnr_id=bea089b01d2447d7b4cc816e2798c4d0"
+ },
+ {
+  "id": "ct-khs-disaster-safety-2027",
+  "axis": "contest",
+  "title": "2027 국가유산 재난안전 공모전",
+  "host": "국가유산청",
+  "what": "동영상 부문 최우수 200만 원, 포스터 부문 최우수 170만 원 (국가유산청장상 12점, 총 1,000만 원)",
+  "prize_value": 2000000,
+  "minutes": 120,
+  "conditions": [
+   "대한민국 국민 누구나",
+   "개인 또는 3인 이내 팀",
+   "온라인 접수"
+  ],
+  "end_at": "2026-12-28",
+  "summary": [
+   "동영상과 포스터 두 부문으로 작품을 받는다.",
+   "대한민국 국민이면 개인 또는 대표자 포함 3인 이내 팀으로 참가한다.",
+   "공모전 전용 누리집에서 온라인으로 제출한다."
+  ],
+  "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=21805&no=28465&bbzId=newpublic&mn=NS_01_01"
+ },
+ {
+  "id": "ct-kriss-shortform-2027",
+  "axis": "contest",
+  "title": "2027 KRISS 60초 숏폼 공모전 「측정으로 소개해요」",
+  "host": "한국표준과학연구원",
+  "what": "총상금 200만 원",
+  "minutes": 120,
+  "conditions": [
+   "대한민국 국민 누구나",
+   "개인 또는 팀",
+   "세로형 영상"
+  ],
+  "end_at": "2027-01-29",
+  "announce_at": "2027-02-22",
+  "summary": [
+   "15초 이상 60초 이하의 세로형(9:16) 영상을 제출한다.",
+   "대한민국 국민이면 개인 또는 팀으로 참가할 수 있다.",
+   "접수는 2026-12-11부터이며 심사 후 2027-02-22 결과를 발표한다."
+  ],
+  "url": "https://kriss.re.kr/board.es?act=view&bid=0002&list_no=63973&mid=a10503000000"
  }
 ]
