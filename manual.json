@@ -313,26 +313,6 @@
   "url": "https://www.kaggle.com/competitions/squares-in-squares"
  },
  {
-  "id": "ev-global-rog-ace-your-setup",
-  "axis": "event",
-  "title": "ROG 에이스 유어 셋업 글로벌 경품 (ROG Ace Your Setup Global Giveaway)",
-  "host": "ASUS ROG",
-  "what": "대상: ROG 키보드·마우스·헤드셋·모니터 풀세트 1명 외 다수",
-  "minutes": 10,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "계정 가입 필요"
-  ],
-  "end_at": "2026-12-14",
-  "summary": [
-   "Gleam 페이지에서 과제를 할수록 응모권 증가, 구매 불필요",
-   "기간 ~12/13 23:59:59 대만 시간(한국 12/14 00:59), 규정에 open worldwide 명시",
-   "당첨자는 추첨 후 31일 안에 통보"
-  ],
-  "url": "https://rog.asus.com/event/ace-your-setup-giveaway/"
- },
- {
   "id": "ev-vegemil-webzine-quiz-q4",
   "axis": "event",
   "title": "정식품 웹진 낱말퀴즈 「퀴즈를 맞혀라!」",
@@ -385,26 +365,6 @@
    "접수 11/16~2027/01/15, 발표 2027년 3월"
   ],
   "url": "https://www.chest-contest.co.kr/info.asp"
- },
- {
-  "id": "ct-molit-smartcity-ai",
-  "axis": "contest",
-  "title": "국가시범도시 AI 아이디어·기술 공모전",
-  "host": "국토교통부·스마트도시협회",
-  "what": "트랙01 대상 100만원(총상금 1,000만원)",
-  "prize_value": 1000000,
-  "minutes": 120,
-  "conditions": [
-   "트랙01 국민 누구나(개인)",
-   "14세 미만은 보호자 동의"
-  ],
-  "end_at": "2026-12-14",
-  "summary": [
-   "트랙01: 국가시범도시 AI 활용 아이디어 제안",
-   "트랙02는 기업·기관 대상(대상 300만원)",
-   "마감 12/14 18:00, 발표 12월 하순"
-  ],
-  "url": "https://smartcity-ai.kr/"
  },
  {
   "id": "ct-sjcu-ai-bulssi",
@@ -1373,54 +1333,6 @@
    "제출은 캐글 노트북(인터넷 차단, 공개 사전학습 모델 허용)"
   ],
   "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
-  "axis": "contest"
- },
- {
-  "id": "ct-global-zindi-fongbe-tonal-asr",
-  "title": "베냉 퐁베어 성조 음성인식 AI 챌린지 (Frugal Tonal ASR Challenge for Fongbe)",
-  "host": "베냉 디지털전환혁신부 / Zindi",
-  "what": "1등 350만원 ($2,500), 2등 $1,500, 3등 $1,000",
-  "prize_value": 3500000,
-  "minutes": 1500,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "AI 허용",
-   "팀 가능(최대 4명)",
-   "계정 가입 필요",
-   "오픈소스 도구만 사용"
-  ],
-  "end_at": "2026-12-14",
-  "summary": [
-   "성조가 뜻을 바꾸는 서아프리카 언어 퐁베어 음성을 글자로 옮기는 모델을 겨룸",
-   "적은 자원으로 돌아가는 가벼운 모델이 목표",
-   "데이터는 대회 용도로만 쓰고 끝나면 삭제해야 함"
-  ],
-  "url": "https://zindi.world/competitions/frugal-tonal-asr-challenge-for-fongbe",
-  "axis": "contest"
- },
- {
-  "id": "ct-global-zindi-dischem-product-data",
-  "title": "약국 상품 정보 자동 보강 AI 챌린지 (Dis-Chem Product Data Enrichment Challenge)",
-  "host": "Dis-Chem / Zindi",
-  "what": "1등 350만원 ($2,500), 2등 $1,500, 3등 $1,000",
-  "prize_value": 3500000,
-  "minutes": 1800,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "AI 허용",
-   "팀 가능(최대 4명)",
-   "계정 가입 필요",
-   "1단계 통과 시 2단계(12/25~1/15) 진행"
-  ],
-  "end_at": "2026-12-14",
-  "summary": [
-   "남아공 약국 체인의 상품 설명·속성 정보를 AI로 채우고 다듬는 과제",
-   "1단계는 상품 정보 10개 항목을 LLM 심사로 채점",
-   "선발되면 2단계에서 전체 보강 시스템을 직접 구축"
-  ],
-  "url": "https://zindi.world/competitions/dischem-product-data-entichment-challenge",
   "axis": "contest"
  },
  {
