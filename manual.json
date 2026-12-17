@@ -128,30 +128,6 @@
   "url": "https://codegeist2026.devpost.com/"
  },
  {
-  "id": "ct-global-qnx-hackathon",
-  "axis": "contest",
-  "title": "QNX 글로벌 해커톤 (QNX Global Hackathon)",
-  "host": "BlackBerry QNX / Devpost",
-  "what": "총상금 7,000만원 ($50,000), 대상 1,400만원 ($10,000)",
-  "prize_value": 14000000,
-  "minutes": 1800,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "팀 가능",
-   "만 18세 이상",
-   "계정 가입 필요"
-  ],
-  "end_at": "2026-12-16",
-  "announce_at": "2027-02-05",
-  "summary": [
-   "QNX 8.0 실시간 OS에서 도는 앱·드라이버를 개발(QEMU 에뮬레이터도 가능)",
-   "마감 12/15 14:00 ET(한국 12/16 04:00), 제외국에 한국 없음",
-   "대상 $10,000, 부문상 $4,000 등"
-  ],
-  "url": "https://qnx.devpost.com/"
- },
- {
   "id": "ct-global-open-agentic-web",
   "axis": "contest",
   "title": "오픈 에이전틱 웹 챌린지 (Open Agentic Web Challenge)",
@@ -266,28 +242,6 @@
    "제외국은 크림·DNR·LNR·쿠바·이란·북한뿐"
   ],
   "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027"
- },
- {
-  "id": "ct-global-kaggle-enveda-casmi",
-  "axis": "contest",
-  "title": "질량분석 스펙트럼으로 분자 구조 맞히기 (Enveda CASMI 2026)",
-  "host": "Enveda / Kaggle",
-  "what": "총상금 7,000만원 ($50,000), 1등 2,240만원 ($16,000)",
-  "prize_value": 22400000,
-  "minutes": 2400,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "팀 가능",
-   "계정 가입 필요"
-  ],
-  "end_at": "2026-12-15",
-  "summary": [
-   "질량분석 데이터로 저분자의 2D 화학 구조 예측(Notebook 제출)",
-   "최종 마감 12/14 23:59 UTC(한국 12/15 08:59), 참가 등록 마감 12/7",
-   "제외국은 크림·DNR·LNR·쿠바·이란·북한뿐"
-  ],
-  "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"
  },
  {
   "id": "ct-global-kaggle-squares-in-squares",
@@ -431,28 +385,6 @@
   "url": "https://www.worldphoto.org/sony-world-photography-awards/single-image"
  },
  {
-  "id": "ct-global-sony-future-filmmaker-2027",
-  "axis": "contest",
-  "title": "소니 퓨처 필름메이커 어워드 2027 단편영화 공모 (Sony Future Filmmaker Awards 2027)",
-  "host": "Creo Arts Group · Sony",
-  "what": "픽션·논픽션·애니메이션·이머시브 부문 우승 각 5,000달러(약 700만 원)+장비, 세로형(Future Format) 2,500달러(약 350만 원)",
-  "prize_value": 7000000,
-  "minutes": 120,
-  "conditions": [
-   "해외 참가 가능",
-   "영어 자막 필수",
-   "전체 AI 생성 영상 불가",
-   "부문당 1편"
-  ],
-  "end_at": "2026-12-15",
-  "summary": [
-   "2025년 1월 1일~2026년 12월 15일 사이 공개한 단편(부문별 2~20분)을 무료로 출품해요. 촬영 기기 제한은 없어요.",
-   "마감은 12월 15일 07:00 CST(한국 시간 12월 15일 밤 10시)예요.",
-   "AI를 일부 썼다면 사용 구간을 밝혀야 하고, 영상은 유튜브·비메오 링크로 내요."
-  ],
-  "url": "https://www.sonyfuturefilmmakerawards.com/competition/enter"
- },
- {
   "id": "ct-global-cewe-photo-award-2027",
   "axis": "contest",
   "title": "세계 최대 무료 사진 공모전 CEWE 포토 어워드 2027 (CEWE Photo Award 2027)",
@@ -519,26 +451,6 @@
   "url": "https://www.hackster.io/giveaways/Hackster-Holidays-2026"
  },
  {
-  "id": "ev-goodprice-satisfaction-survey",
-  "axis": "event",
-  "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사 이벤트",
-  "host": "착한가격업소(행정안전부)",
-  "what": "편의점 모바일 상품권 5천원 100명 추첨, 우수 의견 3명 아이스크림 상품권 1만원",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "로그인 X",
-   "휴대폰 번호 입력"
-  ],
-  "end_at": "2026-12-16",
-  "summary": [
-   "구글폼 설문 참여(약 5분 소요)",
-   "개인정보 수집 동의자만 추첨 대상",
-   "당첨자는 12월 중 홈페이지 공지사항 게시"
-  ],
-  "url": "https://www.goodprice.go.kr/cmnt/boardInfo.do?bbsId=BBSCTT_00101&bbscttSn=68"
- },
- {
   "id": "ct-wisdomhouse-fantasy-5th",
   "axis": "contest",
   "title": "제5회 위즈덤하우스 어린이청소년 판타지문학상 공모",
@@ -590,26 +502,6 @@
   ],
   "url": "https://www.mudfestival.or.kr/foundation/board/read?boardManagementNo=1&boardNo=1264&searchCategory=1&page=1&searchType=&searchWord=&level=2&menuNo=6",
   "conditions": []
- },
- {
-  "id": "ev-sns-digitalzone-blog-1215",
-  "axis": "event",
-  "title": "디지털존 블로그 댓글 작성 퀴즈 이벤트",
-  "host": "디지털존 (다우데이타)",
-  "what": "교촌치킨 허니한마리+콜라 1.25L (3명), 스타벅스 아이스 카페 아메리카노 T (10명)",
-  "minutes": 5,
-  "conditions": [
-   "댓글 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-15",
-  "announce_at": "2026-12-23",
-  "summary": [
-   "퀴즈 3문제의 정답을 모두 넣은 문장을 공개 댓글로 남긴다.",
-   "네이버폼 설문까지 제출해야 참여 인정.",
-   "블로그 이웃 추가 시 당첨 확률 UP, 마감은 12/15 23:30."
-  ],
-  "url": "https://blog.naver.com/digital_zone/224474016040"
  },
  {
   "id": "ct-global-cloud9-jetbrains-2026",
@@ -741,28 +633,6 @@
    "마감은 3월 23일 13:59 UTC, 수상작 발표는 5월 말쯤."
   ],
   "url": "https://www.desall.com/Contest/Tap-Design-Award/Brief"
- },
- {
-  "id": "ct-global-lego-ideas-gargantuan-creatures",
-  "axis": "contest",
-  "title": "레고로 거대 괴수 장면 만들기 (LEGO Ideas Gargantuan Creatures Challenge)",
-  "host": "LEGO Ideas (LEGO Group)",
-  "what": "선정 5명에게 레고 세트 5종(고질라, E.T., 티라노사우루스 화석 등)",
-  "minutes": 600,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "실물 브릭 또는 디지털 설계 가능",
-   "AI 생성물 불가"
-  ],
-  "end_at": "2026-12-16",
-  "announce_at": "2027-01-28",
-  "summary": [
-   "거대한 생물이 등장하는 이야기 있는 장면을 레고로 만든다.",
-   "실물 브릭이나 Studio 같은 디지털 도구로 만들고 사진 4~10장을 올린다.",
-   "마감은 12월 16일 10:00 UTC."
-  ],
-  "url": "https://ideas.lego.com/challenges/657669cc-2b84-4bbc-8841-16d12e9304de?tab=info"
  },
  {
   "id": "ct-global-illustrators-of-the-future-q1",
@@ -961,29 +831,6 @@
    "어느 나라 학생이든 참가 가능(미국 제재국 제외), 마감 2/1 00:00 EST"
   ],
   "url": "https://hackout-branchout.devpost.com/"
- },
- {
-  "id": "ct-global-silicon-valley-buildathon",
-  "axis": "contest",
-  "title": "실리콘밸리 빌드어톤 – 아이디어를 시제품으로 (Silicon Valley Buildathon)",
-  "host": "Silicon Hacks Team / Devpost",
-  "what": "1등 70만원 ($500)",
-  "prize_value": 700000,
-  "minutes": 900,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "학생 한정",
-   "성년 이상",
-   "계정 가입 필요"
-  ],
-  "end_at": "2026-12-16",
-  "summary": [
-   "주제 제한 없이 대충 떠올린 아이디어를 작동하는 시제품으로 만들어 제출",
-   "초보자·노코드 프로젝트 환영, 온라인 진행",
-   "마감 12/15 23:45 EST(한국 12/16 13:45), 결과 12/21 발표 예정"
-  ],
-  "url": "https://silicon-valley-buildathon.devpost.com/"
  },
  {
   "id": "ct-global-genhacks-2026",
@@ -1262,28 +1109,6 @@
    "작품 제출 마감은 미국 태평양시간 2027년 6월 27일입니다."
   ],
   "url": "https://www.hackster.io/contests/emotion-in-motion"
- },
- {
-  "id": "ev-sns-nfcf-yt-1215",
-  "axis": "event",
-  "title": "산림조합중앙회 산불예방 유튜브 구독 이벤트",
-  "host": "산림조합중앙회",
-  "what": "모바일 교환권 1만원권 (100명)",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "참여 폼 제출 필요",
-   "만 14세 이상"
-  ],
-  "end_at": "2026-12-15",
-  "summary": [
-   "산림조합중앙회 공식 유튜브를 구독하고 구독·좋아요 인증샷을 접수 폼에 내는 이벤트입니다.",
-   "가을철 산불조심기간에 맞춰 12월 15일 자정까지 받습니다.",
-   "당첨자는 12월 중 채널에 공지하고 연말 안에 문자로 교환권을 보냅니다."
-  ],
-  "url": "https://www.youtube.com/watch?v=zxHfkb8X_fw"
  },
  {
   "id": "ct-global-kaggle-smart-buildings",
@@ -1663,5 +1488,259 @@
    "접수는 2026-12-11부터이며 심사 후 2027-02-22 결과를 발표한다."
   ],
   "url": "https://kriss.re.kr/board.es?act=view&bid=0002&list_no=63973&mid=a10503000000"
+ },
+ {
+  "id": "ev-ncrc-independence-cheer-1230",
+  "axis": "event",
+  "title": "국가아동권리보장원 자립준비청년 응원 댓글 이벤트",
+  "host": "국가아동권리보장원",
+  "what": "올리브영 상품권 1만 원권(20명), 네이버페이 3천 원(100명)",
+  "prize_value": 10000,
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요",
+   "구독 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-30",
+  "announce_at": "2027-01-06",
+  "summary": [
+   "보건복지부 국민참여이벤트 게시판에 올라온 기관 유튜브 이벤트다.",
+   "채널 구독 후 이벤트 영상을 보고 응원 댓글을 남기면 추첨 대상이 된다.",
+   "당첨자는 기관 유튜브 커뮤니티 공지로 발표한다."
+  ],
+  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380761"
+ },
+ {
+  "id": "ev-yt-cj-cuisinek-ep5",
+  "axis": "event",
+  "title": "CJ 퀴진케이 편 시청 후 K-푸드 메뉴 댓글 이벤트",
+  "host": "CJ그룹",
+  "what": "빌롱 식사권 2인(1등) 외 뚜레쥬르 2만원권·메가커피",
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "구독 필요",
+   "댓글 필요",
+   "지역 제한"
+  ],
+  "end_at": "2026-12-22",
+  "announce_at": "2026-12-28",
+  "summary": [
+   "CJ그룹 유튜브 구독 후 영상을 보고 알리고 싶은 K-푸드 메뉴를 댓글로 남기면 추첨",
+   "1등 1명, 2등 3명, 3등 5명 선정",
+   "국내 거주자 대상, 유튜브에서만 진행"
+  ],
+  "url": "https://www.youtube.com/watch?v=njydMz50Hh8"
+ },
+ {
+  "id": "ev-yt-cj-lifesapiens-ep5",
+  "axis": "event",
+  "title": "CJ 라이프 사피엔스 5화 시청 후 이야기 댓글 이벤트",
+  "host": "CJ그룹",
+  "what": "로지텍 무선 키보드(1등), TVING 3개월 이용권, 스타벅스 음료",
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "구독 필요",
+   "댓글 필요",
+   "지역 제한"
+  ],
+  "end_at": "2026-12-20",
+  "announce_at": "2026-12-24",
+  "summary": [
+   "CJ그룹 유튜브 구독 후 5화를 보고 쓰고 싶은 이야기를 댓글로 남기면 추첨",
+   "1등 1명, 2등 2명, 3등 10명 선정",
+   "국내 거주자 대상, 1인 1회"
+  ],
+  "url": "https://www.youtube.com/watch?v=8v09w317uUs"
+ },
+ {
+  "id": "ev-yt-bok-gold-quiz",
+  "axis": "event",
+  "title": "한국은행 궁금한은 국내 생산 금 매입 영상 O/X 퀴즈 이벤트",
+  "host": "한국은행",
+  "what": "메가커피 모바일상품권 1만원권(50명)",
+  "prize_value": 10000,
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "구독 필요",
+   "댓글 필요",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-22",
+  "announce_at": "2026-12-24",
+  "summary": [
+   "영상을 본 뒤 O/X 퀴즈 3문항에 댓글로 답하고 채널을 구독",
+   "전문항 맞힌 참여자 중 추첨, 당첨 시 닉네임·휴대폰 입력 필요"
+  ],
+  "url": "https://www.youtube.com/watch?v=rbFyuEBoplk"
+ },
+ {
+  "id": "ev-yt-acrc-110-onepick",
+  "axis": "event",
+  "title": "국민권익위 110 로고송 챌린지 원픽 투표 이벤트",
+  "host": "국민권익위원회",
+  "what": "CGV 영화관람권 3만원(20명) 외 교촌치킨·투썸 음료권 각 20명",
+  "prize_value": 30000,
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-22",
+  "announce_at": "2026-12-24",
+  "summary": [
+   "권익비전 유튜브 구독, 영상 좋아요 후 마음에 드는 챌린저 번호를 댓글로 남김",
+   "구글폼까지 작성해야 응모 완료",
+   "총 60명 추첨"
+  ],
+  "url": "https://www.youtube.com/watch?v=vlmZWW_PmMk"
+ },
+ {
+  "id": "ev-yt-worldvision-secret-guest",
+  "axis": "event",
+  "title": "월드비전 몰래 온 손님 영상 시청 댓글 이벤트",
+  "host": "월드비전",
+  "what": "교촌치킨 허니콤보+콜라(5명)",
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "영상을 보고 가장 기억에 남는 장면을 댓글로 작성",
+   "채널 구독과 좋아요 필수, 구독자 중 5명 추첨"
+  ],
+  "url": "https://www.youtube.com/watch?v=ffyx99fmzTI"
+ },
+ {
+  "id": "ev-yt-kobc-news-nov",
+  "axis": "event",
+  "title": "해양진흥공사 KOBC 뉴스 바다 한 줄 댓글 이벤트",
+  "host": "한국해양진흥공사",
+  "what": "투썸플레이스 아메리카노(10명)",
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-25",
+  "announce_at": "2026-12-29",
+  "summary": [
+   "바다를 떠올리는 한 줄 문장이나 이행시를 댓글로 작성",
+   "구독과 좋아요를 확인하며 10명 추첨, 발표는 유튜브 커뮤니티"
+  ],
+  "url": "https://www.youtube.com/watch?v=3TQ6kW8SxBk"
+ },
+ {
+  "id": "ev-yt-kyobo-money10-book",
+  "axis": "event",
+  "title": "교보증권 머니텐 도서 증정 응원 댓글 이벤트",
+  "host": "교보증권 머니텐",
+  "what": "『재무제표 핵심 투자수업』 도서(5명)",
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-28",
+  "summary": [
+   "머니텐 채널 구독, 영상 좋아요 후 응원 댓글 작성",
+   "추첨으로 5명, 발표는 커뮤니티 게시글"
+  ],
+  "url": "https://www.youtube.com/watch?v=zkE5DiLDypo"
+ },
+ {
+  "id": "ev-yt-dongwon-safety-ep22",
+  "axis": "event",
+  "title": "동원 세필답사 EP22 안전 편 댓글 이벤트",
+  "host": "동원그룹",
+  "what": "커피 기프티콘 10명·치킨 기프티콘 10명",
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-29",
+  "summary": [
+   "영상을 보고 내가 꼭 챙기는 일을 댓글로 작성",
+   "댓글 작성 후 구글폼 작성까지 해야 참여 완료",
+   "추첨으로 20명, 12월 29일 이후 발표"
+  ],
+  "url": "https://www.youtube.com/watch?v=DYGghDyXUdA"
+ },
+ {
+  "id": "ev-yt-befm-kids-survey",
+  "axis": "event",
+  "title": "BeFM Kids 채널 만족도 조사 이벤트",
+  "host": "부산영어방송 BeFM Kids",
+  "what": "애플 에어팟 프로 3(3명), 레고 시티 소방 트럭, 네이버페이 1만원",
+  "minutes": 3,
+  "conditions": [
+   "본인인증 X",
+   "구독 필요"
+  ],
+  "end_at": "2026-12-21",
+  "summary": [
+   "채널을 구독하고 만족도 조사 링크에 응답하면 추첨",
+   "에어팟 3명, 레고 2명, 네이버페이 30명",
+   "12월 21일 오전 10시까지"
+  ],
+  "url": "https://www.youtube.com/watch?v=_63j_3BC3Os"
+ },
+ {
+  "id": "ev-gg-myggd-newsletter-quiz-1221",
+  "axis": "event",
+  "title": "나의 경기도 핫 뉴스레터 연말 퀴즈",
+  "host": "경기도",
+  "what": "네이버페이 포인트 5천 원, 매주 50명 추첨(총 200명)",
+  "prize_value": 5000,
+  "minutes": 10,
+  "conditions": [
+   "구독 필요",
+   "로그인 X"
+  ],
+  "end_at": "2026-12-21",
+  "announce_at": "2026-12-30",
+  "summary": [
+   "경기도 뉴스레터 지난 호 본문의 강조 글자를 모아 초성 암호를 풉니다.",
+   "풀이한 답은 네이버 폼으로 제출하고, 정답자 중 추첨합니다.",
+   "11월 24일부터 매주 화요일 문제가 새로 열리는 4회차 구성입니다."
+  ],
+  "url": "https://www.gg.go.kr/cont/myggd_hot/user/event26.do"
+ },
+ {
+  "id": "ev-seoul-tonight-seoul-campaign-1231",
+  "axis": "event",
+  "title": "오늘밤 서울은? 온라인 캠페인 이벤트 3종",
+  "host": "서울특별시",
+  "what": "치킨 세트·피자 세트 각 10명, 커피 쿠폰·편의점 상품권·아이스크림 쿠폰 등 총 480명 추첨",
+  "minutes": 10,
+  "conditions": [
+   "이름·휴대폰 입력",
+   "로그인 X"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-01-08",
+  "summary": [
+   "겨울축제 스탬프 투어, 야간 코스 고르기, 보드게임 완주 중 하나를 온라인으로 즐깁니다.",
+   "참여를 마친 뒤 개인정보를 입력하면 추첨 대상이 됩니다.",
+   "당첨자는 캠페인 페이지에서 1월 8일 오전에 발표합니다."
+  ],
+  "url": "https://mediahub.seoul.go.kr/archives/2020311"
  }
 ]
