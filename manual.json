@@ -41,27 +41,6 @@
   "url": "https://example.com"
  },
  {
-  "id": "ev-energy-policy-quiz-macbook",
-  "axis": "event",
-  "title": "퀴즈 풀고 맥북 받자! 에너지정책소통센터·E2U 홍보캠페인",
-  "host": "한국에너지정보문화재단",
-  "what": "1등 맥북 네오 1명, 2등 에어팟 프로 3세대 2명, 3등 올리브영 3만원권 10명, 4등 메가커피 300명",
-  "minutes": 5,
-  "conditions": [
-   "로그인 X",
-   "본인인증 X",
-   "구글폼 퀴즈+만족도 조사"
-  ],
-  "end_at": "2026-12-17",
-  "announce_at": "2026-12-18",
-  "summary": [
-   "재단 대표 웹사이트 이름을 맞히는 2지선다 퀴즈 + 만족도 조사",
-   "카카오 채널 추가는 선택(당첨 확률 우대라고 안내)",
-   "자세한 자유의견도 우대 요소"
-  ],
-  "url": "https://e-policy.or.kr/web/lay1/bbs/S1T15C178/A/34/view.do?article_seq=6787"
- },
- {
   "id": "ev-sns-at-kimjang-1218",
   "axis": "event",
   "title": "KAMIS 김장 한 포기 더하기 이벤트",
@@ -740,27 +719,6 @@
    "퀴즈 정답 작성 후 응모"
   ],
   "url": "https://www.instagram.com/p/DgE-V9LiVyb/"
- },
- {
-  "id": "ct-danjong-60th-slogan",
-  "axis": "contest",
-  "title": "제60회 단종문화제 슬로건 공모전",
-  "host": "(재)영월문화관광재단",
-  "what": "대상 100만원, 최우수 50만원, 우수 30만원, 장려 10만원(2명)",
-  "prize_value": 1000000,
-  "minutes": 20,
-  "conditions": [
-   "로그인 X",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-17",
-  "announce_at": "2026-12-24",
-  "summary": [
-   "슬로건 10자 이내 + 의미 300자 이내, 1인 1건",
-   "국민 누구나, 네이버폼 접수",
-   "총상금 200만원"
-  ],
-  "url": "https://www.ywcf.or.kr/notices/3542"
  },
  {
   "id": "ev-sns-myartmuseum-blog-0115",
@@ -1742,5 +1700,516 @@
    "당첨자는 캠페인 페이지에서 1월 8일 오전에 발표합니다."
   ],
   "url": "https://mediahub.seoul.go.kr/archives/2020311"
+ },
+ {
+  "id": "ev-nabo-fiscal-quiz-2026-12",
+  "axis": "event",
+  "title": "국회예산정책처 12월 재정퀴즈",
+  "host": "국회예산정책처",
+  "what": "모바일 커피쿠폰 (정답자 추첨, 지난달 30명)",
+  "minutes": 3,
+  "conditions": [
+   "로그인 X",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "국회예산정책처 누리집의 재정퀴즈 12월 회차가 열려 있음",
+   "객관식 문제를 모두 고른 뒤 이름과 휴대전화번호를 넣어 응모",
+   "마감일은 따로 적혀 있지 않고 매달 바뀌는 방식이라 월말로 적음"
+  ],
+  "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020"
+ },
+ {
+  "id": "ev-mcst-policy-sotong-k-q4-1223",
+  "axis": "event",
+  "title": "내가 뽑은 정책소통K 4분기 국민심사 투표 이벤트",
+  "host": "문화체육관광부",
+  "what": "갤럭시 워치 9(1명), 아이스 아메리카노(700명) 추첨 — 참여자 5천 명 넘으면 경품 확대",
+  "minutes": 5,
+  "conditions": [],
+  "end_at": "2026-12-23",
+  "announce_at": "2026-12-29",
+  "summary": [
+   "부처 10곳의 정책 소통 사례를 보고 장관급·차관급에서 하나씩 골라 투표",
+   "투표만 하면 경품 추첨에 자동 응모",
+   "당첨자는 개별 안내"
+  ],
+  "url": "https://www.xn--k-9x4fi1oswe54h.com/contents/notice-detail.php?id=11"
+ },
+ {
+  "id": "ev-modu-moef-polarization-survey-0101",
+  "axis": "event",
+  "title": "재정경제부 양극화 완화 정책제안 설문",
+  "host": "재정경제부",
+  "what": "문화상품권 2만 원 상당(200명 추첨)",
+  "prize_value": 20000,
+  "minutes": 10,
+  "conditions": [],
+  "end_at": "2027-01-01",
+  "summary": [
+   "노동·산업·지역·세대·사회 5개 격차 분야에 대한 의견을 온라인 설문으로 제출",
+   "1인 1회 참여, 참여자 중 추첨",
+   "설문 링크는 모두의 광장 공고 글 안에 있음"
+  ],
+  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=1151d62f47f6435093f8bf4f2b5beff2"
+ },
+ {
+  "id": "ev-mpm-wepick-detective-0131",
+  "axis": "event",
+  "title": "국민추천제 개편 누리집 탐정단(오류·불편 제보 이벤트)",
+  "host": "인사혁신처",
+  "what": "커피 쿠폰 1만 원 상당(100명 추첨)",
+  "prize_value": 10000,
+  "minutes": 20,
+  "conditions": [
+   "이메일 제출",
+   "서식 작성"
+  ],
+  "end_at": "2027-01-31",
+  "summary": [
+   "새로 바뀐 국민추천제 누리집을 써 보고 오류·불편·개선 의견을 서식에 적어 담당자 메일로 제출",
+   "같은 내용을 여러 번 내도 추첨 기회는 늘지 않음",
+   "결과는 2027년 2월 초 국민추천제 누리집에 공지"
+  ],
+  "url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1932&category=&pageIdx=1"
+ },
+ {
+  "id": "ev-seoul-love-yearend-1225",
+  "axis": "event",
+  "title": "서울사랑 송년 이벤트 '서울을 선물하세요'",
+  "host": "서울특별시 홍보담당관(서울사랑)",
+  "what": "모바일 커피 쿠폰(이벤트 3종 합계 300명 추첨) + 2027 서울사랑 달력(250명 추첨)",
+  "minutes": 5,
+  "conditions": [
+   "본인인증 필요",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-25",
+  "announce_at": "2026-12-29",
+  "summary": [
+   "추천 명소 3곳 고르기, 포토카드 꾸미기, 모의고사 인증샷 올리기 3종 중 골라 참여(각 1인 1회)",
+   "처음 응모할 때 한 번 본인인증 필요",
+   "1개 이상 참여하고 주소를 등록하면 달력 추첨 대상"
+  ],
+  "url": "https://love.seoul.go.kr/event/evt26yearEnd.do"
+ },
+ {
+  "id": "ev-modu-kipo-shortterm-vote-1223",
+  "axis": "event",
+  "title": "지식재산처 국민체감형 단기집중과제 우수사례 투표",
+  "host": "지식재산처",
+  "what": "음료 쿠폰 5,000원 상당(30명 추첨)",
+  "prize_value": 5000,
+  "minutes": 5,
+  "conditions": [],
+  "end_at": "2026-12-23",
+  "summary": [
+   "모두의 광장 국민심사에서 과제 8건을 읽고 3건을 골라 투표",
+   "국민 누구나 참여 가능, 참여자 중 추첨"
+  ],
+  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=7e6e5f4ba9cb4086ad825df613f56379"
+ },
+ {
+  "id": "ev-modu-koat-awareness-survey-1228",
+  "axis": "event",
+  "title": "한국농업기술진흥원 기관 인지도 설문조사 이벤트",
+  "host": "한국농업기술진흥원",
+  "what": "약 1만 원 상당 경품(20명, 종류 랜덤)",
+  "prize_value": 10000,
+  "minutes": 5,
+  "conditions": [],
+  "end_at": "2026-12-28",
+  "summary": [
+   "모두의 광장 설문조사 메뉴에서 기관 인지도 설문에 응답",
+   "경품 발송용 개인정보는 1개월 뒤 폐기"
+  ],
+  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a38cf854d53f4fd4a56bbf6958623206"
+ },
+ {
+  "id": "ev-modu-hrdk-name-survey-1223",
+  "axis": "event",
+  "title": "한국산업인력공단 기관명 인식 조사",
+  "host": "한국산업인력공단",
+  "what": "커피 쿠폰 5,000원 상당(50명 추첨)",
+  "prize_value": 5000,
+  "minutes": 5,
+  "conditions": [],
+  "end_at": "2026-12-23",
+  "summary": [
+   "모두의 광장 설문조사 메뉴에서 공단 이름에 대한 인식 설문에 응답",
+   "응답자 가운데 추첨"
+  ],
+  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=4f1e55a8c4804967b5ebf30e62c13374"
+ },
+ {
+  "id": "ev-modu-nia-onewindow-survey-1227",
+  "axis": "event",
+  "title": "국가통합데이터플랫폼(원-윈도우) 누리집 만족도 설문 이벤트",
+  "host": "한국지능정보사회진흥원",
+  "what": "모바일 상품권 5,000원 상당(100명 추첨)",
+  "prize_value": 5000,
+  "minutes": 10,
+  "conditions": [],
+  "end_at": "2026-12-27",
+  "summary": [
+   "원-윈도우 누리집(data1window.kr)에서 검색·활용을 해 본 뒤 설문에 응답",
+   "개인정보 수집에 동의한 응답자만 경품 추첨 대상"
+  ],
+  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714"
+ },
+ {
+  "id": "ev-yt-emart24-bungeoppang-ep2",
+  "axis": "event",
+  "title": "이마트24 붕어빵데렐라 EP.2 댓글 이벤트",
+  "host": "이마트24",
+  "what": "이마트24 모바일상품권 3천원권 (5명)",
+  "prize_value": 3000,
+  "minutes": 3,
+  "conditions": [
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-24",
+  "announce_at": "2026-12-29",
+  "summary": [
+   "웹드라마 2화를 보고 영상 속 질문의 답을 댓글로 남기면 응모됩니다.",
+   "이마트24 유튜브 채널 구독과 영상 좋아요가 필수입니다.",
+   "12월 29일에 당첨자 5명을 발표합니다."
+  ],
+  "url": "https://www.youtube.com/watch?v=1qZL2T3oRIU"
+ },
+ {
+  "id": "ev-yt-emart24-bungeoppang-ep1",
+  "axis": "event",
+  "title": "이마트24 붕어빵데렐라 EP.1 빈칸 퀴즈 댓글 이벤트",
+  "host": "이마트24",
+  "what": "이마트24 모바일상품권 3천원권 (5명)",
+  "prize_value": 3000,
+  "minutes": 3,
+  "conditions": [
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-24",
+  "announce_at": "2026-12-29",
+  "summary": [
+   "웹드라마 1화를 보고 빈칸 퀴즈의 답을 댓글로 적으면 응모됩니다.",
+   "이마트24 유튜브 채널 구독과 영상 좋아요가 필수입니다.",
+   "12월 29일에 당첨자 5명을 발표합니다."
+  ],
+  "url": "https://www.youtube.com/watch?v=Av1iezj0w7g"
+ },
+ {
+  "id": "ev-yt-kyobo-money10-it-ep8",
+  "axis": "event",
+  "title": "교보증권 머니텐 'IT, 잘 보영' 8화 다음 편 주제 댓글 이벤트",
+  "host": "교보증권",
+  "what": "교보문고 기프트카드 (3명)",
+  "minutes": 8,
+  "conditions": [
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-23",
+  "announce_at": "2026-12-24",
+  "summary": [
+   "다음 편에서 다뤘으면 하는 기업이나 IT·반도체 이슈를 댓글로 남기면 응모됩니다.",
+   "머니텐 채널 구독과 좋아요가 참여 방법에 포함됩니다.",
+   "종목 추천·금융상품 관련 댓글은 선정에서 빠지고, 발표는 채널 커뮤니티 글로 합니다."
+  ],
+  "url": "https://www.youtube.com/watch?v=vpCKbJ8eudQ"
+ },
+ {
+  "id": "ev-yt-kyobo-money10-book-part2",
+  "axis": "event",
+  "title": "교보증권 머니텐 증시톡터뷰 2부 도서 증정 응원 댓글 이벤트",
+  "host": "교보증권",
+  "what": "도서 『재무제표 핵심 투자수업』 (5명)",
+  "minutes": 5,
+  "conditions": [
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-28",
+  "summary": [
+   "차영주 소장 인터뷰 2부 영상에 응원 댓글을 남기면 5명을 뽑아 책을 줍니다.",
+   "머니텐 채널 구독과 좋아요가 필요합니다.",
+   "당첨자는 채널 커뮤니티 글로 발표합니다."
+  ],
+  "url": "https://www.youtube.com/watch?v=6AJwZ4HpZGc"
+ },
+ {
+  "id": "ev-yt-kamco-parkgun-legend-worker",
+  "axis": "event",
+  "title": "캠코TV 박군 '전설의 일꾼' 영상 시청 소감 댓글 이벤트",
+  "host": "한국자산관리공사(캠코)",
+  "what": "배스킨라빈스 홀리데이 기프트 와츄원 (6명)",
+  "minutes": 15,
+  "conditions": [
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요",
+   "설문 폼 제출"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-30",
+  "summary": [
+   "가수 박군의 캠코 일일 신입직원 영상을 보고 소감을 댓글로 남깁니다.",
+   "좋아요와 채널 구독(기간 중 유지)을 한 뒤 설명란의 설문 폼까지 내야 응모가 끝납니다.",
+   "6명을 뽑아 12월 30일에 발표합니다."
+  ],
+  "url": "https://www.youtube.com/watch?v=LlYc_oS9z0E"
+ },
+ {
+  "id": "ev-yt-cu-eobubaz-cf-hero",
+  "axis": "event",
+  "title": "신협 어부바즈 CF 론칭 '나만의 히어로' 댓글 이벤트",
+  "host": "신협중앙회",
+  "what": "커피 모바일 쿠폰 (100명)",
+  "minutes": 5,
+  "conditions": [
+   "구독 필요",
+   "좋아요 필요",
+   "댓글 필요",
+   "구글폼 제출"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-30",
+  "summary": [
+   "새 광고 영상(30초 또는 15초)을 보고 좋아요를 누른 뒤, 일상에서 도움을 준 사람 이야기를 댓글로 남깁니다.",
+   "신협 유튜브 채널 구독과 설명란의 구글폼 작성까지 해야 응모됩니다.",
+   "100명을 추첨해 12월 30일 유튜브 커뮤니티에서 발표합니다."
+  ],
+  "url": "https://www.youtube.com/watch?v=CPmAo6r5KWg"
+ },
+ {
+  "id": "ct-ulsan-namgu-oehwanggang-2nd",
+  "axis": "contest",
+  "title": "제2회 외황강 문학상 장편소설 공모",
+  "host": "울산광역시 남구",
+  "what": "당선작 1편 상금 1억 원 (당선작 없으면 우수작 5천만 원)",
+  "prize_value": 100000000,
+  "minutes": 1440,
+  "conditions": [
+   "로그인 X",
+   "이름·휴대폰 입력",
+   "만 20세 이상 국내 거주자",
+   "AI 사용 금지"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-03-31",
+  "summary": [
+   "외황강 일대 역사·인물·설화를 소재로 한 원고지 800매 이상 장편소설을 받는다.",
+   "신인·기성 구분 없이 응모신청서와 원고를 이메일로 내며 12월 31일 18시에 마감한다.",
+   "심사는 1~2월, 발표와 시상은 2027년 3월 예정이다."
+  ],
+  "url": "https://www.ulsannamgu.go.kr/tour/contents/oehwanggang/contest.do"
+ },
+ {
+  "id": "ct-namhae-rainbow-observatory-name",
+  "axis": "contest",
+  "title": "남해군 레인보우전망대 새 이름 공모",
+  "host": "경상남도 남해군",
+  "what": "최종 명칭 선정자 1명 50만 원 상당 시상품, 최종심사 대상 9명 각 5만 원 상당",
+  "prize_value": 500000,
+  "minutes": 5,
+  "conditions": [
+   "로그인 X",
+   "이름·휴대폰 입력",
+   "생년월일·주소 입력"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-02-28",
+  "summary": [
+   "남해대교 옆 전망대에 붙일 10자 이내 새 이름을 전 국민에게서 받는다.",
+   "네이버폼으로 1인 1건만 낼 수 있고 같은 이름은 먼저 낸 사람만 인정된다.",
+   "선호도 투표와 심사위원회를 거쳐 2027년 2월 중 결과를 알린다."
+  ],
+  "url": "https://www.namhae.go.kr/modules/saeol/gosi.do?amode=_view&not_ancmt_mgt_no=37479&pageCd=SM010110000&siteGubun=socialm&scd=01"
+ },
+ {
+  "id": "ev-npswebzine-206-winter-pick",
+  "axis": "event",
+  "title": "국민연금 웹진 206호 '행운의 겨울 아이템 뽑기'",
+  "host": "국민연금공단 (웹진 내 곁에 국민연금)",
+  "what": "5천 원 상당 커피 기프티콘(즉석 당첨 확인)",
+  "prize_value": 5000,
+  "minutes": 2,
+  "conditions": [
+   "구독 필요",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-25",
+  "summary": [
+   "웹진 구독 신청 후 실타래 하나를 눌러 그 자리에서 당첨 여부 확인",
+   "당첨되면 이름·휴대폰·이메일을 적어 제출, 경품은 12월 31일 발송",
+   "같은 호 이벤트 4종 사이 중복 당첨은 안 됨"
+  ],
+  "url": "https://www.npswebzine.kr/html/vol206/event-01.php"
+ },
+ {
+  "id": "ev-npswebzine-206-chosung-quiz",
+  "axis": "event",
+  "title": "국민연금 웹진 206호 초성 퀴즈",
+  "host": "국민연금공단 (웹진 내 곁에 국민연금)",
+  "what": "커피 기프티콘 15명 추첨",
+  "minutes": 3,
+  "conditions": [
+   "구독 필요",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-25",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "2026년 하반기호를 읽고 초성으로 제시된 서비스 이름을 맞혀 응모",
+   "정답자 가운데 15명 추첨, 발표는 12월 31일 오후 5시",
+   "같은 호 이벤트 4종 사이 중복 당첨은 안 됨"
+  ],
+  "url": "https://www.npswebzine.kr/html/vol206/event-02.php"
+ },
+ {
+  "id": "ev-npswebzine-206-ox-quiz",
+  "axis": "event",
+  "title": "국민연금 웹진 206호 OX 퀴즈",
+  "host": "국민연금공단 (웹진 내 곁에 국민연금)",
+  "what": "편의점 기프티콘 15명 추첨",
+  "minutes": 3,
+  "conditions": [
+   "구독 필요",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-25",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "하반기호 내용에서 나온 OX 3문항을 풀어 응모",
+   "세 문제를 다 맞힌 사람 중 15명 추첨, 발표는 12월 31일 오후 5시",
+   "같은 호 이벤트 4종 사이 중복 당첨은 안 됨"
+  ],
+  "url": "https://www.npswebzine.kr/html/vol206/event-03.php"
+ },
+ {
+  "id": "ev-npswebzine-206-reader-voice",
+  "axis": "event",
+  "title": "국민연금 웹진 206호 '독자 목소리' 의견 남기기",
+  "host": "국민연금공단 (웹진 내 곁에 국민연금)",
+  "what": "베이커리 기프티콘 10명 추첨",
+  "minutes": 3,
+  "conditions": [
+   "구독 필요",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-25",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "하반기호 감상이나 국민연금 제도에 바라는 점을 적어 내면 응모 완료",
+   "10명 추첨, 발표는 12월 31일 오후 5시",
+   "같은 호 이벤트 4종 사이 중복 당첨은 안 됨"
+  ],
+  "url": "https://www.npswebzine.kr/html/vol206/event-04.php"
+ },
+ {
+  "id": "ev-busan-sibo-hidden-picture-1224",
+  "axis": "event",
+  "title": "부산시보 12월호 숨은그림 찾기 이벤트",
+  "host": "부산광역시(부산시보)",
+  "what": "모바일 문화상품권 1만 원 상당 (추첨 30명)",
+  "prize_value": 10000,
+  "minutes": 5,
+  "conditions": [
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-24",
+  "announce_at": "2026-12-28",
+  "summary": [
+   "누리마루 APEC하우스 그림에서 숨은그림 7개를 찾아 온라인으로 응모 (대상 제한 없음)",
+   "12월 24일 18시 마감, 그림을 오려 우편으로 보내는 방법도 가능",
+   "응모 때 아이디·성명·전화번호·주소를 수집하며 당첨자는 문자로 안내"
+  ],
+  "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1836&prgcode=EVT_00000000001&event_gubun=SITE"
+ },
+ {
+  "id": "ev-daegu-weekly-quiz-383",
+  "axis": "event",
+  "title": "대구광역시 금주의 퀴즈 (제383회)",
+  "host": "대구광역시",
+  "what": "모바일 상품권 5천 원 상당 (매주 10명 추첨)",
+  "prize_value": 5000,
+  "minutes": 3,
+  "conditions": [
+   "로그인 X",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-20",
+  "summary": [
+   "매주 월요일 새 문제가 올라오고 일요일까지 응모, 다음 주 월요일 당첨자 발표",
+   "대한민국 국민 누구나 참여, 성명·성별·연령대·휴대폰·거주지역(대구 외는 기타) 입력",
+   "한 사람당 연 3회까지만 당첨 가능"
+  ],
+  "url": "https://www.daegu.go.kr/front/quiz/main.do"
+ },
+ {
+  "id": "ct-tipa-local-sme-shortform-1224",
+  "axis": "contest",
+  "title": "2026 지역 중소기업 숏폼 영상 공모전 「우리 지역 알짜 챔피언」",
+  "host": "중소벤처기업부·중소기업기술정보진흥원·한국전파진흥협회",
+  "what": "대상 실사 영상 700만 원(AI 영상 400만 원), 24점 총 6천만 원",
+  "prize_value": 7000000,
+  "minutes": 600,
+  "conditions": [
+   "AI 허용",
+   "구글 계정 로그인 필요",
+   "소재 기업 동의 확인서 필요"
+  ],
+  "end_at": "2026-12-24",
+  "summary": [
+   "전국 중소기업 한 곳을 직접 섭외해 1~2분 세로형 영상으로 소개",
+   "실사·AI 두 분야, 개인 또는 3인 이내 팀으로 국민 누구나",
+   "구글 폼으로 신청서·기획안·영상 제출, 12월 24일 낮 12시 마감"
+  ],
+  "url": "https://www.tipa.or.kr/s040101/view/id/17931"
+ },
+ {
+  "id": "ev-seoul-mvoting-open-quiz-0105",
+  "axis": "event",
+  "title": "서울시 엠보팅 퀴즈 이벤트 및 서비스 이용 의견 조사",
+  "host": "서울특별시 디지털정책과",
+  "what": "커피 기프티콘 500명 추첨",
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요"
+  ],
+  "end_at": "2027-01-05",
+  "summary": [
+   "엠보팅 누리집 정책투표에서 퀴즈 3문항과 이용 의견 문항에 응답",
+   "퀴즈를 모두 맞힌 참여자 가운데 추첨",
+   "신규 회원가입 이벤트(500명 추첨)도 같은 기간 별도 진행"
+  ],
+  "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100157"
+ },
+ {
+  "id": "ev-culture-portal-member-1222",
+  "axis": "event",
+  "title": "문화포털 문화취향·관심정보 등록 이벤트",
+  "host": "문화포털(한국문화정보원)",
+  "what": "네이버페이 1만 원권 350명 추첨",
+  "prize_value": 10000,
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요",
+   "회원가입 필요"
+  ],
+  "end_at": "2026-12-22",
+  "summary": [
+   "문화포털에 로그인한 뒤 이벤트 페이지에서 응모하기 선택",
+   "문화취향과 관심정보를 입력하면 응모 완료, 1회만 참여",
+   "경품은 회원정보의 휴대전화 번호로 발송"
+  ],
+  "url": "https://www.culture.go.kr/portal/event/eventDec2026/list.do?menuNo=200182"
  }
 ]
