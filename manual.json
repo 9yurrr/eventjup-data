@@ -41,31 +41,6 @@
   "url": "https://example.com"
  },
  {
-  "id": "ct-global-codegeist-2026",
-  "axis": "contest",
-  "title": "아틀라시안 코드가이스트 2026 해커톤 (Codegeist 2026)",
-  "host": "Atlassian / Devpost",
-  "what": "총상금 1억 6,800만원 ($120,000), 부문별 1등 2,100만원 ($15,000)",
-  "prize_value": 21000000,
-  "minutes": 1200,
-  "conditions": [
-   "해외 참가 가능",
-   "영어",
-   "팀 가능",
-   "AI 허용",
-   "성년 이상",
-   "계정 가입 필요"
-  ],
-  "end_at": "2026-12-23",
-  "announce_at": "2027-02-16",
-  "summary": [
-   "Atlassian Forge로 Jira·Confluence 등과 연동하는 앱을 만드는 온라인 해커톤",
-   "마감 12/22 12:00 PT(한국 12/23 05:00), 제외국에 한국 없음",
-   "1등 $15,000 + 행사 티켓"
-  ],
-  "url": "https://codegeist2026.devpost.com/"
- },
- {
   "id": "ct-global-open-agentic-web",
   "axis": "contest",
   "title": "오픈 에이전틱 웹 챌린지 (Open Agentic Web Challenge)",
@@ -1079,28 +1054,6 @@
   "url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/"
  },
  {
-  "id": "ev-ssis-welfare-goldenbell-1222",
-  "axis": "event",
-  "title": "신청주의개선 복지 골든벨 퀴즈 이벤트",
-  "host": "한국사회보장정보원(보건복지부 국민참여이벤트 게시)",
-  "what": "투썸플레이스 아메리카노 모바일 교환권 40명 (3문항 모두 맞힌 사람 중 추첨)",
-  "prize_value": 4500,
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요",
-   "인스타그램 계정 필요"
-  ],
-  "end_at": "2026-12-22",
-  "announce_at": "2026-12-28",
-  "summary": [
-   "보건복지부·한국사회보장정보원·복지로 채널 중 하나를 팔로우",
-   "게시물의 퀴즈 3문항을 확인하고 답을 댓글 한 개에 작성",
-   "당첨자는 12월 28일 스토리와 개별 DM으로 안내"
-  ],
-  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380748"
- },
- {
   "id": "ct-global-pico-space-program",
   "axis": "contest",
   "title": "AI로 만드는 PICO 공간 컴퓨팅 앱 개발 대회 (Build with AI - PICO Space Program)",
@@ -1210,73 +1163,6 @@
    "당첨자는 기관 유튜브 커뮤니티 공지로 발표한다."
   ],
   "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380761"
- },
- {
-  "id": "ev-yt-cj-cuisinek-ep5",
-  "axis": "event",
-  "title": "CJ 퀴진케이 편 시청 후 K-푸드 메뉴 댓글 이벤트",
-  "host": "CJ그룹",
-  "what": "빌롱 식사권 2인(1등) 외 뚜레쥬르 2만원권·메가커피",
-  "minutes": 3,
-  "conditions": [
-   "본인인증 X",
-   "구독 필요",
-   "댓글 필요",
-   "지역 제한"
-  ],
-  "end_at": "2026-12-22",
-  "announce_at": "2026-12-28",
-  "summary": [
-   "CJ그룹 유튜브 구독 후 영상을 보고 알리고 싶은 K-푸드 메뉴를 댓글로 남기면 추첨",
-   "1등 1명, 2등 3명, 3등 5명 선정",
-   "국내 거주자 대상, 유튜브에서만 진행"
-  ],
-  "url": "https://www.youtube.com/watch?v=njydMz50Hh8"
- },
- {
-  "id": "ev-yt-bok-gold-quiz",
-  "axis": "event",
-  "title": "한국은행 궁금한은 국내 생산 금 매입 영상 O/X 퀴즈 이벤트",
-  "host": "한국은행",
-  "what": "메가커피 모바일상품권 1만원권(50명)",
-  "prize_value": 10000,
-  "minutes": 3,
-  "conditions": [
-   "본인인증 X",
-   "구독 필요",
-   "댓글 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-22",
-  "announce_at": "2026-12-24",
-  "summary": [
-   "영상을 본 뒤 O/X 퀴즈 3문항에 댓글로 답하고 채널을 구독",
-   "전문항 맞힌 참여자 중 추첨, 당첨 시 닉네임·휴대폰 입력 필요"
-  ],
-  "url": "https://www.youtube.com/watch?v=rbFyuEBoplk"
- },
- {
-  "id": "ev-yt-acrc-110-onepick",
-  "axis": "event",
-  "title": "국민권익위 110 로고송 챌린지 원픽 투표 이벤트",
-  "host": "국민권익위원회",
-  "what": "CGV 영화관람권 3만원(20명) 외 교촌치킨·투썸 음료권 각 20명",
-  "prize_value": 30000,
-  "minutes": 3,
-  "conditions": [
-   "본인인증 X",
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-12-22",
-  "announce_at": "2026-12-24",
-  "summary": [
-   "권익비전 유튜브 구독, 영상 좋아요 후 마음에 드는 챌린저 번호를 댓글로 남김",
-   "구글폼까지 작성해야 응모 완료",
-   "총 60명 추첨"
-  ],
-  "url": "https://www.youtube.com/watch?v=vlmZWW_PmMk"
  },
  {
   "id": "ev-yt-worldvision-secret-guest",
@@ -1401,23 +1287,6 @@
   "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020"
  },
  {
-  "id": "ev-mcst-policy-sotong-k-q4-1223",
-  "axis": "event",
-  "title": "내가 뽑은 정책소통K 4분기 국민심사 투표 이벤트",
-  "host": "문화체육관광부",
-  "what": "갤럭시 워치 9(1명), 아이스 아메리카노(700명) 추첨 — 참여자 5천 명 넘으면 경품 확대",
-  "minutes": 5,
-  "conditions": [],
-  "end_at": "2026-12-23",
-  "announce_at": "2026-12-29",
-  "summary": [
-   "부처 10곳의 정책 소통 사례를 보고 장관급·차관급에서 하나씩 골라 투표",
-   "투표만 하면 경품 추첨에 자동 응모",
-   "당첨자는 개별 안내"
-  ],
-  "url": "https://www.xn--k-9x4fi1oswe54h.com/contents/notice-detail.php?id=11"
- },
- {
   "id": "ev-modu-moef-polarization-survey-0101",
   "axis": "event",
   "title": "재정경제부 양극화 완화 정책제안 설문",
@@ -1475,22 +1344,6 @@
   "url": "https://love.seoul.go.kr/event/evt26yearEnd.do"
  },
  {
-  "id": "ev-modu-kipo-shortterm-vote-1223",
-  "axis": "event",
-  "title": "지식재산처 국민체감형 단기집중과제 우수사례 투표",
-  "host": "지식재산처",
-  "what": "음료 쿠폰 5,000원 상당(30명 추첨)",
-  "prize_value": 5000,
-  "minutes": 5,
-  "conditions": [],
-  "end_at": "2026-12-23",
-  "summary": [
-   "모두의 광장 국민심사에서 과제 8건을 읽고 3건을 골라 투표",
-   "국민 누구나 참여 가능, 참여자 중 추첨"
-  ],
-  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=7e6e5f4ba9cb4086ad825df613f56379"
- },
- {
   "id": "ev-modu-koat-awareness-survey-1228",
   "axis": "event",
   "title": "한국농업기술진흥원 기관 인지도 설문조사 이벤트",
@@ -1505,22 +1358,6 @@
    "경품 발송용 개인정보는 1개월 뒤 폐기"
   ],
   "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a38cf854d53f4fd4a56bbf6958623206"
- },
- {
-  "id": "ev-modu-hrdk-name-survey-1223",
-  "axis": "event",
-  "title": "한국산업인력공단 기관명 인식 조사",
-  "host": "한국산업인력공단",
-  "what": "커피 쿠폰 5,000원 상당(50명 추첨)",
-  "prize_value": 5000,
-  "minutes": 5,
-  "conditions": [],
-  "end_at": "2026-12-23",
-  "summary": [
-   "모두의 광장 설문조사 메뉴에서 공단 이름에 대한 인식 설문에 응답",
-   "응답자 가운데 추첨"
-  ],
-  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=4f1e55a8c4804967b5ebf30e62c13374"
  },
  {
   "id": "ev-modu-nia-onewindow-survey-1227",
@@ -1581,27 +1418,6 @@
    "12월 29일에 당첨자 5명을 발표합니다."
   ],
   "url": "https://www.youtube.com/watch?v=Av1iezj0w7g"
- },
- {
-  "id": "ev-yt-kyobo-money10-it-ep8",
-  "axis": "event",
-  "title": "교보증권 머니텐 'IT, 잘 보영' 8화 다음 편 주제 댓글 이벤트",
-  "host": "교보증권",
-  "what": "교보문고 기프트카드 (3명)",
-  "minutes": 8,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-12-23",
-  "announce_at": "2026-12-24",
-  "summary": [
-   "다음 편에서 다뤘으면 하는 기업이나 IT·반도체 이슈를 댓글로 남기면 응모됩니다.",
-   "머니텐 채널 구독과 좋아요가 참여 방법에 포함됩니다.",
-   "종목 추천·금융상품 관련 댓글은 선정에서 빠지고, 발표는 채널 커뮤니티 글로 합니다."
-  ],
-  "url": "https://www.youtube.com/watch?v=vpCKbJ8eudQ"
  },
  {
   "id": "ev-yt-kyobo-money10-book-part2",
@@ -1853,26 +1669,6 @@
   "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100157"
  },
  {
-  "id": "ev-culture-portal-member-1222",
-  "axis": "event",
-  "title": "문화포털 문화취향·관심정보 등록 이벤트",
-  "host": "문화포털(한국문화정보원)",
-  "what": "네이버페이 1만 원권 350명 추첨",
-  "prize_value": 10000,
-  "minutes": 3,
-  "conditions": [
-   "로그인 필요",
-   "회원가입 필요"
-  ],
-  "end_at": "2026-12-22",
-  "summary": [
-   "문화포털에 로그인한 뒤 이벤트 페이지에서 응모하기 선택",
-   "문화취향과 관심정보를 입력하면 응모 완료, 1회만 참여",
-   "경품은 회원정보의 휴대전화 번호로 발송"
-  ],
-  "url": "https://www.culture.go.kr/portal/event/eventDec2026/list.do?menuNo=200182"
- },
- {
   "id": "ev-chest-webzine-emoji-quiz-1231",
   "axis": "event",
   "title": "사랑의열매 웹진 12월 이모지 퀴즈 이벤트",
@@ -2093,30 +1889,6 @@
   "url": "https://dev.to/challenges/presage-2026-12-09"
  },
  {
-  "id": "ct-global-dev-openclaw-round2",
-  "axis": "contest",
-  "title": "오픈소스 AI 비서로 자동화 만들기 2차 (OpenClaw Challenge: Round 2)",
-  "host": "DEV Community(MLH) · OpenClaw",
-  "what": "보안 부문 1명 NVIDIA DGX Spark, 트랙 우승 3팀 각 Requesty 크레딧 1,000달러(종합 우승 +2,000달러 크레딧)",
-  "minutes": 480,
-  "conditions": [
-   "로그인 필요",
-   "해외 참가 가능",
-   "영어",
-   "만 18세 이상",
-   "AI 허용",
-   "지역 제한"
-  ],
-  "end_at": "2026-12-23",
-  "announce_at": "2027-01-07",
-  "summary": [
-   "OpenClaw로 실제 문제를 푸는 연동·자동화를 만들고 짧은 데모 영상과 함께 DEV 글로 제출",
-   "세 트랙 중 하나를 골라 1인 1작품, 최대 4인 팀 가능. 상은 현금이 아니라 크레딧과 장비",
-   "DGX Spark가 걸린 보안 부문은 한국 포함 지정 국가 거주자만 대상, 참가비 없음"
-  ],
-  "url": "https://dev.to/challenges/openclaw-2026-12-16"
- },
- {
   "id": "ct-global-starfield-ultimate-ai-game",
   "axis": "contest",
   "title": "AI로 나만의 게임 만들기 해커톤 (Ultimate AI Game Hackathon)",
@@ -2159,25 +1931,6 @@
    "누구나 참가 가능하고 팀은 최대 4명, 종합 1위 상금은 국적 제한 없음"
   ],
   "url": "https://zindi.africa/competitions/farmedge-tinyml-challenge"
- },
- {
-  "id": "ev-mpva-culture-portal-quiz-1222",
-  "axis": "event",
-  "title": "12월 보훈문화 종합 포털 퀴즈 이벤트",
-  "host": "국가보훈부 보훈문화 종합 포털",
-  "what": "정답자 중 100명 추첨 선물",
-  "minutes": 5,
-  "conditions": [
-   "네이버 폼 응모"
-  ],
-  "end_at": "2026-12-22",
-  "announce_at": "2026-12-23",
-  "summary": [
-   "12월 이달의 독립운동가·6·25전쟁영웅 자료를 보고 퀴즈를 푼다",
-   "포털에 안내된 네이버 폼으로 응모한다",
-   "당첨자는 포털 공지사항에 게시된다"
-  ],
-  "url": "https://culture.mpva.go.kr/actv/cult/198"
  },
  {
   "id": "ev-happyedu-winter-blank-quiz-1231",
@@ -3288,5 +3041,92 @@
    "순위는 작품을 낸 참가자들의 투표로 정하고 상금은 페이팔로 보냅니다."
   ],
   "url": "https://itch.io/jam/gamefuse-jam-1"
+ },
+ {
+  "id": "ev-mohw-remember-daily-comment-0103",
+  "axis": "event",
+  "title": "보건복지부 「기억하고 싶은 순간, 지키고 싶은 일상」 댓글 이벤트",
+  "host": "보건복지부",
+  "what": "우수 공감 댓글 20명 네이버페이 1만 원권, 일반 추첨 80명 네이버페이 5천 원권",
+  "prize_value": 10000,
+  "conditions": [
+   "로그인 필요",
+   "구독 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2027-01-03",
+  "announce_at": "2027-01-06",
+  "summary": [
+   "보건복지부 유튜브 채널을 구독하고 단편 드라마 「잊어도 살아지는 날들」을 끝까지 봅니다.",
+   "영상 댓글에 기억에 남은 장면이나 지키고 싶은 일상을 적으면 응모됩니다.",
+   "우수 댓글 선정과 무작위 추첨으로 당첨자를 정합니다."
+  ],
+  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380789&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
+  "minutes": 5
+ },
+ {
+  "id": "ct-global-ai-social-science-league",
+  "axis": "contest",
+  "title": "AI·사회과학 예측 리그 (AI & Social Science Prediction League)",
+  "host": "DrivenData · Agency Fund 등 연구팀",
+  "what": "전체 1위 8만 달러(부문별), 총상금 50만 달러",
+  "prize_value": 112000000,
+  "minutes": 600,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "참가비 X",
+   "개인 참가만"
+  ],
+  "end_at": "2027-03-01",
+  "summary": [
+   "미국경제학회 RCT 등록부의 사회과학 실험 300여 건 결과를 확률로 예측해 제출합니다.",
+   "오픈·재현 두 부문이 있고 개인만 참가할 수 있습니다.",
+   "2027-03-01 23:59 UTC까지 초기 예측을 내야 종합 상금 대상입니다."
+  ],
+  "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/"
+ },
+ {
+  "id": "ev-kocca-game-trend-vol79-survey-1231",
+  "axis": "event",
+  "title": "한국콘텐츠진흥원 「글로벌 게임산업 트렌드」 Vol.79 만족도 조사 이벤트",
+  "host": "한국콘텐츠진흥원",
+  "what": "배달의민족 2만원권 20명, KOCCA LED 키캡 키링 10명 추첨",
+  "prize_value": 20000,
+  "minutes": 5,
+  "conditions": [
+   "본인인증 X",
+   "로그인 X",
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "발간물 만족도 설문(약 5분)에 답한 뒤 경품 응모에 동의하고 휴대전화번호를 남기면 추첨 대상이 된다.",
+   "개인정보 동의 없이도 설문 제출은 되지만 추첨에서는 빠진다.",
+   "1인 1회 응모."
+  ],
+  "url": "https://kocca.kr/global/2026_9+10/survey.html"
+ },
+ {
+  "id": "ct-sangju-festival-idea-2027",
+  "axis": "contest",
+  "title": "상주시 대표축제 대국민 아이디어 공모전",
+  "host": "상주시",
+  "what": "대상 3,000만 원 (상주시장상, 총 6,300만 원)",
+  "prize_value": 30000000,
+  "minutes": 600,
+  "conditions": [
+   "본인인증 X",
+   "만 19세 이상",
+   "제안서 작성 필요",
+   "개인·팀·단체 참가"
+  ],
+  "end_at": "2027-01-15",
+  "summary": [
+   "상주시 신규 대표축제의 기획안을 공모하며 전 국민이 개인·팀·법인으로 낼 수 있다.",
+   "전용 누리집에서 참가신청서와 종합기획 제안서 등 서식을 온라인으로 제출한다.",
+   "만 19세 이상이어야 하고 법인·단체는 증빙자료를 함께 내야 한다."
+  ],
+  "url": "https://sangjufestival.com/"
  }
 ]
