@@ -1079,28 +1079,6 @@
   "url": "https://pico-space-program.devpost.com/"
  },
  {
-  "id": "ev-modu-mpb-policy-mvp-1224",
-  "axis": "event",
-  "title": "기획예산처 '26년 정책 MVP 심사 투표 이벤트",
-  "host": "기획예산처",
-  "what": "2만원 상당 커피쿠폰 (추첨 100명)",
-  "prize_value": 20000,
-  "minutes": 3,
-  "conditions": [
-   "본인인증 X",
-   "로그인 X",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-24",
-  "announce_at": "2026-12-31",
-  "summary": [
-   "우수하다고 생각하는 정책 3가지를 골라 투표한다.",
-   "투표를 마친 뒤 이름과 연락처를 남기면 자동으로 추첨에 들어간다.",
-   "당첨자는 12월 30~31일에 문자로 쿠폰을 받는다."
-  ],
-  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?qustnr_id=bea089b01d2447d7b4cc816e2798c4d0"
- },
- {
   "id": "ct-khs-disaster-safety-2027",
   "axis": "contest",
   "title": "2027 국가유산 재난안전 공모전",
@@ -1376,50 +1354,6 @@
   "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714"
  },
  {
-  "id": "ev-yt-emart24-bungeoppang-ep2",
-  "axis": "event",
-  "title": "이마트24 붕어빵데렐라 EP.2 댓글 이벤트",
-  "host": "이마트24",
-  "what": "이마트24 모바일상품권 3천원권 (5명)",
-  "prize_value": 3000,
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-12-24",
-  "announce_at": "2026-12-29",
-  "summary": [
-   "웹드라마 2화를 보고 영상 속 질문의 답을 댓글로 남기면 응모됩니다.",
-   "이마트24 유튜브 채널 구독과 영상 좋아요가 필수입니다.",
-   "12월 29일에 당첨자 5명을 발표합니다."
-  ],
-  "url": "https://www.youtube.com/watch?v=1qZL2T3oRIU"
- },
- {
-  "id": "ev-yt-emart24-bungeoppang-ep1",
-  "axis": "event",
-  "title": "이마트24 붕어빵데렐라 EP.1 빈칸 퀴즈 댓글 이벤트",
-  "host": "이마트24",
-  "what": "이마트24 모바일상품권 3천원권 (5명)",
-  "prize_value": 3000,
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-12-24",
-  "announce_at": "2026-12-29",
-  "summary": [
-   "웹드라마 1화를 보고 빈칸 퀴즈의 답을 댓글로 적으면 응모됩니다.",
-   "이마트24 유튜브 채널 구독과 영상 좋아요가 필수입니다.",
-   "12월 29일에 당첨자 5명을 발표합니다."
-  ],
-  "url": "https://www.youtube.com/watch?v=Av1iezj0w7g"
- },
- {
   "id": "ev-yt-kyobo-money10-book-part2",
   "axis": "event",
   "title": "교보증권 머니텐 증시톡터뷰 2부 도서 증정 응원 댓글 이벤트",
@@ -1608,47 +1542,6 @@
    "같은 호 이벤트 4종 사이 중복 당첨은 안 됨"
   ],
   "url": "https://www.npswebzine.kr/html/vol206/event-04.php"
- },
- {
-  "id": "ev-busan-sibo-hidden-picture-1224",
-  "axis": "event",
-  "title": "부산시보 12월호 숨은그림 찾기 이벤트",
-  "host": "부산광역시(부산시보)",
-  "what": "모바일 문화상품권 1만 원 상당 (추첨 30명)",
-  "prize_value": 10000,
-  "minutes": 5,
-  "conditions": [
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-24",
-  "announce_at": "2026-12-28",
-  "summary": [
-   "누리마루 APEC하우스 그림에서 숨은그림 7개를 찾아 온라인으로 응모 (대상 제한 없음)",
-   "12월 24일 18시 마감, 그림을 오려 우편으로 보내는 방법도 가능",
-   "응모 때 아이디·성명·전화번호·주소를 수집하며 당첨자는 문자로 안내"
-  ],
-  "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1836&prgcode=EVT_00000000001&event_gubun=SITE"
- },
- {
-  "id": "ct-tipa-local-sme-shortform-1224",
-  "axis": "contest",
-  "title": "2026 지역 중소기업 숏폼 영상 공모전 「우리 지역 알짜 챔피언」",
-  "host": "중소벤처기업부·중소기업기술정보진흥원·한국전파진흥협회",
-  "what": "대상 실사 영상 700만 원(AI 영상 400만 원), 24점 총 6천만 원",
-  "prize_value": 7000000,
-  "minutes": 600,
-  "conditions": [
-   "AI 허용",
-   "구글 계정 로그인 필요",
-   "소재 기업 동의 확인서 필요"
-  ],
-  "end_at": "2026-12-24",
-  "summary": [
-   "전국 중소기업 한 곳을 직접 섭외해 1~2분 세로형 영상으로 소개",
-   "실사·AI 두 분야, 개인 또는 3인 이내 팀으로 국민 누구나",
-   "구글 폼으로 신청서·기획안·영상 제출, 12월 24일 낮 12시 마감"
-  ],
-  "url": "https://www.tipa.or.kr/s040101/view/id/17931"
  },
  {
   "id": "ev-seoul-mvoting-open-quiz-0105",
@@ -3128,5 +3021,1030 @@
    "만 19세 이상이어야 하고 법인·단체는 증빙자료를 함께 내야 한다."
   ],
   "url": "https://sangjufestival.com/"
+ },
+ {
+  "id": "ev-modu-mois-local-innovation-vote-0110",
+  "axis": "event",
+  "title": "행정안전부 2026년 지방자치단체 혁신 우수사례 국민투표",
+  "host": "행정안전부",
+  "what": "기계식 키보드 4명, 치킨 교환권 50명, 커피 교환권 400명 추첨",
+  "minutes": 10,
+  "conditions": [
+   "로그인 필요"
+  ],
+  "end_at": "2027-01-10",
+  "summary": [
+   "지자체 50곳의 혁신사례를 읽고 마음에 드는 7건을 고르는 온라인 투표예요.",
+   "광역 1건에 시·군·구별로 2건씩 골라야 하고, 소통24에 로그인해야 투표할 수 있어요."
+  ],
+  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=a7461c3cb5404153a79dc5da60a20b8b"
+ },
+ {
+  "id": "ev-modu-kalis-facility-survey-1228",
+  "axis": "event",
+  "title": "국토안전관리원 소규모 취약시설 안전점검 유형 설문 이벤트",
+  "host": "국토안전관리원",
+  "what": "편의점 모바일 상품권 5,000원권 40명 추첨",
+  "prize_value": 5000,
+  "minutes": 3,
+  "end_at": "2026-12-28",
+  "conditions": [
+   "대한민국 국민 누구나"
+  ],
+  "summary": [
+   "먼저 점검해야 한다고 보는 시설 유형 5가지를 고르는 짧은 설문이에요.",
+   "12월 28일 오후 6시에 닫혀요."
+  ],
+  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b5444310a2684ac4a881de2f480d07d6"
+ },
+ {
+  "id": "ev-daegu-weekly-quiz-384",
+  "axis": "event",
+  "title": "대구시청 금주의 퀴즈 (제384회)",
+  "host": "대구광역시",
+  "what": "모바일 상품권 5천 원 상당 10명 추첨",
+  "prize_value": 5000,
+  "minutes": 2,
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-28",
+  "conditions": [
+   "로그인 X",
+   "이름·휴대폰 입력",
+   "성별·연령·거주지역 입력",
+   "전국 누구나"
+  ],
+  "summary": [
+   "대구시 소식에서 나온 빈칸 문제 하나를 풀어 응모 화면에 적는 주간 퀴즈예요.",
+   "월요일마다 새 문제가 올라오고 그 주 일요일까지 받아요."
+  ],
+  "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do"
+ },
+ {
+  "id": "ct-korea-culture-ai-video-12th",
+  "axis": "contest",
+  "title": "제12회 한국문화 AI영상대전 (초중고생)",
+  "host": "한국미디어영상진흥원",
+  "what": "고등부 대상 미러리스 카메라, 중등부 대상 아이패드 또는 갤럭시탭, 초등부 대상 닌텐도 스위치 등 총 21팀",
+  "conditions": [
+   "초등 4학년~고등학생만",
+   "개인 또는 2인 팀",
+   "참가비 없음",
+   "AI 허용",
+   "서울시교육감상은 서울 소재 학교 학생만"
+  ],
+  "end_at": "2027-01-06",
+  "summary": [
+   "우리 문화유산을 소재로 AI 영상을 만드는 학생 대회예요.",
+   "1월 6일 오후 6시까지 구글폼으로 신청하고, 작품은 1월 20일까지 내요.",
+   "신청자가 많으면 일찍 닫힐 수 있어요."
+  ],
+  "url": "https://modu.go.kr/front/epilogue/epilogueNewViewPage.do?pagetype=bbs&menu_id=527&bbs_id=adc1f1357b9341c29b608ef08f46cc4e",
+  "minutes": 5
+ },
+ {
+  "id": "ct-keis-panel-paper-2027",
+  "axis": "contest",
+  "title": "2027 고용패널조사 학술대회 논문 공모 (학생 부문)",
+  "host": "한국고용정보원",
+  "what": "학생 부문 최우수상 300만 원, 우수상 200만 원, 장려상 100만 원",
+  "prize_value": 3000000,
+  "conditions": [
+   "국내외 대학(원) 재학·휴학생",
+   "고용정보원 패널조사 자료 사용 필수",
+   "이메일 제출"
+  ],
+  "end_at": "2027-01-29",
+  "summary": [
+   "청년패널 등 고용정보원 조사 자료로 논문을 쓰는 공모예요.",
+   "1월 29일까지는 2쪽 이내 연구계획서와 이력서만 이메일로 보내고, 논문은 4월 30일까지 내요.",
+   "연구자가 내는 전문가 부문은 상금 대신 발표비가 나와요."
+  ],
+  "url": "https://www.keis.or.kr/keis/ko/bbs/220/detail.do?pstSn=64832",
+  "minutes": 5
+ },
+ {
+  "id": "ev-cine21-jeongganae-preview-1230",
+  "axis": "event",
+  "title": "영화 「정가네」 시사회 초대 이벤트",
+  "host": "씨네21",
+  "what": "시사회 초대 (30명)",
+  "minutes": 2,
+  "conditions": [
+   "현장 참석 필요"
+  ],
+  "end_at": "2026-12-30",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "1월 5일 저녁 8시 10분 CGV 용산아이파크몰에서 미리 봅니다.",
+   "씨네21 이벤트 페이지의 응모하기 버튼으로 신청합니다."
+  ],
+  "url": "https://cine21.com/event/view/?event_no=8762"
+ },
+ {
+  "id": "ev-instiz-hyeonhok-preview-1228",
+  "axis": "event",
+  "title": "디즈니+ 「현혹」 시사회 초대 이벤트",
+  "host": "인스티즈",
+  "what": "시사회 좌석 1인 2석 (25명)",
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요",
+   "댓글 필요",
+   "현장 참석 필요",
+   "만 15세 이상"
+  ],
+  "end_at": "2026-12-28",
+  "announce_at": "2026-12-29",
+  "summary": [
+   "1월 3일 저녁 7시 롯데시네마 건대입구에서 열리는 무대인사 시사회입니다.",
+   "인스티즈 이벤트 글에서 신청하며 한 사람당 한 번만 인정됩니다.",
+   "당첨되고 안 가면 1년간 이 사이트 이벤트에 참여할 수 없습니다."
+  ],
+  "url": "https://www.instiz.net/notice/3060"
+ },
+ {
+  "id": "ev-instiz-jeongganae-preview-1227",
+  "axis": "event",
+  "title": "영화 「정가네」 무대인사 시사회 초대 이벤트",
+  "host": "인스티즈",
+  "what": "시사회 좌석 1인 2석 (50명)",
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요",
+   "댓글 필요",
+   "현장 참석 필요"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-28",
+  "summary": [
+   "1월 4일 저녁 7시 50분 롯데시네마 월드타워에서 열립니다.",
+   "예고편을 보고 기대되는 점을 댓글로 적어 응모합니다.",
+   "당첨되고 안 가면 1년간 이 사이트 이벤트에 참여할 수 없습니다."
+  ],
+  "url": "https://www.instiz.net/notice/3061"
+ },
+ {
+  "id": "ev-instiz-wildwood-ticket-1227",
+  "axis": "event",
+  "title": "영화 「와일드우드」 예매권 이벤트",
+  "host": "인스티즈",
+  "what": "CGV 전용 예매권 1인 2매 (25명)",
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-28",
+  "summary": [
+   "예고편을 본 뒤 기대평 댓글을 달면 추첨합니다.",
+   "받은 예매권을 쓰지 않으면 1년간 이 사이트 이벤트 참여가 막힙니다."
+  ],
+  "url": "https://www.instiz.net/notice/3056"
+ },
+ {
+  "id": "ev-wendybook-wildwood-ticket-1227",
+  "axis": "event",
+  "title": "웬디북 영화 「와일드우드」 기대평 이벤트",
+  "host": "웬디북",
+  "what": "CGV 모바일 예매권 2매 (25명)",
+  "minutes": 3,
+  "conditions": [
+   "회원가입 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-28",
+  "summary": [
+   "웬디북 회원이 기대평 댓글을 쓰면 자동으로 응모됩니다.",
+   "예매권은 회원정보에 적힌 휴대폰 번호로 오니 번호를 미리 확인하세요."
+  ],
+  "url": "https://www.wendybook.com/event/4699"
+ },
+ {
+  "id": "ev-sac-virtuosi-newyear-1231",
+  "axis": "event",
+  "title": "서울비르투오지 챔버오케스트라 신년음악회 기대평 이벤트",
+  "host": "예술의전당",
+  "what": "공연 S석 티켓 1인 2매 (5명)",
+  "minutes": 3,
+  "conditions": [
+   "회원가입 필요",
+   "댓글 필요",
+   "현장 참석 필요"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "1월 16일 저녁 8시 예술의전당 IBK기업은행챔버홀 공연입니다.",
+   "예술의전당 회원이 이벤트 글에 기대평 댓글을 달면 추첨합니다.",
+   "초등학생부터 볼 수 있습니다."
+  ],
+  "url": "https://www.sac.or.kr/site/main/board/event/319860"
+ },
+ {
+  "id": "ev-culture-invite-duosono-0114",
+  "axis": "event",
+  "title": "「피아노 듀오 소노」 정기연주회 초대 이벤트",
+  "host": "문화포털",
+  "what": "공연 초대권 1인 2매 (3쌍, 정가 1매 3만 원)",
+  "prize_value": 60000,
+  "minutes": 3,
+  "conditions": [
+   "댓글 필요",
+   "현장 참석 필요"
+  ],
+  "end_at": "2027-01-14",
+  "announce_at": "2027-01-15",
+  "summary": [
+   "1월 23일 저녁 8시 예술의전당 리사이틀홀 공연입니다.",
+   "문화포털 공연 페이지에서 날짜를 고르고 기대평을 써서 응모합니다.",
+   "8세 이상 관람할 수 있습니다."
+  ],
+  "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=414483"
+ },
+ {
+  "id": "ev-newneek-canva-santa-1227",
+  "axis": "event",
+  "title": "뉴닉×캔바 새해 다짐 엽서 보내기 이벤트",
+  "host": "뉴닉",
+  "what": "새해키트(포스터 달력·텀블러·수건·그립톡) (40명)",
+  "minutes": 10,
+  "conditions": [
+   "이메일·연락처 입력"
+  ],
+  "end_at": "2026-12-27",
+  "announce_at": "2026-12-30",
+  "summary": [
+   "캔바 서식에 2027년에 해내고 싶은 일을 적어 엽서를 만듭니다.",
+   "엽서 공유 링크와 연락처를 접수 폼에 내면 응모됩니다.",
+   "링크 공개 설정은 1월 31일까지 그대로 둬야 합니다."
+  ],
+  "url": "https://newneek.co/@newneek/article/49716"
+ },
+ {
+  "id": "ev-ridi-book-of-year-1231",
+  "axis": "event",
+  "title": "리디 「내가 생각하는 올해의 책」 댓글 이벤트",
+  "host": "리디",
+  "what": "리디 포인트 1,000원 (500명)",
+  "prize_value": 1000,
+  "minutes": 3,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "올해의 책으로 꼽는 작품과 그 이유를 댓글로 적습니다.",
+   "같은 IP에서는 댓글 한 건만 뽑히며, 발표일까지 댓글을 지우면 안 됩니다.",
+   "포인트는 받은 날부터 14일 동안 쓸 수 있습니다."
+  ],
+  "url": "https://ridibooks.com/event/101445"
+ },
+ {
+  "id": "ev-yes24-heunhan24-comment-0110",
+  "axis": "event",
+  "title": "흔한남매 24 출간 기념 댓글 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1,000원 (100명)",
+  "prize_value": 1000,
+  "minutes": 3,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2027-01-10",
+  "summary": [
+   "나에게 흔한남매가 어떤 의미인지 한마디와 이유를 댓글로 씁니다.",
+   "여러 번 달아도 중복 댓글은 추첨에서 빠집니다."
+  ],
+  "url": "https://event.yes24.com/template?EventNo=278976"
+ },
+ {
+  "id": "ev-yes24-winter-bookshop-mission-0117",
+  "axis": "event",
+  "title": "예스24 겨울 책방지기 미션 점수 자랑 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 3,000원 (점수 높은 20명)",
+  "prize_value": 3000,
+  "minutes": 10,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2027-01-17",
+  "summary": [
+   "이벤트 페이지의 책방지기 미션을 하고 기록 카드를 저장합니다.",
+   "카드 이미지와 점수를 댓글로 올리면 점수 순으로 뽑습니다.",
+   "동점이면 먼저 올린 사람이 앞섭니다."
+  ],
+  "url": "https://event.yes24.com/template?EventNo=278910"
+ },
+ {
+  "id": "ev-yes24-school-cheer-0228",
+  "axis": "event",
+  "title": "예스24 초등 입학 응원 메시지 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1,000원 (100명)",
+  "prize_value": 1000,
+  "minutes": 5,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2027-02-28",
+  "summary": [
+   "초등 입학 준비 테스트를 해 본 뒤 아이에게 보내는 응원 글을 남깁니다.",
+   "포인트는 이벤트가 끝나고 2주 안에 지급됩니다."
+  ],
+  "url": "https://event.yes24.com/template?EventNo=278770"
+ },
+ {
+  "id": "ev-danawa-sandisk-ox-1230",
+  "axis": "event",
+  "title": "다나와 샌디스크 저장장치 OX 퀴즈 이벤트",
+  "host": "샌디스크 (다나와)",
+  "what": "문화상품권 1만원권 (10명)",
+  "prize_value": 10000,
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요"
+  ],
+  "end_at": "2026-12-30",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "샌디스크 SSD에 관한 OX 퀴즈를 모두 맞힌 회원 중에서 추첨합니다.",
+   "힌트는 이벤트 안내와 상품 설명에 있습니다."
+  ],
+  "url": "https://event.danawa.com/sandisk1_261224"
+ },
+ {
+  "id": "ev-danawa-asus-ox-1229",
+  "axis": "event",
+  "title": "다나와 ASUS 메인보드 OX 퀴즈 이벤트",
+  "host": "코잇 (다나와)",
+  "what": "네이버페이 포인트 2만원권 (5명)",
+  "prize_value": 20000,
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요"
+  ],
+  "end_at": "2026-12-29",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "ASUS 메인보드 관련 OX 퀴즈를 다 맞힌 회원 가운데 5명을 뽑습니다.",
+   "제한 시간이 지나면 퀴즈가 저절로 끝납니다."
+  ],
+  "url": "https://event.danawa.com/coit1_261223"
+ },
+ {
+  "id": "ev-danawa-biwin-find-1229",
+  "axis": "event",
+  "title": "다나와 BIWIN 저장장치 제품찾기 이벤트",
+  "host": "코잇 (다나와)",
+  "what": "네이버페이 포인트 2만원권 (5명)",
+  "prize_value": 20000,
+  "minutes": 3,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-29",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "날짜별 번호 가운데 BIWIN SSD가 숨은 번호를 찾아 댓글로 남깁니다.",
+   "하루 한 번 참여할 수 있고 매일 하면 당첨에 유리합니다."
+  ],
+  "url": "https://event.danawa.com/coit2_261223"
+ },
+ {
+  "id": "ev-danawa-jonsbo-find-1229",
+  "axis": "event",
+  "title": "다나와 JONSBO 쿨러 제품찾기 이벤트",
+  "host": "브라보텍 (다나와)",
+  "what": "네이버페이 포인트 1만원권 (11명)",
+  "prize_value": 10000,
+  "minutes": 3,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-29",
+  "announce_at": "2026-12-30",
+  "summary": [
+   "날짜마다 숨겨진 JONSBO 쿨러를 찾아 그 번호를 댓글로 씁니다.",
+   "하루 한 번씩 응모할 수 있습니다."
+  ],
+  "url": "https://event.danawa.com/bravotec4_261223"
+ },
+ {
+  "id": "ev-danawa-seagate-forge-comment-1229",
+  "axis": "event",
+  "title": "다나와 씨게이트 외장하드 장점 댓글 이벤트",
+  "host": "씨게이트 (다나와)",
+  "what": "네이버페이 포인트 1만원권 (10명)",
+  "prize_value": 10000,
+  "minutes": 3,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-29",
+  "announce_at": "2026-12-30",
+  "summary": [
+   "안내된 필수·선택 낱말을 넣어 제품의 장점을 댓글로 적습니다.",
+   "비밀댓글은 추첨에서 빠지고 하루 한 번만 인정됩니다."
+  ],
+  "url": "https://event.danawa.com/seagate1_261223"
+ },
+ {
+  "id": "ev-danawa-gigabyte-opinion-1230",
+  "axis": "event",
+  "title": "다나와 기가바이트 메인보드 상품의견 이벤트",
+  "host": "피씨디렉트 (다나와)",
+  "what": "네이버페이 포인트 1만원권 (10명)",
+  "prize_value": 10000,
+  "minutes": 3,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-30",
+  "announce_at": "2027-01-04",
+  "summary": [
+   "대상 메인보드를 살펴보고 다나와 상품의견에 글을 남깁니다.",
+   "자세한 참여 순서는 이벤트 페이지 안내를 확인하세요."
+  ],
+  "url": "https://event.danawa.com/pcdirecta_261224"
+ },
+ {
+  "id": "ev-danawa-darkflash-opinion-1230",
+  "axis": "event",
+  "title": "다나와 darkFlash PC 케이스 상품의견 이벤트",
+  "host": "다크플래쉬 (다나와)",
+  "what": "네이버페이 포인트 1만원권 (10명)",
+  "prize_value": 10000,
+  "minutes": 3,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-30",
+  "announce_at": "2027-01-04",
+  "summary": [
+   "darkFlash 케이스 상품 페이지에 의견을 씁니다.",
+   "그 내용과 제품 이름, 페이지 주소를 이벤트 댓글로 다시 남기면 끝납니다."
+  ],
+  "url": "https://event.danawa.com/darkFlasha_261224"
+ },
+ {
+  "id": "ev-yt-cj-lifesapiens-ep7",
+  "axis": "event",
+  "title": "CJ 라이프 사피엔스 7화 '택배 기다리는 설렘 포인트' 댓글 이벤트",
+  "host": "CJ",
+  "what": "1등 위닉스 가습기(1명), 2등 굽네 치킨·피자 세트(3명), 3등 배스킨라빈스 싱글킹(5명)",
+  "minutes": 15,
+  "conditions": [
+   "구독 필요",
+   "댓글 필요",
+   "국내 거주자"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-01-08",
+  "summary": [
+   "CJ그룹 유튜브를 구독하고 물류를 다룬 7화를 본다.",
+   "택배가 올 때 설레는 순간과 까닭을 댓글로 쓴다.",
+   "당첨되면 내 댓글에 답글로 알려 준다."
+  ],
+  "url": "https://www.youtube.com/watch?v=AzV1EAu8HXU"
+ },
+ {
+  "id": "ev-yt-kyobo-money10-itboyoung-ep9",
+  "axis": "event",
+  "title": "교보증권 머니텐 'IT, 잘 보영' 9화 다음 주제 제안 댓글 이벤트",
+  "host": "교보증권",
+  "what": "교보문고 기프트카드(3명)",
+  "minutes": 10,
+  "conditions": [
+   "구독 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-30",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "머니텐 채널 구독과 영상 좋아요를 누른다.",
+   "다음 편에서 듣고 싶은 기업이나 IT·반도체 이야깃거리를 댓글로 제안한다.",
+   "금융상품 이야기나 종목 매매 추천을 담은 댓글은 뽑지 않는다."
+  ],
+  "url": "https://www.youtube.com/watch?v=NmYROgg19lU"
+ },
+ {
+  "id": "ev-yt-dongwon-letter-to-me",
+  "axis": "event",
+  "title": "동원TV '올 한 해 고생한 나에게 한마디' 댓글 이벤트",
+  "host": "동원그룹",
+  "what": "치킨 기프티콘(10명), 커피 기프티콘(10명)",
+  "minutes": 10,
+  "conditions": [
+   "구독 필요",
+   "댓글 필요",
+   "구글폼 작성 필요"
+  ],
+  "end_at": "2026-12-30",
+  "announce_at": "2027-01-06",
+  "summary": [
+   "동원TV를 구독하고 동료끼리 편지를 쓰는 영상을 본다.",
+   "한 해를 보낸 자신에게 하고 싶은 말을 댓글로 단다.",
+   "영상 설명란의 구글폼까지 내야 응모가 끝난다."
+  ],
+  "url": "https://www.youtube.com/watch?v=b7qzcorpl3o"
+ },
+ {
+  "id": "ev-unipluscenter-survey-1231",
+  "axis": "event",
+  "title": "통일플러스센터 홈페이지 2026년 만족도 설문조사 이벤트",
+  "host": "통일부 통일플러스센터",
+  "what": "스타벅스 아메리카노(Tall) 모바일 상품권(50명)",
+  "minutes": 5,
+  "conditions": [
+   "홈페이지 방문자 대상",
+   "온라인 설문"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-01-04",
+  "summary": [
+   "센터 공지에 걸린 링크나 QR코드로 설문에 답한다.",
+   "답한 사람 가운데 50명을 뽑는다.",
+   "결과는 센터 홈페이지 공지사항에 올라온다."
+  ],
+  "url": "https://www.unipluscenter.go.kr/web/main/bbs/commu_notice/2238"
+ },
+ {
+  "id": "ev-koreapost-xmas-wish-1228",
+  "axis": "event",
+  "title": "우체국 '우식이에게 소원을 말해봐' 인스타그램 댓글 이벤트",
+  "host": "우정사업본부",
+  "what": "투썸플레이스 카페라떼 R(20명)",
+  "minutes": 3,
+  "conditions": [
+   "인스타그램 계정 필요",
+   "팔로우 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-28",
+  "announce_at": "2026-12-30",
+  "summary": [
+   "우체국 공식 인스타그램을 팔로우하고 이벤트 글에 좋아요를 누른다.",
+   "새해에 이루고 싶은 소원 하나를 댓글로 적는다.",
+   "이벤트 글은 우정사업본부 누리집 첫 화면의 SNS 소식에서 찾을 수 있다."
+  ],
+  "url": "https://www.koreapost.go.kr/kpost/index.do"
+ },
+ {
+  "id": "ev-yes24-iseum-winter-0209",
+  "axis": "event",
+  "title": "미래엔아이세움 겨울방학 추천 책 댓글 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1천원(500명)",
+  "prize_value": 1000,
+  "minutes": 3,
+  "conditions": [
+   "댓글 필요"
+  ],
+  "end_at": "2027-02-09",
+  "summary": [
+   "미래엔아이세움 책 가운데 남에게 권하고 싶은 것을 댓글로 적는다.",
+   "500명을 뽑아 포인트를 준다.",
+   "경품이 떨어지면 일찍 끝날 수 있다."
+  ],
+  "url": "https://event.yes24.com/template?EventNo=279336"
+ },
+ {
+  "id": "ct-bori-gaeddong-fairy-tale-8th",
+  "axis": "contest",
+  "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
+  "host": "도서출판 보리",
+  "what": "당선작 1편 상금 500만 원 + 잡지 연재·단행본 출간",
+  "prize_value": 5000000,
+  "minutes": 1800,
+  "conditions": [
+   "기성·신인 제한 없음",
+   "이메일 접수",
+   "AI 작품 불가",
+   "미발표작만"
+  ],
+  "end_at": "2027-02-26",
+  "announce_at": "2027-04-29",
+  "summary": [
+   "초등학생이 읽을 장편동화를 12화로 나눠 원고지 300매쯤 써서 냅니다.",
+   "응모지원서와 한글 파일을 이메일로 보내며 우편은 받지 않습니다.",
+   "당선되면 어린이 잡지에 1년간 실린 뒤 책으로 나옵니다."
+  ],
+  "url": "https://blog.boribook.com/blogs/1001"
+ },
+ {
+  "id": "ct-gilbutkid-mindeulle-literature-3rd",
+  "axis": "contest",
+  "title": "제3회 길벗어린이 민들레문학상 (중·장편 동화)",
+  "host": "길벗어린이",
+  "what": "대상 1명 1,000만 원, 우수상 1명 500만 원 (인세 별도)",
+  "prize_value": 10000000,
+  "minutes": 1800,
+  "conditions": [
+   "기성·신인 제한 없음",
+   "이메일 접수",
+   "AI는 보조로만·사용 내역 기재",
+   "중복 투고 불가"
+  ],
+  "end_at": "2027-05-31",
+  "announce_at": "2027-08-18",
+  "summary": [
+   "저·중·고학년용 중편이나 장편 동화 원고를 받습니다. 단편·동시·논픽션은 안 됩니다.",
+   "지원서와 완성 원고를 파일 하나로 묶어 이메일로 냅니다.",
+   "한 사람이 여러 편을 낼 수 있고 지원서는 작품마다 따로 씁니다."
+  ],
+  "url": "https://gilbutkid.co.kr/51/?bmode=view&idx=176128387"
+ },
+ {
+  "id": "ct-gilbutkid-mindeulle-picturebook-3rd",
+  "axis": "contest",
+  "title": "제3회 길벗어린이 민들레그림책상",
+  "host": "길벗어린이",
+  "what": "대상 1명 1,000만 원, 우수상 1명 500만 원 (인세 별도)",
+  "prize_value": 10000000,
+  "minutes": 1800,
+  "conditions": [
+   "기성·신인 제한 없음",
+   "개인·팀 가능",
+   "우편·택배 접수",
+   "AI는 보조로만·사용 내역 기재"
+  ],
+  "end_at": "2027-05-31",
+  "announce_at": "2027-08-18",
+  "summary": [
+   "글과 그림을 갖춘 가제본(더미북)을 지원서와 함께 우편이나 택배로 보냅니다.",
+   "전체의 절반 이상은 색칠돼 있어야 하고 쪽수와 판형은 자유입니다.",
+   "마감일 우체국 소인까지 인정됩니다."
+  ],
+  "url": "https://gilbutkid.co.kr/51/?bmode=view&idx=176128180"
+ },
+ {
+  "id": "ct-sowonnamu-literature-3rd",
+  "axis": "contest",
+  "title": "2027 제3회 소원문학상 (그림책·어린이·청소년)",
+  "host": "소원나무",
+  "what": "부문별 대상 1,000만 원, 우수상 500만 원 (선인세) + 출간",
+  "prize_value": 10000000,
+  "minutes": 1800,
+  "conditions": [
+   "기성·신인 제한 없음",
+   "구글 폼 작성",
+   "이메일 접수",
+   "어린이·청소년 부문은 원고 우편 발송 필수",
+   "AI 활용도 확인서 제출"
+  ],
+  "end_at": "2027-01-31",
+  "announce_at": "2027-03-19",
+  "summary": [
+   "그림책, 어린이문학, 청소년소설 세 부문으로 나눠 받습니다.",
+   "구글 폼을 쓴 뒤 지원서·AI 활용도 확인서·작품을 이메일로 보냅니다.",
+   "글 부문은 출력한 원고를 우편이나 택배로도 보내야 접수가 끝납니다."
+  ],
+  "url": "https://www.sowonnamu.co.kr/posts/13/594?parentId=55&menuId=56"
+ },
+ {
+  "id": "ct-naepotrail-photo-3rd",
+  "axis": "contest",
+  "title": "제3회 내포문화숲길 사진 공모전",
+  "host": "사단법인 내포문화숲길",
+  "what": "대상 1명 150만 원, 최우수상 2명 각 80만 원, 우수상 5명 각 30만 원, 입선 15명 각 10만 원",
+  "prize_value": 1500000,
+  "minutes": 120,
+  "conditions": [
+   "응모 자격 제한 없음",
+   "이메일 접수",
+   "1인 5점까지",
+   "현장 촬영 필요(충남 내포)",
+   "접수 시작 2027-01-01"
+  ],
+  "end_at": "2027-08-06",
+  "summary": [
+   "충남 내포천주교순례길의 사계절 풍경이나 인물, 주변 명소 사진을 냅니다.",
+   "2022년 이후 찍은 3,000픽셀 이상 JPEG 원본을 출품표와 이메일로 보냅니다.",
+   "접수는 2027년 1월 1일에 열립니다."
+  ],
+  "url": "https://www.naepotrail.org/bbs/notice/1187"
+ },
+ {
+  "id": "ct-com2us-comeon-3rd",
+  "axis": "contest",
+  "title": "제3회 컴투스 글로벌 게임개발 공모전 「컴:온」",
+  "host": "컴투스·컴투스홀딩스·게임문화재단",
+  "what": "대상 1팀 2,000만 원, 최우수상 1팀 800만 원, 부문별 우수상 2팀씩 각 300만 원",
+  "prize_value": 20000000,
+  "minutes": 3000,
+  "conditions": [
+   "만 14세 이상",
+   "개인 또는 10인 이내 팀",
+   "온라인 접수",
+   "미출시 작품만"
+  ],
+  "end_at": "2027-02-25",
+  "summary": [
+   "일반 게임과 AI 게임 두 부문에서 모바일·PC·웹용 창작 게임을 받습니다.",
+   "신청서, 기획서, 5분 이내 플레이 영상을 공모전 누리집에 올립니다.",
+   "1차 심사와 인기투표를 거쳐 빌드 테스트와 발표로 순위를 가립니다."
+  ],
+  "url": "https://on.com2us.com/press/%ec%a0%9c3%ed%9a%8c-%ec%bb%b4%ed%88%ac%ec%8a%a4-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ea%b2%8c%ec%9e%84%ea%b0%9c%eb%b0%9c-%ea%b3%b5%eb%aa%a8%ec%a0%84-%ec%bb%b4%ec%98%a8-%ec%9e%91%ed%92%88/"
+ },
+ {
+  "id": "ct-kamco-debt-relief-name",
+  "axis": "contest",
+  "title": "코로나 피해 소상공인 특별채무조정 프로그램 이름 공모",
+  "host": "한국자산관리공사(캠코)",
+  "what": "최우수상 1명 200만 원, 우수상 3명 각 20만 원, 응모자 추첨 100명 커피 쿠폰",
+  "prize_value": 2000000,
+  "minutes": 10,
+  "conditions": [
+   "국민 누구나",
+   "공고문 QR코드로 온라인 응모"
+  ],
+  "end_at": "2026-12-29",
+  "summary": [
+   "연체 빚을 줄여 주는 소상공인 지원 정책에 붙일 쉬운 이름을 제안합니다.",
+   "캠코 누리집이나 공식 SNS 공고문의 QR코드로 냅니다.",
+   "심사는 2027년 1월에 하고, 상을 못 받아도 쿠폰 추첨 대상입니다."
+  ],
+  "url": "https://www.kamco.or.kr/portal/bbs/view.do?ptIdx=282&mId=0701030000&bIdx=29554"
+ },
+ {
+  "id": "ct-bucheon-sosa-library-name",
+  "axis": "contest",
+  "title": "부천시 (가칭)소사도서관 이름 공모",
+  "host": "부천시립도서관",
+  "what": "최종 후보 제안자 4명 소정의 기념품",
+  "minutes": 10,
+  "conditions": [
+   "국민 누구나",
+   "1인 1건",
+   "네이버 폼 온라인 접수"
+  ],
+  "end_at": "2026-12-30",
+  "announce_at": "2027-01-22",
+  "summary": [
+   "2027년 문을 여는 수영장 딸린 도서관의 이름과 그 뜻을 적어 냅니다.",
+   "「도서관」 앞에 붙일 말은 4자 이내, 의미 설명은 200자 이내입니다.",
+   "같은 이름이 여럿이면 먼저 낸 한 건만 인정됩니다."
+  ],
+  "url": "https://www.bcl.go.kr/site/program/board/basicboard/view?menuid=019005001001001&pagesize=15&boardtypeid=26&boardid=96984"
+ },
+ {
+  "id": "ct-caforum-citizens-assembly-2027",
+  "axis": "contest",
+  "title": "시민의회 활성화 프로젝트 공모전",
+  "host": "시민의회전국포럼",
+  "what": "1위 100만 원, 2위 50만 원, 3위 30만 원, 4위 20만 원, 5위 10만 원",
+  "prize_value": 1000000,
+  "minutes": 180,
+  "conditions": [
+   "누구나",
+   "이메일 접수",
+   "예선 온라인 발표",
+   "결선 5명 서울 종로 현장 토론(교통비 지급)",
+   "접수 시작 2027-01-01"
+  ],
+  "end_at": "2027-01-31",
+  "summary": [
+   "추첨으로 뽑힌 시민이 토론하는 「시민의회」를 넓힐 아이디어를 제안합니다.",
+   "누리집에서 제안서 양식을 내려받아 이메일로 냅니다.",
+   "서류 통과자 20명은 2월 12일 온라인 예선, 상위 5명은 2월 18일 결선에 나갑니다."
+  ],
+  "url": "https://caforum.kr/posts/o7tr4Lk"
+ },
+ {
+  "id": "ct-mnj-boost100-2027",
+  "axis": "contest",
+  "title": "청년 예술가 도전 프로젝트 BOOST 100",
+  "host": "MnJ문화복지재단",
+  "what": "최대 10건 선정, 개인·팀당 도전 지원금 100만 원",
+  "prize_value": 1000000,
+  "minutes": 90,
+  "conditions": [
+   "1987년 이후 출생",
+   "전공·경력 무관",
+   "개인·팀 가능",
+   "구글 폼 접수",
+   "선정 시 결과 자료 제출"
+  ],
+  "end_at": "2027-02-01",
+  "announce_at": "2027-03-05",
+  "summary": [
+   "해 보고 싶은 예술 도전 계획을 구글 폼으로 신청합니다.",
+   "뽑히면 3월에 지원금을 받고 8월까지 실행한 뒤 9월에 결과 자료를 냅니다.",
+   "제세공과금은 재단이 따로 부담합니다."
+  ],
+  "url": "https://mnjfoundation.org/012/?bmode=view&idx=176887021"
+ },
+ {
+  "id": "ct-zeus-aidea-awards",
+  "axis": "contest",
+  "title": "아르콘의 AI디어 어워즈 (게임 「제우스」 AI 창작물)",
+  "host": "컴투스",
+  "what": "대상 300만 원, 최우수상 200만 원, 우수상 각 100만 원, 특별상 총 200만 원",
+  "prize_value": 3000000,
+  "minutes": 60,
+  "conditions": [
+   "만 19세 이상",
+   "AI 허용",
+   "팬아트 게시판 등록"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-01-07",
+  "summary": [
+   "게임 속 자동 진행 기능을 소재로 이미지·4컷 만화·짧은 영상을 AI로 만듭니다.",
+   "공식 누리집 팬아트 게시판에 [응모]를 붙인 제목으로 올리면 참여됩니다.",
+   "SNS 공유는 선택입니다."
+  ],
+  "url": "https://zeus.com2us.com/events/aidea-awards"
+ },
+ {
+  "id": "ct-sisihan-picturebook-2701",
+  "axis": "contest",
+  "title": "2027년 1월 시시한창작그림책 공모전",
+  "host": "시시한출판사",
+  "what": "그림책 출간 + 50부 선인세 (이후 정가 10% 인세)",
+  "minutes": 900,
+  "conditions": [
+   "누구나",
+   "이메일 접수",
+   "AI 작품 불가"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-01-01",
+  "summary": [
+   "완성 더미북(펼침 16장 이상) 또는 스케치 단계 아이디어로 낼 수 있습니다.",
+   "이메일 제목에 공모전 이름과 책 제목을 적어 보냅니다.",
+   "매달 열리며 선정작이 없는 달도 있습니다."
+  ],
+  "url": "https://www.sisihan.com/2027%eb%85%84-1%ec%9b%94-%ec%8b%9c%ec%8b%9c%ed%95%9c%ec%b0%bd%ec%9e%91%ea%b7%b8%eb%a6%bc%ec%b1%85-%ea%b3%b5%eb%aa%a8%ec%a0%84%ec%9d%84-%ea%b0%9c%ec%b5%9c%ed%95%a9%eb%8b%88%eb%8b%a4/"
+ },
+ {
+  "id": "ct-changbi-good-childrens-book-2027",
+  "axis": "contest",
+  "title": "창비 「좋은 어린이책」 창작동화 원고 공모 2027",
+  "host": "창비",
+  "what": "고학년·저학년 부문별 대상 고료 2,000만 원(선인세) + 단행본 출간",
+  "prize_value": 20000000,
+  "minutes": 1800,
+  "conditions": [
+   "기성·신인 제한 없음",
+   "온라인 접수",
+   "AI 작성 원고 불가",
+   "접수 시작 2027-04-01"
+  ],
+  "end_at": "2027-06-30",
+  "announce_at": "2027-08-13",
+  "summary": [
+   "초등 고학년용 또는 저학년·유년용 미발표 동화를 받으며 단편집도 됩니다.",
+   "창비 원고 공모 사이트에서 냅니다. 접수창은 4월 1일에 열립니다.",
+   "마감 당일은 오후 2시 59분 59초까지이고 원고에 이름을 적으면 안 됩니다."
+  ],
+  "url": "https://www.changbi.com/contest?type=2#good-childrens-book"
+ },
+ {
+  "id": "ct-global-kadokawa-world-manga-2nd",
+  "axis": "contest",
+  "title": "일본 데뷔를 노리는 세계 만화 공모전 (KADOKAWA WORLD MANGA CONTEST 2nd)",
+  "host": "KADOKAWA",
+  "what": "금상 1만 달러(약 1,400만 원), 은상 5,000달러, 동상 3,000달러, 가작 300달러 + 일본 시상식 초대·편집부 연재 지원",
+  "prize_value": 14000000,
+  "minutes": 6000,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "국적·나이·경력 무관",
+   "참가비 없음",
+   "미성년자 보호자 동의",
+   "AI 사용 금지",
+   "팀 참가 가능"
+  ],
+  "end_at": "2027-02-28",
+  "summary": [
+   "16~60쪽짜리 페이지 만화를 온라인으로 낸다. 세로 스크롤 웹툰은 받지 않는다.",
+   "대사 있는 부문은 영어·일본어·중국어·스페인어·프랑스어만 되고, 대사 없는 부문도 따로 있다.",
+   "마감은 참가자가 사는 곳 시각으로 2월 28일 밤 11시 59분, 발표는 5월 중."
+  ],
+  "url": "https://kadokawaworldmanga.com/contest/"
+ },
+ {
+  "id": "ct-global-golden-haiku-2027",
+  "axis": "contest",
+  "title": "짧은 시 두 편으로 참가하는 하이쿠 공모전, 주제 「작은 경이」 (Golden Haiku Poetry Competition 2027)",
+  "host": "Golden Triangle BID (미국 워싱턴 DC)",
+  "what": "성인 1등 500달러(약 70만 원), 2등 200달러, 3등 100달러, 고등학생 150달러, 초·중학생 75달러",
+  "prize_value": 700000,
+  "minutes": 40,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "나이 무관",
+   "1인 1회(최대 2편)",
+   "AI 사용 금지"
+  ],
+  "end_at": "2027-01-11",
+  "summary": [
+   "직접 쓴 현대 하이쿠를 최대 두 편까지 온라인 양식으로 낸다. 5-7-5 음절은 지키지 않아도 된다.",
+   "뽑힌 시는 봄 동안 워싱턴 DC 거리 표지판에 걸린다.",
+   "마감은 한국 시각 1월 11일 오후 1시 59분, 발표는 3월 중순."
+  ],
+  "url": "https://goldentriangledc.com/initiative/golden-haiku/"
+ },
+ {
+  "id": "ct-global-science-without-borders-2027",
+  "axis": "contest",
+  "title": "11~19세 학생 바다 그림 공모전, 주제 「조심히 항해하기」 (Science Without Borders Challenge 2027)",
+  "host": "Khaled bin Sultan Living Oceans Foundation",
+  "what": "1등 장학금 500달러(약 70만 원), 2등 350달러, 3등 200달러(11~14세·15~19세 따로 시상), 인기상 50달러",
+  "prize_value": 700000,
+  "minutes": 600,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "만 11~19세 초·중·고 재학생",
+   "참가비 없음",
+   "교사 확인 필요",
+   "AI 사용 금지",
+   "13세 미만 보호자 동의"
+  ],
+  "end_at": "2027-03-02",
+  "summary": [
+   "안전한 항해가 사람과 바다 생물을 함께 지키는 모습을 손으로 그려 사진으로 올린다.",
+   "그리는 과정이 보이는 본인 사진 2장도 함께 내야 한다.",
+   "준결선에 오르면 원화를 우편으로 보낸다. 마감은 한국 시각 3월 2일 오후 1시 59분."
+  ],
+  "url": "https://www.livingoceansfoundation.org/science-without-borders-challenge/contest-rules/"
+ },
+ {
+  "id": "ct-global-desall-desk-accessories",
+  "axis": "contest",
+  "title": "새로운 책상 소품 디자인 공모 (Desk Accessories Design Contest)",
+  "host": "Desall (의뢰사 비공개)",
+  "what": "1등 5,000유로",
+  "minutes": 900,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "만 18세 이상",
+   "국적 무관",
+   "참가비 없음",
+   "Desall 가입 필요",
+   "AI는 보조로만 허용(사용 내용 공개)"
+  ],
+  "end_at": "2027-06-24",
+  "summary": [
+   "책상에서 쓰는 소품 하나 또는 서로 어울리는 소품 묶음을 디자인해 이미지 최대 5장과 영어 설명으로 낸다.",
+   "실제로 공장에서 만들 수 있는 구조여야 하고 여러 작품을 내도 된다.",
+   "마감은 한국 시각 6월 24일 밤 10시 59분, 발표는 9월 말쯤."
+  ],
+  "url": "https://www.desall.com/Contest/Desk-Accessories-Design-Contest/Brief"
+ },
+ {
+  "id": "ct-global-apila-first-printing-2027",
+  "axis": "contest",
+  "title": "첫 그림책을 내고 싶은 일러스트레이터 공모전 (Apila's First Printing Award 2027)",
+  "host": "Apila Ediciones (스페인 출판사)",
+  "what": "그림책 출판 계약 + 4,000유로(초판 인세), 해외 배급",
+  "minutes": 6000,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "만 18세 이상",
+   "국적 무관",
+   "출판사에서 낸 그림책이 없는 사람만",
+   "스페인어도 가능",
+   "AI 그림 금지"
+  ],
+  "end_at": "2027-02-15",
+  "summary": [
+   "40쪽 이하 어린이 그림책 기획을 PDF 하나로 올린다. 완성한 펼침면 5개 이상에 나머지는 스케치여도 된다.",
+   "당선되면 책의 권리를 12년 동안 출판사에 맡기는 계약을 맺는다.",
+   "마감은 한국 시각 2월 15일 오전 7시 59분, 발표는 3월."
+  ],
+  "url": "https://www.apilaediciones.com/premio-apila-primera-impresion/"
+ },
+ {
+  "id": "ct-global-global-canvas-2027",
+  "axis": "contest",
+  "title": "4~16세 어린이 야생동물 그림 대회, 주제 「생태계 기술자」 (Global Canvas 2027)",
+  "host": "David Shepherd Wildlife Foundation (영국)",
+  "what": "나이대별 1~3등 미술용품 상품권 + 상장(배송이 어려운 나라는 대체 상품)",
+  "minutes": 180,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "만 4~16세",
+   "참가비 없음",
+   "보호자가 신청",
+   "단체 참가 가능",
+   "AI 사용 금지"
+  ],
+  "end_at": "2027-02-17",
+  "summary": [
+   "자연환경을 바꾸고 지키는 동물을 주제로 그림을 그려 작품 사진만 온라인으로 낸다.",
+   "4~7세, 8~11세, 12~16세로 나누고 개인과 단체를 따로 심사한다.",
+   "마감은 한국 시각 2월 17일 오전 8시 59분, 발표는 5월 초."
+  ],
+  "url": "https://davidshepherd.org/wildlife-art/competitions/global-canvas/terms-and-conditions/"
  }
 ]
