@@ -498,29 +498,6 @@
   "url": "https://writersofthefuture.com/contest-rules-illustrator/"
  },
  {
-  "id": "ev-sns-kca-choking-1225",
-  "axis": "event",
-  "title": "KCA 글로벌 어린이 삼킴사고 예방 캠페인 이벤트",
-  "host": "한국소비자원",
-  "what": "투썸플레이스 모바일 커피 상품권 4,700원권 (200명 추첨)",
-  "prize_value": 4700,
-  "minutes": 10,
-  "conditions": [
-   "공유 필요",
-   "태그 필요",
-   "이름·휴대폰 입력",
-   "만 19세 이상"
-  ],
-  "end_at": "2026-12-25",
-  "announce_at": "2026-12-26",
-  "summary": [
-   "캠페인 포스터를 SNS에 해시태그 #CONSCIOUS_CHOKING #어린이삼킴사고예방 과 함께 전체 공개로 게시",
-   "어린이 삼킴사고 설문(네이버폼) 후 게시물 캡처·URL 제출, 게시물은 12/25까지 유지",
-   "12/26 이후 4주 이내 개별 문자 통보, 본인 명의 휴대폰만 가능"
-  ],
-  "url": "https://www.kca.go.kr/home/sub.do?menukey=4003&mode=view&no=1004582867"
- },
- {
   "id": "ct-global-sony-wpa-series-2027",
   "axis": "contest",
   "title": "소니 월드 포토그래피 어워드 2027 시리즈 부문 (Sony World Photography Awards 2027 – Series competition)",
@@ -542,24 +519,6 @@
    "마감 2027-01-12 16:00 GMT (한국시간 2027-01-13 01:00)"
   ],
   "url": "https://www.worldphoto.org/pro"
- },
- {
-  "id": "ev-sns-ig-artcampaign-eco-quiz",
-  "axis": "event",
-  "title": "소니코리아 ECO MAGAZINE 환경퀴즈 이벤트",
-  "host": "ART Campaign (소니코리아 에코매거진)",
-  "what": "네이버페이 1만원권 (10명)",
-  "prize_value": 10000,
-  "minutes": 3,
-  "conditions": [
-   "인스타 로그인 필요"
-  ],
-  "end_at": "2026-12-25",
-  "summary": [
-   "프로필 링크 접속 후 에코매거진 11·12월호 읽기",
-   "퀴즈 정답 작성 후 응모"
-  ],
-  "url": "https://www.instagram.com/p/DgE-V9LiVyb/"
  },
  {
   "id": "ev-sns-myartmuseum-blog-0115",
@@ -1164,27 +1123,6 @@
   "url": "https://www.youtube.com/watch?v=ffyx99fmzTI"
  },
  {
-  "id": "ev-yt-kobc-news-nov",
-  "axis": "event",
-  "title": "해양진흥공사 KOBC 뉴스 바다 한 줄 댓글 이벤트",
-  "host": "한국해양진흥공사",
-  "what": "투썸플레이스 아메리카노(10명)",
-  "minutes": 3,
-  "conditions": [
-   "본인인증 X",
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-12-25",
-  "announce_at": "2026-12-29",
-  "summary": [
-   "바다를 떠올리는 한 줄 문장이나 이행시를 댓글로 작성",
-   "구독과 좋아요를 확인하며 10명 추첨, 발표는 유튜브 커뮤니티"
-  ],
-  "url": "https://www.youtube.com/watch?v=3TQ6kW8SxBk"
- },
- {
   "id": "ev-yt-kyobo-money10-book",
   "axis": "event",
   "title": "교보증권 머니텐 도서 증정 응원 댓글 이벤트",
@@ -1300,26 +1238,6 @@
    "결과는 2027년 2월 초 국민추천제 누리집에 공지"
   ],
   "url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1932&category=&pageIdx=1"
- },
- {
-  "id": "ev-seoul-love-yearend-1225",
-  "axis": "event",
-  "title": "서울사랑 송년 이벤트 '서울을 선물하세요'",
-  "host": "서울특별시 홍보담당관(서울사랑)",
-  "what": "모바일 커피 쿠폰(이벤트 3종 합계 300명 추첨) + 2027 서울사랑 달력(250명 추첨)",
-  "minutes": 5,
-  "conditions": [
-   "본인인증 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-25",
-  "announce_at": "2026-12-29",
-  "summary": [
-   "추천 명소 3곳 고르기, 포토카드 꾸미기, 모의고사 인증샷 올리기 3종 중 골라 참여(각 1인 1회)",
-   "처음 응모할 때 한 번 본인인증 필요",
-   "1개 이상 참여하고 주소를 등록하면 달력 추첨 대상"
-  ],
-  "url": "https://love.seoul.go.kr/event/evt26yearEnd.do"
  },
  {
   "id": "ev-modu-koat-awareness-survey-1228",
@@ -1462,86 +1380,6 @@
    "선호도 투표와 심사위원회를 거쳐 2027년 2월 중 결과를 알린다."
   ],
   "url": "https://www.namhae.go.kr/modules/saeol/gosi.do?amode=_view&not_ancmt_mgt_no=37479&pageCd=SM010110000&siteGubun=socialm&scd=01"
- },
- {
-  "id": "ev-npswebzine-206-winter-pick",
-  "axis": "event",
-  "title": "국민연금 웹진 206호 '행운의 겨울 아이템 뽑기'",
-  "host": "국민연금공단 (웹진 내 곁에 국민연금)",
-  "what": "5천 원 상당 커피 기프티콘(즉석 당첨 확인)",
-  "prize_value": 5000,
-  "minutes": 2,
-  "conditions": [
-   "구독 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-25",
-  "summary": [
-   "웹진 구독 신청 후 실타래 하나를 눌러 그 자리에서 당첨 여부 확인",
-   "당첨되면 이름·휴대폰·이메일을 적어 제출, 경품은 12월 31일 발송",
-   "같은 호 이벤트 4종 사이 중복 당첨은 안 됨"
-  ],
-  "url": "https://www.npswebzine.kr/html/vol206/event-01.php"
- },
- {
-  "id": "ev-npswebzine-206-chosung-quiz",
-  "axis": "event",
-  "title": "국민연금 웹진 206호 초성 퀴즈",
-  "host": "국민연금공단 (웹진 내 곁에 국민연금)",
-  "what": "커피 기프티콘 15명 추첨",
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-25",
-  "announce_at": "2026-12-31",
-  "summary": [
-   "2026년 하반기호를 읽고 초성으로 제시된 서비스 이름을 맞혀 응모",
-   "정답자 가운데 15명 추첨, 발표는 12월 31일 오후 5시",
-   "같은 호 이벤트 4종 사이 중복 당첨은 안 됨"
-  ],
-  "url": "https://www.npswebzine.kr/html/vol206/event-02.php"
- },
- {
-  "id": "ev-npswebzine-206-ox-quiz",
-  "axis": "event",
-  "title": "국민연금 웹진 206호 OX 퀴즈",
-  "host": "국민연금공단 (웹진 내 곁에 국민연금)",
-  "what": "편의점 기프티콘 15명 추첨",
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-25",
-  "announce_at": "2026-12-31",
-  "summary": [
-   "하반기호 내용에서 나온 OX 3문항을 풀어 응모",
-   "세 문제를 다 맞힌 사람 중 15명 추첨, 발표는 12월 31일 오후 5시",
-   "같은 호 이벤트 4종 사이 중복 당첨은 안 됨"
-  ],
-  "url": "https://www.npswebzine.kr/html/vol206/event-03.php"
- },
- {
-  "id": "ev-npswebzine-206-reader-voice",
-  "axis": "event",
-  "title": "국민연금 웹진 206호 '독자 목소리' 의견 남기기",
-  "host": "국민연금공단 (웹진 내 곁에 국민연금)",
-  "what": "베이커리 기프티콘 10명 추첨",
-  "minutes": 3,
-  "conditions": [
-   "구독 필요",
-   "이름·휴대폰 입력"
-  ],
-  "end_at": "2026-12-25",
-  "announce_at": "2026-12-31",
-  "summary": [
-   "하반기호 감상이나 국민연금 제도에 바라는 점을 적어 내면 응모 완료",
-   "10명 추첨, 발표는 12월 31일 오후 5시",
-   "같은 호 이벤트 4종 사이 중복 당첨은 안 됨"
-  ],
-  "url": "https://www.npswebzine.kr/html/vol206/event-04.php"
  },
  {
   "id": "ev-seoul-mvoting-open-quiz-0105",
@@ -1711,27 +1549,6 @@
   "url": "https://www.youtube.com/watch?v=F2dgiFljmR8"
  },
  {
-  "id": "ev-yt-worldvision-rooftop-docu",
-  "axis": "event",
-  "title": "월드비전 '옥상으로 따라와' 다큐 제작 비하인드 시청 소감 댓글 이벤트",
-  "host": "월드비전",
-  "what": "밀리의 서재 1개월 구독권 10명",
-  "minutes": 5,
-  "conditions": [
-   "구독 필요",
-   "좋아요 필요",
-   "댓글 필요"
-  ],
-  "end_at": "2026-12-25",
-  "announce_at": "2026-12-28",
-  "summary": [
-   "월드비전 유튜브 채널을 구독하고 영상을 본 뒤, 인상 깊은 구간과 소감을 댓글로 남긴다.",
-   "당첨자는 채널 커뮤니티에 공지된다.",
-   "구독 여부가 확인되지 않거나 댓글을 지우면 당첨이 취소된다."
-  ],
-  "url": "https://www.youtube.com/watch?v=l-4E4A_fUXA"
- },
- {
   "id": "ct-global-dev-sentry-agent-tracing",
   "axis": "contest",
   "title": "AI 에이전트 추적·디버깅 글쓰기 챌린지 (Sentry Agent Tracing Challenge)",
@@ -1873,41 +1690,6 @@
    "당첨자는 개별 연락한다"
   ],
   "url": "https://www.hangeul.go.kr/webzine/202612/sub3_2.html"
- },
- {
-  "id": "ev-seoul-love-quiz-2612",
-  "axis": "event",
-  "title": "서울사랑 '알아두면 도움이 되는 12월의 서울퀴즈'",
-  "host": "서울특별시 서울사랑",
-  "what": "2027년 서울사랑 달력 5명",
-  "minutes": 5,
-  "conditions": [
-   "본인인증 필요"
-  ],
-  "end_at": "2026-12-25",
-  "summary": [
-   "서울사랑 12월호 기사를 읽고 누리집 이벤트 메뉴에서 퀴즈 정답을 적어 낸다",
-   "참여하려면 휴대폰 본인인증을 거쳐야 한다",
-   "결과는 1월 중 나오고 당첨자는 개별 연락한다"
-  ],
-  "url": "https://love.seoul.go.kr/event/20173"
- },
- {
-  "id": "ev-seoul-love-reader-review-2612",
-  "axis": "event",
-  "title": "서울사랑 12월호 독자 후기 이벤트",
-  "host": "서울특별시 서울사랑",
-  "what": "2027년 서울사랑 달력 5명",
-  "minutes": 5,
-  "conditions": [
-   "본인인증 필요"
-  ],
-  "end_at": "2026-12-25",
-  "summary": [
-   "서울사랑 12월호를 읽고 누리집 이벤트 메뉴의 독자 후기란에 의견을 남긴다",
-   "참여하려면 휴대폰 본인인증을 거쳐야 한다"
-  ],
-  "url": "https://love.seoul.go.kr/event/20172"
  },
  {
   "id": "ct-hdmh-miraen-youth-novel-2027",
@@ -2199,26 +1981,6 @@
   "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380780"
  },
  {
-  "id": "ev-hira-newyear-fortune-1225",
-  "axis": "event",
-  "title": "건강보험심사평가원 2027년 새해 운세 댓글 이벤트",
-  "host": "건강보험심사평가원",
-  "what": "메가MGC커피 핫 아메리카노 쿠폰(50명)",
-  "minutes": 3,
-  "conditions": [
-   "팔로우 필요",
-   "댓글 필요",
-   "참여 폼 제출"
-  ],
-  "end_at": "2026-12-25",
-  "announce_at": "2026-12-30",
-  "summary": [
-   "심평원 캐릭터 셋 중 하나를 골라 선을 따라가 나온 운세를 댓글로 쓰기",
-   "인스타그램 팔로우와 응모 폼 작성도 해야 함"
-  ],
-  "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380779"
- },
- {
   "id": "ev-yt-baemin-delivery-meet-ep1",
   "axis": "event",
   "title": "배민외식업광장 '배달로 만난 사이' EP.1 시청 소감 댓글 이벤트",
@@ -2236,27 +1998,6 @@
    "함께 열리는 설문은 배민 입점 사장님 전용이라 일반 참여자는 댓글 쪽만 해당합니다."
   ],
   "url": "https://www.youtube.com/watch?v=4Ui1yL4e2GE",
-  "prize_value": 10000
- },
- {
-  "id": "ev-yt-baemin-jjokjipge-ep6",
-  "axis": "event",
-  "title": "배민쪽집게 Ep.6 '주문 취소 막는 법' 시청 소감 댓글 이벤트",
-  "host": "배민외식업광장(우아한형제들)",
-  "what": "커피 상품권 1만원권 10명",
-  "minutes": 8,
-  "conditions": [
-   "구독 필요",
-   "댓글 필요",
-   "좋아요 필요"
-  ],
-  "end_at": "2026-12-25",
-  "summary": [
-   "주문 취소를 줄이는 가게 운영 영상을 보고 소감을 남기면 10명을 뽑습니다.",
-   "결과는 내 댓글에 달리는 답글로 확인합니다.",
-   "별도로 걸린 설문은 배민 입점 업주만 참여할 수 있습니다."
-  ],
-  "url": "https://www.youtube.com/watch?v=juWgYEt90z8",
   "prize_value": 10000
  },
  {
@@ -4046,5 +3787,754 @@
    "마감은 한국 시각 2월 17일 오전 8시 59분, 발표는 5월 초."
   ],
   "url": "https://davidshepherd.org/wildlife-art/competitions/global-canvas/terms-and-conditions/"
+ },
+ {
+  "id": "ev-epeople-kalis-achievement-0107",
+  "axis": "event",
+  "title": "국토안전관리원 2026년 국정과제 성과 체감도 설문",
+  "host": "국토안전관리원",
+  "what": "1만원 상당 기프티콘(20명 추첨)",
+  "prize_value": 10000,
+  "minutes": 5,
+  "conditions": [
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2027-01-07",
+  "summary": [
+   "국민생각함에서 12문항 설문에 답하면 추첨 대상이 돼요.",
+   "응답자가 300명에 못 미치면 기간이 늘어날 수 있다고 안내돼 있어요."
+  ],
+  "url": "https://www.epeople.go.kr/api/thk/qstnr/selectQstnrThinkBoxDetail.npaid?ideaRegNo=1AE-2612-0000979"
+ },
+ {
+  "id": "ev-airkorea-survey-2026-1229",
+  "axis": "event",
+  "title": "에어코리아 2026년 고객만족도 조사",
+  "host": "한국환경공단 에어코리아",
+  "what": "GS 모바일 상품권 5천원(200명 추첨)",
+  "prize_value": 5000,
+  "minutes": 3,
+  "conditions": [
+   "이름·휴대폰 입력"
+  ],
+  "end_at": "2026-12-29",
+  "summary": [
+   "대기질 정보 누리집을 써 본 느낌을 고르는 짧은 설문이에요.",
+   "경품을 받으려면 개인정보 수집에 동의해야 하고, 한 사람당 한 번만 참여할 수 있어요."
+  ],
+  "url": "https://airkorea.or.kr/web/eventPopup"
+ },
+ {
+  "id": "ev-daegu-homepage-survey-1229",
+  "axis": "event",
+  "title": "2026 대구광역시 홈페이지 만족도 조사",
+  "host": "대구광역시",
+  "what": "아이스크림 케이크 모바일 상품권(10명), 커피 모바일 상품권(90명) 추첨",
+  "minutes": 3,
+  "conditions": [],
+  "end_at": "2026-12-29",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "대구시 누리집 이용 만족도를 묻는 설문에 답하면 100명을 뽑아 선물을 줘요.",
+   "29일 밤 11시에 마감되고, 당첨자는 누리집 공지와 문자로 알려줘요."
+  ],
+  "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=836618"
+ },
+ {
+  "id": "ev-kofice-hallyu-survey-1231",
+  "axis": "event",
+  "title": "해외한류실태조사 보고서 만족도 조사",
+  "host": "한국국제문화교류진흥원(KOFICE)",
+  "what": "커피 기프티콘 5천원권(100명)",
+  "prize_value": 5000,
+  "minutes": 5,
+  "conditions": [
+   "보고서 이용자 대상"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "한류 조사 보고서를 읽어 본 사람이 의견을 남기는 온라인 설문이에요.",
+   "AI 같은 자동화 도구로 답하면 무효 처리될 수 있어요."
+  ],
+  "url": "https://www.kofice.or.kr/www/bbs/view.do?bbsSn=55697&scBbsMngSn=1&mnucd=102"
+ },
+ {
+  "id": "ev-mpva-warhero-poster-2612",
+  "axis": "event",
+  "title": "12월 6·25전쟁영웅 포스터 인증 이벤트",
+  "host": "국가보훈부",
+  "what": "경량 우양산, 수건 세트 등(10명 이내 추첨)",
+  "minutes": 10,
+  "conditions": [
+   "사진 제출 필요"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "이달의 전쟁영웅 포스터와 찍은 사진이나, 홍보물을 내 SNS에 올린 화면을 제출해요.",
+   "보훈부 누리집 첫 화면의 이벤트 참여 배너에서 응모하고, 당첨되면 개별로 연락이 와요."
+  ],
+  "url": "https://www.mpva.go.kr/mpva/index.do"
+ },
+ {
+  "id": "ct-daesung-ai-ad-2027",
+  "axis": "contest",
+  "title": "제1회 대성 AI 영상 광고 공모전",
+  "host": "대성쎌틱에너시스·대성히트에너시스",
+  "what": "종합대상 1,000만원, 최우수상 300만원(2편), 우수상 100만원(2편), 장려상 50만원(4편)",
+  "prize_value": 10000000,
+  "minutes": 240,
+  "conditions": [
+   "만 14세 이상",
+   "개인·팀 가능",
+   "AI 허용",
+   "SNS 전체 공개 업로드 필요",
+   "구글폼 접수"
+  ],
+  "end_at": "2027-01-17",
+  "announce_at": "2027-02-05",
+  "summary": [
+   "콘덴싱 보일러나 공기열 히트펌프를 알리는 광고를 AI로 만든다.",
+   "가로 광고는 30초 이상, 세로 숏폼은 10초~1분이고 AI 제작 비중이 80%를 넘어야 한다.",
+   "수상작 저작권은 회사로 넘어간다."
+  ],
+  "url": "https://aimk.ai/contest/4"
+ },
+ {
+  "id": "ct-artpiez-arttoy-2027",
+  "axis": "contest",
+  "title": "제1회 아트파이즈 아트토이 공모전",
+  "host": "아트파이즈(숨코리아)",
+  "what": "대상 1,000만원, 최우수상 300만원, 우수상 100만원(3명)",
+  "prize_value": 10000000,
+  "minutes": 300,
+  "conditions": [
+   "참가비 없음",
+   "해외 참가 가능",
+   "개인·팀 가능",
+   "AI 생성작 불가",
+   "구글폼 접수",
+   "1차 통과 시 실물 제출"
+  ],
+  "end_at": "2027-01-05",
+  "announce_at": "2027-03-02",
+  "summary": [
+   "'나를 이루는 한 조각'을 주제로 한 입체 작품을 받는다. 크기와 재료는 자유다.",
+   "1차는 콘셉트보드 PDF만 내고, 통과하면 2월 말 실물로 심사받는다.",
+   "우수상 이상 실물은 주최 측 소유가 된다."
+  ],
+  "url": "https://artpiez.com/bbs/board.php?bo_table=journal&wr_id=9"
+ },
+ {
+  "id": "ct-sakyejul-literature-25",
+  "axis": "contest",
+  "title": "제25회 사계절문학상 (청소년 장편소설)",
+  "host": "사계절출판사",
+  "what": "대상 1편 2,000만원(선인세)과 단행본 출간",
+  "prize_value": 20000000,
+  "minutes": 600,
+  "conditions": [
+   "신인·기성 모두 가능",
+   "미발표작만",
+   "AI 제작 작품 불가",
+   "온라인 접수만"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "청소년이 읽을 장편소설이나 소설집을 원고지 500매 안팎으로 낸다.",
+   "출판사 누리집 공모 메뉴에서만 받고, 결과는 2027년 2월 말에 나온다."
+  ],
+  "url": "https://www.sakyejul.net/bbs/m/mcb_data_view.php?type=mcb&ep=ep993587793575e55ff04653&gp=all&item=md7521927669a7ea24b6b98"
+ },
+ {
+  "id": "ct-positive-life-essay-22",
+  "axis": "contest",
+  "title": "좋은생각 제22회 생활문예대상",
+  "host": "좋은생각사람들",
+  "what": "대상 300만원, 금상 200만원(2명), 은상 100만원(3명), 동상 50만원(5명), 장려상 10만원(50명), 입선 정기구독권(100명)",
+  "prize_value": 3000000,
+  "minutes": 60,
+  "conditions": [
+   "나이 제한 없음",
+   "이름·주소·연락처 기재",
+   "미발표작만"
+  ],
+  "end_at": "2027-02-15",
+  "summary": [
+   "직접 겪은 일상 이야기를 A4 한 장 정도의 수필로 써서 보낸다.",
+   "여러 편을 내도 된다. 주최 측은 마감을 2월 중순으로만 안내하니 날짜를 확인하고 일찍 내는 게 안전하다.",
+   "응모한 사람 모두에게 잡지 한 권을 보내 준다."
+  ],
+  "url": "https://www.positive.co.kr/about/lifestory"
+ },
+ {
+  "id": "ct-yeongwol-ci-logo-2027",
+  "axis": "contest",
+  "title": "영월문화관광재단 CI 로고 디자인 공모전",
+  "host": "(재)영월문화관광재단",
+  "what": "대상 1명 300만원",
+  "prize_value": 3000000,
+  "minutes": 240,
+  "conditions": [
+   "국내 거주자 누구나",
+   "1인 1작품",
+   "라우드소싱에서 접수",
+   "수상 시 AI(일러스트레이터) 원본 파일 제출"
+  ],
+  "end_at": "2027-01-12",
+  "announce_at": "2027-02-01",
+  "summary": [
+   "재단의 성격과 영월의 역사·문화를 담은 로고를 디자인한다.",
+   "수상작은 한 점뿐이며 마땅한 작품이 없으면 뽑지 않을 수 있다.",
+   "수상하면 저작재산권을 재단에 넘기는 계약을 맺는다."
+  ],
+  "url": "https://www.ywcf.or.kr/cultural-events/248"
+ },
+ {
+  "id": "ct-scene-short-drama-2026",
+  "axis": "contest",
+  "title": "2026 SCENE 숏드라마 공모전",
+  "host": "SCENE(씬)",
+  "what": "대상 300만원, 최우수상 50만원, 우수상 30만원, 심사 통과작 창작지원금 5만원",
+  "prize_value": 3000000,
+  "minutes": 600,
+  "conditions": [
+   "참가비 없음",
+   "회원가입 필요",
+   "AI 허용",
+   "기존 공개작 가능"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-01-15",
+  "summary": [
+   "AI나 실사로 만든 숏드라마를 5화 이상 올리고 공모전에 따로 신청한다.",
+   "한 화는 본편 기준 1분 20초를 넘겨야 한다.",
+   "저작권은 만든 사람에게 남는다."
+  ],
+  "url": "https://scenedramas.com/competition"
+ },
+ {
+  "id": "ct-scene-bl-romance-2027",
+  "axis": "contest",
+  "title": "SCENE BL·로맨스판타지 숏드라마 공모전",
+  "host": "SCENE(씬)",
+  "what": "대상 50만원, 최우수상 30만원, 우수상 10만원",
+  "prize_value": 500000,
+  "minutes": 600,
+  "conditions": [
+   "참가비 없음",
+   "회원가입 필요",
+   "AI 허용",
+   "성인용 작품 불가"
+  ],
+  "end_at": "2027-01-31",
+  "summary": [
+   "BL이나 로맨스판타지 장르의 숏드라마를 5화 이상 만들어 등록한다.",
+   "한 화는 본편 기준 1분 20초를 넘겨야 한다.",
+   "일반 숏드라마 공모전과는 접수를 따로 받으며 결과는 2월 중순에 나온다."
+  ],
+  "url": "https://scenedramas.com/#contest/romance"
+ },
+ {
+  "id": "ct-aimmovie-ai-film-1",
+  "axis": "contest",
+  "title": "제1회 에임무비 AI 영화 공모전",
+  "host": "스튜디오에임(에임무비)",
+  "what": "대상 300만원, 최우수상 100만원, 우수상 50만원(2편), 장려상 20만원(11편), 탭나우 크레딧 별도",
+  "prize_value": 3000000,
+  "minutes": 600,
+  "conditions": [
+   "만 18세 이상",
+   "해외 참가 가능",
+   "AI 허용",
+   "다른 공모전 출품작 가능"
+  ],
+  "end_at": "2027-01-10",
+  "summary": [
+   "전부 AI로 만든 5~30분 영화를 영상 링크로 낸다. 장르와 편수 제한은 없다.",
+   "2026년 1월 이후 작품만 된다. 접수 마감일은 내기 전에 공식 누리집에서 한 번 더 확인하는 게 좋다.",
+   "본선 15편은 관객 투표 70%와 내부 심사 30%로 순위를 정한다."
+  ],
+  "url": "https://awards.aimmovie.com/guide"
+ },
+ {
+  "id": "ct-jeju-wind-composition-2027",
+  "axis": "contest",
+  "title": "2027 제6회 제주국제관악작곡콩쿠르",
+  "host": "제주국제관악제조직위원회",
+  "what": "1위 미화 6,000달러, 2위 4,000달러, 3위 2,000달러",
+  "minutes": 1200,
+  "conditions": [
+   "참가비 없음",
+   "만 40세 미만(1986년 4월 1일 이후 출생)",
+   "해외 참가 가능",
+   "신분증 사본 제출",
+   "이메일 접수",
+   "결선 진출 시 현장 참석 필요",
+   "현장 참석 필요"
+  ],
+  "end_at": "2027-02-10",
+  "summary": [
+   "제주 노동요 4곡 가운데 하나 이상을 소재로 5~10분짜리 관악합주곡을 쓴다.",
+   "접수는 2월 1일에 열리고 악보·파트보·음원을 함께 보낸다.",
+   "결선에 오르면 왕복 항공료와 숙박을 지원받는다."
+  ],
+  "url": "https://jiwef.org/ko/news/notice/341",
+  "prize_value": 8400000
+ },
+ {
+  "id": "ct-cheotseon-ai-maker-1",
+  "axis": "contest",
+  "title": "첫선: 제1회 AI 창작·메이커 등단전",
+  "host": "실속플러스",
+  "what": "1등 10만원, 2등 6만원, 3등 4만원",
+  "prize_value": 100000,
+  "minutes": 20,
+  "conditions": [
+   "참가비 없음",
+   "AI 허용",
+   "개인 가능"
+  ],
+  "end_at": "2027-01-31",
+  "announce_at": "2027-02-05",
+  "summary": [
+   "AI로 만든 서비스나 콘텐츠를 이름·한 줄 소개·링크로 등록한다.",
+   "방문자 투표 60%와 운영팀 심사 40%를 더해 수상작을 뽑는다.",
+   "사용한 AI 도구를 밝혀야 하고 저작권은 만든 사람에게 있다."
+  ],
+  "url": "https://cheotseon.com/"
+ },
+ {
+  "id": "ev-sejong-season2027-luckycard-0209",
+  "axis": "event",
+  "title": "2027 세종시즌 행운의 카드 이벤트",
+  "host": "세종문화회관",
+  "what": "1등 JBL 블루투스 스피커 1명, 교보문고 3만 원권 20명, 투썸플레이스 1만 원권 40명, CU 3천 원권 100명",
+  "minutes": 2,
+  "conditions": [
+   "로그인 필요"
+  ],
+  "end_at": "2027-02-09",
+  "announce_at": "2027-02-19",
+  "summary": [
+   "2027년 1월 20일 오전 10시에 시작해요. 그 전에는 참여할 수 없어요.",
+   "로그인한 뒤 카드 한 장을 고르면 당첨 결과를 그 자리에서 볼 수 있어요. 아이디마다 한 번이에요.",
+   "1등은 제세공과금 22%를 당첨자가 내요."
+  ],
+  "url": "https://www.sejongpac.or.kr/season/season2027/seasonMain.do"
+ },
+ {
+  "id": "ev-hearst-tree-ornament-1231",
+  "axis": "event",
+  "title": "기사 속 트리 장식 모으기 이벤트",
+  "host": "허스트중앙",
+  "what": "허스트중앙 멤버십 3만 포인트 5명, 2만 포인트 5명, 1만 포인트 15명",
+  "prize_value": 30000,
+  "minutes": 20,
+  "conditions": [
+   "로그인 필요"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-01-04",
+  "summary": [
+   "엘르·코스모폴리탄·바자·에스콰이어 기사에 숨은 트리 장식을 눌러 모아요.",
+   "추첨이 아니라 많이 모은 순서로 25명을 뽑아요. 네 잡지에서 하나씩은 모아야 인정돼요.",
+   "받은 포인트는 CJ ONE·페이코 등으로 바꾸거나 모바일 상품권으로 쓸 수 있어요."
+  ],
+  "url": "https://www.harpersbazaar.co.kr/event/detail/247"
+ },
+ {
+  "id": "ev-danawa-jcha-roulette-1230",
+  "axis": "event",
+  "title": "다나와 제이씨현 기가바이트 메인보드 룰렛 이벤트",
+  "host": "제이씨현시스템 (다나와)",
+  "what": "네이버페이 포인트 5천원권 20명",
+  "prize_value": 5000,
+  "minutes": 1,
+  "conditions": [
+   "로그인 필요"
+  ],
+  "end_at": "2026-12-30",
+  "announce_at": "2026-12-31",
+  "summary": [
+   "룰렛을 돌리면 당첨됐는지 바로 알 수 있어요.",
+   "무료로 하루 3번까지 돌릴 수 있어요.",
+   "다나와 포인트 30점을 쓰면 추가로 돌릴 수 있지만 꼭 할 필요는 없어요."
+  ],
+  "url": "https://event.danawa.com/jcha_261224"
+ },
+ {
+  "id": "ev-yes24-book-snowman-0228",
+  "axis": "event",
+  "title": "예스24 새해 첫 책 눈사람 댓글 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1,000원 100명",
+  "prize_value": 1000,
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2027-02-28",
+  "announce_at": "2027-03-10",
+  "summary": [
+   "작가 추천 도서를 골라 책 눈사람 그림을 만들고 댓글로 올려요.",
+   "댓글을 단 사람 중 100명을 뽑아 포인트를 줘요.",
+   "눈사람을 완성할 때 나오는 상품권 추첨은 1월 22일까지이고, 상품권은 책을 1만 원 넘게 살 때만 쓸 수 있어요."
+  ],
+  "url": "https://event.yes24.com/newyearcuration/2027"
+ },
+ {
+  "id": "ev-yes24-ebook-wish-1231",
+  "axis": "event",
+  "title": "예스24 eBook에 바라는 점 댓글 이벤트",
+  "host": "예스24",
+  "what": "eBook 1,000원 상품권 200명",
+  "prize_value": 1000,
+  "minutes": 2,
+  "conditions": [
+   "로그인 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-01-08",
+  "summary": [
+   "예스24 전자책 앱이나 서비스에 바라는 점을 댓글로 적어요.",
+   "200명을 뽑아 전자책 상품권을 줘요.",
+   "상품권은 2027년 1월 말까지 써야 해요."
+  ],
+  "url": "https://event.yes24.com/detail?eventNo=278767"
+ },
+ {
+  "id": "ev-yes24-bookshelf-challenge-1231",
+  "axis": "event",
+  "title": "예스24 2026 베스트셀러 책장 챌린지 인증 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1,000원 100명",
+  "prize_value": 1000,
+  "minutes": 3,
+  "conditions": [
+   "로그인 필요"
+  ],
+  "end_at": "2026-12-31",
+  "announce_at": "2027-01-15",
+  "summary": [
+   "연말 결산 페이지에서 책장 챌린지를 해 봐요.",
+   "완성된 책장 그림이나 캡처 화면을 아래 게시판에 올리면 응모돼요.",
+   "100명에게 포인트를 줘요."
+  ],
+  "url": "https://event.yes24.com/278844"
+ },
+ {
+  "id": "ev-yes24-family-bestseller-1231",
+  "axis": "event",
+  "title": "예스24 우리 집 올해의 어린이책 댓글 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1,000원 100명",
+  "prize_value": 1000,
+  "minutes": 2,
+  "conditions": [
+   "로그인 필요",
+   "댓글 필요"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "올해 아이와 가장 즐겨 읽은 책이 무엇인지, 왜 좋았는지 댓글로 써요.",
+   "추첨으로 100명에게 포인트를 줘요."
+  ],
+  "url": "https://event.yes24.com/template?EventNo=278892"
+ },
+ {
+  "id": "ev-yes24-social-vocab-expect-1231",
+  "axis": "event",
+  "title": "『사회 어휘 천재라면』 기대평 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1,000원 200명",
+  "prize_value": 1000,
+  "minutes": 2,
+  "conditions": [
+   "로그인 필요",
+   "댓글 필요",
+   "시리즈 알림 신청 필요"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "먼저 이 책 시리즈의 새 책 알림을 신청하고, 기대평을 댓글로 남겨요.",
+   "200명을 뽑고 1월 첫째 주에 당첨자를 알려줘요.",
+   "중간에 알림을 끄면 당첨에서 빠져요."
+  ],
+  "url": "https://event.yes24.com/template?EventNo=278675"
+ },
+ {
+  "id": "ev-yes24-someday-review-0120",
+  "axis": "event",
+  "title": "그림책 『어떤 날은』 한줄평 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1,000원 100명",
+  "prize_value": 1000,
+  "minutes": 2,
+  "conditions": [
+   "로그인 필요",
+   "한줄평 필요"
+  ],
+  "end_at": "2027-01-20",
+  "summary": [
+   "예스24의 책 소개 페이지 아래쪽에 짧은 감상을 써요.",
+   "100명을 뽑아 이벤트가 끝난 뒤 일주일 안에 포인트를 넣어줘요."
+  ],
+  "url": "https://event.yes24.com/template?EventNo=279039"
+ },
+ {
+  "id": "ev-yes24-jeje3-review-0110",
+  "axis": "event",
+  "title": "『고양이 제제의 학교생활 3』 한줄평 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1,000원 100명",
+  "prize_value": 1000,
+  "minutes": 2,
+  "conditions": [
+   "로그인 필요",
+   "한줄평 필요"
+  ],
+  "end_at": "2027-01-10",
+  "summary": [
+   "예스24의 책 소개 페이지 아래쪽에 짧은 감상을 써요.",
+   "100명을 뽑아 이벤트가 끝난 뒤 일주일 안에 포인트를 넣어줘요."
+  ],
+  "url": "https://event.yes24.com/template?EventNo=278876"
+ },
+ {
+  "id": "ev-yes24-blackout2057-review-1231",
+  "axis": "event",
+  "title": "『블랙아웃 2057』 한줄평 이벤트",
+  "host": "예스24",
+  "what": "YES포인트 1,000원 100명",
+  "prize_value": 1000,
+  "minutes": 2,
+  "conditions": [
+   "로그인 필요",
+   "한줄평 필요"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "예스24의 책 소개 페이지 아래쪽에 짧은 감상을 써요.",
+   "100명을 뽑아 이벤트가 끝난 뒤 일주일 안에 포인트를 넣어줘요."
+  ],
+  "url": "https://event.yes24.com/template?EventNo=278697"
+ },
+ {
+  "id": "ct-global-pixiv-zzz-starrail",
+  "axis": "contest",
+  "title": "「젠레스 존 제로」×「붕괴: 스타레일」 협업 기념 그림 공모전 (pixiv ZZZ × Honkai: Star Rail Illustration Contest)",
+  "host": "HoYoverse·pixiv",
+  "what": "최우수상 2명 각 30만엔(약 260만원), 우수상 4명 20만엔, 장려상 10명 6만엔",
+  "prize_value": 2600000,
+  "minutes": 300,
+  "conditions": [
+   "해외 참가 가능",
+   "일본어",
+   "pixiv 가입 필요",
+   "개인만 참가",
+   "AI 사용 금지"
+  ],
+  "end_at": "2027-01-24",
+  "summary": [
+   "두 게임의 캐릭터가 만나는 장면을 그려 pixiv에 올리고 지정 태그를 붙입니다. 한쪽 게임 캐릭터만 그리면 심사에서 빠집니다.",
+   "사는 나라와 상관없이 낼 수 있고 여러 장도 됩니다. 미성년자는 보호자 동의가 필요합니다.",
+   "장려상 이상을 받으면 그림의 저작권이 주최사로 넘어갑니다."
+  ],
+  "url": "https://www.pixiv.net/contest/zzzhoukaistarrail"
+ },
+ {
+  "id": "ct-global-pixiv-starward-skin",
+  "axis": "contest",
+  "title": "게임 「별의 날개」 캐릭터 새 의상 디자인 공모전 (pixiv 『星の翼』 Skin Design Illustration Contest)",
+  "host": "Shengtian Games·pixiv",
+  "what": "최우수상 30만엔(약 260만원)과 아케이드 컨트롤러, 금상 3명 15만엔, 은상 5명 5만엔",
+  "prize_value": 2600000,
+  "minutes": 300,
+  "conditions": [
+   "해외 참가 가능",
+   "일본어",
+   "pixiv 가입 필요",
+   "개인만 참가",
+   "AI 사용 금지"
+  ],
+  "end_at": "2027-02-07",
+  "summary": [
+   "메카 소녀 대전 게임의 오리지널 캐릭터에게 입힐 새 옷을 그려 pixiv에 올리고 지정 태그를 붙입니다.",
+   "어느 나라에 살아도 되고 여러 작품을 낼 수 있습니다. 다른 회사와 협업한 캐릭터는 그리면 안 됩니다.",
+   "은상 이상 작품은 저작권이 주최사로 넘어가고, 레이어가 나뉜 PSD 파일을 내야 합니다."
+  ],
+  "url": "https://www.pixiv.net/contest/starward_202612"
+ },
+ {
+  "id": "ev-global-pixiv-resolution-2027-art",
+  "axis": "event",
+  "title": "새해 다짐 그림·만화 올리고 1만엔 추첨 (pixiv Illustration & Manga \"New Year's Resolution\")",
+  "host": "pixiv",
+  "what": "추첨 5명 1만엔(약 8만 7천원), 30명 pixiv 프리미엄 3개월 이용 코드",
+  "prize_value": 87000,
+  "minutes": 120,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "pixiv 가입 필요",
+   "개인만 참가",
+   "AI 작품은 추첨 제외",
+   "해외 당첨금은 페이팔로 지급"
+  ],
+  "end_at": "2027-02-01",
+  "summary": [
+   "새해에 이루고 싶거나 해 보고 싶은 일을 그림이나 만화로 그려 pixiv에 전체 공개로 올리고 지정 태그를 답니다.",
+   "실력 심사가 아니라 참가자 단위 추첨이라 여러 장을 올려도 확률은 같고, 미완성 그림도 됩니다.",
+   "프리미엄 이용 코드는 신용카드 정보를 넣어야 쓸 수 있습니다."
+  ],
+  "url": "https://www.pixiv.net/contest/resolution2027"
+ },
+ {
+  "id": "ev-global-pixiv-resolution-2027-novel",
+  "axis": "event",
+  "title": "새해 다짐 소설·시 올리고 1만엔 추첨 (pixiv Novel \"New Year's Resolution\")",
+  "host": "pixiv",
+  "what": "추첨 5명 1만엔(약 8만 7천원), 30명 pixiv 프리미엄 3개월 이용 코드",
+  "prize_value": 87000,
+  "minutes": 90,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "pixiv 가입 필요",
+   "개인만 참가",
+   "AI 작품은 추첨 제외",
+   "해외 당첨금은 페이팔로 지급"
+  ],
+  "end_at": "2027-02-01",
+  "summary": [
+   "새해 다짐과 이어지는 이야기나 시를 써서 pixiv 소설란에 올리고 지정 태그를 답니다. 길이 제한은 없습니다.",
+   "그림·만화 부문과 추첨을 따로 하며, 한 부문에 여러 편을 내도 당첨 확률은 같습니다.",
+   "프리미엄 이용 코드는 신용카드 정보를 넣어야 쓸 수 있습니다."
+  ],
+  "url": "https://www.pixiv.net/novel/contest/resolution2027"
+ },
+ {
+  "id": "ev-global-pixiv-taiwan-vtuber-2026",
+  "axis": "event",
+  "title": "대만 버튜버 팬아트 올리고 기프트 카드 추첨 (台灣VTuber × pixiv 투고 페스티벌)",
+  "host": "pixiv",
+  "what": "추첨 20명 1,000엔 상당 기프트 카드(약 8,700원), 인기 작품 1점은 공식 X 헤더에 게재",
+  "prize_value": 8700,
+  "minutes": 180,
+  "conditions": [
+   "해외 참가 가능",
+   "한국어 안내 있음",
+   "pixiv 가입 필요",
+   "개인만 참가",
+   "AI 사용 금지",
+   "거주 국가에 따라 경품을 못 받을 수 있음"
+  ],
+  "end_at": "2027-02-07",
+  "summary": [
+   "참가한 대만 버튜버 71팀 중 한 명을 골라 그림이나 만화를 그리고 그 버튜버 전용 태그를 붙여 올립니다.",
+   "태그는 작품마다 하나만 달 수 있고, 새로 올린 전체 공개 작품만 인정됩니다.",
+   "당첨자는 pixiv 메시지로 연락받고, 미성년자는 보호자 동의가 필요합니다."
+  ],
+  "url": "https://www.pixiv.net/contest/twvt2026"
+ },
+ {
+  "id": "ct-global-pixiv-stellive-xmas-2026",
+  "axis": "contest",
+  "title": "스텔라이브 멤버들의 크리스마스 그림 공모전 (pixiv Christmas with STELLIVE)",
+  "host": "스텔라이브·pixiv",
+  "what": "대상 100만원, 최우수상 50만원, 우수상 30만원, 특별상 12명 기프트권",
+  "prize_value": 1000000,
+  "minutes": 300,
+  "conditions": [
+   "해외 참가 가능",
+   "한국어",
+   "pixiv 가입 필요",
+   "개인만 참가",
+   "AI 사용 금지"
+  ],
+  "end_at": "2026-12-31",
+  "summary": [
+   "스텔라이브 멤버들이 크리스마스를 즐기는 모습을 그려 pixiv에 올리고 메인 부문 태그를 답니다.",
+   "트리 장식을 그리는 스페셜 부문도 있으며, 10명에게 스티커·엽서 세트를 줍니다.",
+   "미성년자는 보호자 동의를 받아야 합니다."
+  ],
+  "url": "https://www.pixiv.net/contest/stellivexmas2026"
+ },
+ {
+  "id": "ct-global-earthorg-photo-2026",
+  "axis": "contest",
+  "title": "우리 동네 환경 이야기 사진 공모전 (Earth.Org Photo Story Competition 2026)",
+  "host": "Earth.Org (홍콩)",
+  "what": "전체 1등 250달러(약 35만원), 다른 두 부문 1등 각 100달러, 청소년상 50달러",
+  "prize_value": 350000,
+  "minutes": 90,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "참가비 없음",
+   "이름·이메일·출생연도 입력",
+   "1인 1회",
+   "AI 사용 금지"
+  ],
+  "end_at": "2027-03-01",
+  "summary": [
+   "2026년에 직접 찍은 사진 1~3장에 100~200단어 영어 이야기를 붙여 누리집 양식으로 냅니다. 휴대폰 사진도 됩니다.",
+   "위험에 처한 야생동물, 사람이 환경에 준 영향, 기후 행동 중 한 부문을 고릅니다.",
+   "마감은 한국 시각 3월 1일 0시 59분이고, 18세 미만은 보호자 허락이 필요합니다."
+  ],
+  "url": "https://earth.org/photography-competition/"
+ },
+ {
+  "id": "ct-global-narrative-hs-poetry-2027",
+  "axis": "contest",
+  "title": "고등학생 영어 시 공모전, 주제 「모든 것이 바뀐 순간」 (Twelfth Annual Narrative High School Writing Contest)",
+  "host": "Narrative Magazine (미국 비영리 문예지)",
+  "what": "1등 500달러(약 70만원), 2등 250달러, 3등 100달러, 결선 진출자 각 50달러",
+  "prize_value": 700000,
+  "minutes": 180,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "고등학생(9~12학년)만",
+   "참가비 없음",
+   "1인 1편",
+   "수상 시 나이 증명 필요"
+  ],
+  "end_at": "2027-01-30",
+  "summary": [
+   "발표한 적 없는 자작 영어 시를 10~50행으로 써서 냅니다. 접수는 1월 6일에 열립니다.",
+   "선착순 1,000편이 차면 일찍 끝나고, 마지막 시한은 한국 시각 1월 30일 오전 10시입니다.",
+   "수상자는 4월 중순에 발표되며 작품이 잡지에 실립니다."
+  ],
+  "url": "https://www.narrativemagazine.com/narrative-for-schools/twelfth-annual-high-school-contest"
+ },
+ {
+  "id": "ct-global-arteffect-2027",
+  "axis": "contest",
+  "title": "숨은 영웅을 그리는 중·고등학생 미술 공모전 (ARTEFFECT Unsung Heroes Art Competition 2027)",
+  "host": "Lowell Milken Center for Unsung Heroes (미국)",
+  "what": "대상 6,000달러(약 840만원), 고등부 최고상 3,000달러, 중등부 최고상 2,000달러",
+  "prize_value": 8400000,
+  "minutes": 1200,
+  "conditions": [
+   "해외 참가 가능",
+   "영어",
+   "6~12학년 학생만",
+   "참가비 없음",
+   "개인만 참가",
+   "최종 작품에 생성형 AI 사용 금지",
+   "교사 또는 보호자 확인 필요",
+   "수상 시 원작 발송 필요"
+  ],
+  "end_at": "2027-04-20",
+  "announce_at": "2027-06-02",
+  "summary": [
+   "주최 측 명단에서 잘 알려지지 않은 영웅 한 명을 골라 그림이나 입체 작품을 만듭니다. 사진과 영상은 안 됩니다.",
+   "작품 의도를 설명하는 영어 글 500~1,000단어와 만드는 과정 사진을 함께 냅니다. 글에는 AI를 전혀 쓸 수 없습니다.",
+   "마감은 한국 시각 4월 20일 오후 3시 59분입니다."
+  ],
+  "url": "https://www.arteffectlmc.org/competition/overview"
  }
 ]
